@@ -1,0 +1,9 @@
+[
+  {"name": "TASS (English)", "country": "Russia", "type": "state media", "url": "https://tass.com/rss/v2.xml"},
+  {"name": "RIA Novosti", "country": "Russia", "type": "state media", "url": "https://ria.ru/export/rss2/archive/index.xml"},
+  {"name": "Kremlin.ru", "country": "Russia", "type": "official", "url": "http://kremlin.ru/events/president/news/feed"},
+  {"name": "Kommersant", "country": "Russia", "type": "commercial media", "url": "https://www.kommersant.ru/RSS/news.xml"},
+  {"name": "Izvestia", "country": "Russia", "type": "state-aligned media", "url": "https://iz.ru/xml/rss/all.xml"},
+  {"name": "RBC", "country": "Russia", "type": "commercial media", "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"},
+  {"name": "Eurasianet", "country": "Central Asia / Caucasus", "type": "independent media", "url": "https://eurasianet.org/rss"}
+]

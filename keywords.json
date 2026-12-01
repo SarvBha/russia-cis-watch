@@ -1,0 +1,28 @@
+{
+  "india_always": [
+    "\\bindia\\b", "\\bindian\\b", "\\bmodi\\b", "\\bjaishankar\\b", "\\bnew delhi\\b",
+    "\\blashkar\\b", "\\bjaish\\b", "\\bhizbul\\b", "\\bkashmir\\b",
+    "\\bинди[яиюей]\\b", "\\bиндийск\\w*", "\\bмоди\\b", "\\bджайшанкар\\w*", "\\bнью-дели\\b",
+    "\\bлашкар\\w*", "\\bджейш\\w*", "\\bхизбул\\w*", "\\bкашмир\\w*"
+  ],
+  "countries_of_interest": {
+    "Pakistan": ["\\bpakistan\\w*", "\\bislamabad\\b", "\\bпакистан\\w*", "\\bисламабад\\w*"],
+    "Bangladesh": ["\\bbangladesh\\w*", "\\bdhaka\\b", "\\bбангладеш\\w*", "\\bдакк\\w*"],
+    "China": ["\\bchina\\b", "\\bchinese\\b", "\\bbeijing\\b", "\\bкита[йяюе]\\w*", "\\bкитайск\\w*", "\\bкнр\\b", "\\bпекин\\w*"],
+    "Afghanistan": ["\\bafghan\\w*", "\\btaliban\\b", "\\bkabul\\b", "\\bафганистан\\w*", "\\bталибан\\w*", "\\bкабул\\w*"],
+    "Nepal": ["\\bnepal\\w*", "\\bнепал\\w*"],
+    "Sri Lanka": ["\\bsri lanka\\w*", "\\bшри-ланк\\w*"],
+    "Bhutan": ["\\bbhutan\\w*", "\\bбутан\\w*"],
+    "Myanmar": ["\\bmyanmar\\b", "\\bмьянм\\w*"],
+    "Maldives": ["\\bmaldives\\b", "\\bмальдив\\w*"],
+    "Iran": ["\\biran\\w*", "\\bиран\\w*"]
+  },
+  "context": [
+    "\\bvisit\\w*", "\\btalks\\b", "\\bmeet\\w*", "\\bdelegation\\w*", "\\bagreement\\w*", "\\bdefen[cs]e\\b",
+    "\\bmilitary\\b", "\\bexercises?\\b", "\\bborder\\b", "\\bterror\\w*", "\\bsecurity\\b", "\\bsummit\\b",
+    "\\barms\\b", "\\bambassador\\b", "\\bSCO\\b", "\\bBRICS\\b", "\\bminister\\b",
+    "\\bвизит\\w*", "\\bпереговор\\w*", "\\bвстреч\\w*", "\\bделегаци\\w*", "\\bсоглашен\\w*", "\\bоборон\\w*",
+    "\\bвоенн\\w*", "\\bучени[яей]\\w*", "\\bграниц\\w*", "\\bтеррор\\w*", "\\bбезопасност\\w*", "\\bсаммит\\w*",
+    "\\bвооружен\\w*", "\\bпосол\\b", "\\bпосла\\b", "\\bшос\\b", "\\bбрикс\\b", "\\bминистр\\w*"
+  ]
+}
