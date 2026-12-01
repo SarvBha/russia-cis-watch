@@ -1,5 +1,500 @@
 [
  {
+  "id": "ba4f01f164445f16f91b51c2f3ca6465",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227877",
+  "title_orig": "Putin, Pakistani PM note bilateral trade falls short of economic potential",
+  "text_orig": "The leaders of the two countries highly appreciated the cooperation program through 2030 signed on the sidelines of the 11th meeting of the Russian-Pakistani Intergovernmental Commission on Trade, Economic, Scientific, and Technical Cooperation",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:53:43 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin, Pakistani PM note bilateral trade falls short of economic potential",
+  "summary_en": "The leaders of the two countries highly appreciated the cooperation program through 2030 signed on the sidelines of the 11th meeting of the Russian-Pakistani Intergovernmental Commission on Trade, Economic, Scientific, and Technical Cooperation",
+  "topic": "other"
+ },
+ {
+  "id": "c5642080114f5a9bdb2c197020df58d1",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227871",
+  "title_orig": "Putin, Sharif note 'flawless coordination' between Russia, Pakistan within SCO",
+  "text_orig": "According to the statement, Vladimir Putin assured Shehbaz Sharif of Russia’s full support for Islamabad’s chairmanship in the organization and wished for a successful meeting of the Council of Heads of State of the SCO member states in 2027",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:50:54 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin, Sharif note 'flawless coordination' between Russia, Pakistan within SCO",
+  "summary_en": "According to the statement, Vladimir Putin assured Shehbaz Sharif of Russia’s full support for Islamabad’s chairmanship in the organization and wished for a successful meeting of the Council of Heads of State of the SCO member states in 2027",
+  "topic": "other"
+ },
+ {
+  "id": "3fcba8c61d4adbf6476cc9eb8c8e5553",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227861",
+  "title_orig": "Russia, Pakistan call for preventing use of Afghan territory for terrorism",
+  "text_orig": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif emphasized that terrorism poses a serious threat to peace, security, and development in the region",
+  "tags": [
+   "Pakistan",
+   "Afghanistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:43:04 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Russia, Pakistan call for preventing use of Afghan territory for terrorism",
+  "summary_en": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif emphasized that terrorism poses a serious threat to peace, security, and development in the region",
+  "topic": "other"
+ },
+ {
+  "id": "439be8ad93cf87cbe4f8c5b97c3ebe19",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227859",
+  "title_orig": "Putin, Pakistani PM satisfied with effective operation of bilateral mechanisms",
+  "text_orig": "The leaders welcomed the outcome of a recent IGC meeting",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:41:59 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin, Pakistani PM satisfied with effective operation of bilateral mechanisms",
+  "summary_en": "The leaders welcomed the outcome of a recent IGC meeting",
+  "topic": "other"
+ },
+ {
+  "id": "127e3c6486351a28e3aae5a39a1964db",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227855",
+  "title_orig": "Pakistani PM’s visit to Russia yields 17 bilateral documents",
+  "text_orig": "Russia and Pakistan also adopted a plan for cooperation in the area of standardization and metrology for 2026-2028",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:38:29 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Pakistani PM’s visit to Russia yields 17 bilateral documents",
+  "summary_en": "Russia and Pakistan also adopted a plan for cooperation in the area of standardization and metrology for 2026-2028",
+  "topic": "other"
+ },
+ {
+  "id": "1a3b7a1653e12375c52a4815440e0654",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227853",
+  "title_orig": "Russia, Pakistan agree to expand bilateral trade",
+  "text_orig": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif highly appreciated the business community’s interest in developing cooperation in such sectors as energy, agriculture and food security",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:30:31 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Russia, Pakistan agree to expand bilateral trade",
+  "summary_en": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif highly appreciated the business community’s interest in developing cooperation in such sectors as energy, agriculture and food security",
+  "topic": "other"
+ },
+ {
+  "id": "d7687761c30f129d471367b4df2ec8cb",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227839",
+  "title_orig": "Putin describes Pakistani PM’s visit to Russia as productive, substantive",
+  "text_orig": "Vladimir Putin thanked the prime minister and the entire delegation for the visit",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:03:19 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin describes Pakistani PM’s visit to Russia as productive, substantive",
+  "summary_en": "Vladimir Putin thanked the prime minister and the entire delegation for the visit",
+  "topic": "other"
+ },
+ {
+  "id": "e027c808f950bbd03b90b071de423873",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2227833",
+  "title_orig": "Iran’s construction business interested in entering Russian market — association",
+  "text_orig": "Russian Construction Minister Irek Faizullin has also tasked officials with exploring potential opportunities for cooperation with Sri Lanka",
+  "tags": [
+   "Sri Lanka",
+   "Iran"
+  ],
+  "published": "Tue, 01 Dec 2026 20:53:50 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Iran’s construction business interested in entering Russian market — association",
+  "summary_en": "Russian Construction Minister Irek Faizullin has also tasked officials with exploring potential opportunities for cooperation with Sri Lanka",
+  "topic": "other"
+ },
+ {
+  "id": "3d4974dd34cc80552ac5b4d5df31972a",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227807",
+  "title_orig": "Russian, Pakistani leaders adopt joint statement after talks",
+  "text_orig": "The two countries’ ministries and agencies are also expected to sign a substantial package of bilateral documents in various fields",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 20:01:07 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Russian, Pakistani leaders adopt joint statement after talks",
+  "summary_en": "The two countries’ ministries and agencies are also expected to sign a substantial package of bilateral documents in various fields",
+  "topic": "other"
+ },
+ {
+  "id": "9b32d8389146eea959d69451206a73d1",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227773",
+  "title_orig": "Putin says ready to help Pakistan through SCO",
+  "text_orig": "The Russian president said that both countries are actively cooperating on international platforms",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 18:51:14 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin says ready to help Pakistan through SCO",
+  "summary_en": "The Russian president said that both countries are actively cooperating on international platforms",
+  "topic": "other"
+ },
+ {
+  "id": "0c0b7ac6cf63687cb2b5a1b54149d7ad",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227729",
+  "title_orig": "Putin, Pakistani PM to discuss situation in Persian Gulf during meeting — document",
+  "text_orig": "During the high-level talks, the sides plan to exchange their views on regional and international issues",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 18:06:05 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin, Pakistani PM to discuss situation in Persian Gulf during meeting — document",
+  "summary_en": "During the high-level talks, the sides plan to exchange their views on regional and international issues",
+  "topic": "other"
+ },
+ {
+  "id": "91546c2e2f2720097899fedbe9a5cb27",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2227673",
+  "title_orig": "Putin, Pakistani PM begin talks in Kremlin",
+  "text_orig": "Vladimir Putin and Shehbaz Sharif are expected to discuss key aspects of bilateral relations, including cooperation in such sectors as industry, energy, agriculture, and education",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 17:35:04 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Putin, Pakistani PM begin talks in Kremlin",
+  "summary_en": "Vladimir Putin and Shehbaz Sharif are expected to discuss key aspects of bilateral relations, including cooperation in such sectors as industry, energy, agriculture, and education",
+  "topic": "other"
+ },
+ {
+  "id": "f69ae5dd76cdcf5c37bd025bf851352f",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2227605",
+  "title_orig": "China extends visa-free entry for Russia, 48 more countries for two more years",
+  "text_orig": "This means that holders of regular passports from these countries may enter China visa-free for up to 30 days for business trips, tourism, visiting relatives and friends, exchange programs, or transit",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 01 Dec 2026 16:35:03 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "China extends visa-free entry for Russia, 48 more countries for two more years",
+  "summary_en": "This means that holders of regular passports from these countries may enter China visa-free for up to 30 days for business trips, tourism, visiting relatives and friends, exchange programs, or transit",
+  "topic": "other"
+ },
+ {
+  "id": "e54e48b021b29642e11951a62b5dabfa",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261201/tramp-2135322518.html",
+  "title_orig": "США больше не нужно мирное соглашение с Ираном, заявил Трамп",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 01 Dec 2026 20:55:19 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "США больше не нужно мирное соглашение с Ираном, заявил Трамп",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "e58ff748f096d57fc46469bcb732a82e",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261201/simonjan-2135321856.html",
+  "title_orig": "Симоньян и министр Пакистана обменялись меморандумами о медиасотрудничестве",
+  "text_orig": "",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 20:49:37 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Симоньян и министр Пакистана обменялись меморандумами о медиасотрудничестве",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "122b3c8aae6928ccfa45c71c26e52797",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261201/soglashenie-2135320188.html",
+  "title_orig": "Россия и Пакистан проработают соглашение о взаимном признании образования",
+  "text_orig": "",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 20:37:33 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Россия и Пакистан проработают соглашение о взаимном признании образования",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "ac1fa46cb48f6295e52059468b907f27",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261201/putin-2135320024.html",
+  "title_orig": "Путин и Шариф призвали не допустить использования Афганистана террористами",
+  "text_orig": "",
+  "tags": [
+   "Afghanistan"
+  ],
+  "published": "Tue, 01 Dec 2026 20:37:14 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Путин и Шариф призвали не допустить использования Афганистана террористами",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "72d342bca4bb7840b68ac2a0c85cdb0f",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261201/pakistan-2135316791.html",
+  "title_orig": "Россия и Пакистан подписали соглашение о сотрудничестве в области науки",
+  "text_orig": "",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 20:21:39 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Россия и Пакистан подписали соглашение о сотрудничестве в области науки",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "26cd6e43567f3b12aa9c16bf31bc29dd",
+  "source": "Kremlin.ru",
+  "country": "Russia",
+  "source_type": "official",
+  "url": "http://kremlin.ru/events/president/news/81414",
+  "title_orig": "Российско-пакистанские переговоры",
+  "text_orig": "В Кремле Президент России Владимир Путин встретился с Премьер-министром Пакистана Шехбазом Шарифом.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "2026-12-01T20:00:00+04:00",
+  "added": "2026-12-01T19:44",
+  "title_en": "Российско-пакистанские переговоры",
+  "summary_en": "В Кремле Президент России Владимир Путин встретился с Премьер-министром Пакистана Шехбазом Шарифом.",
+  "topic": "other"
+ },
+ {
+  "id": "93154f70ab2381ca7e40dbd7f330f85c",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147474",
+  "title_orig": "Трамп: США больше не ищут соглашения с Ираном",
+  "text_orig": "Президент США Дональд Трамп заявил, что Вашингтон больше не добивается соглашения с Ираном о прекращении конфликта. По его словам, интереса к договоренностям нет ни в каком формате.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 01 Dec 2026 21:58:27 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Трамп: США больше не ищут соглашения с Ираном",
+  "summary_en": "Президент США Дональд Трамп заявил, что Вашингтон больше не добивается соглашения с Ираном о прекращении конфликта. По его словам, интереса к договоренностям нет ни в каком формате.",
+  "topic": "other"
+ },
+ {
+  "id": "4595409d34f107abc090bb3d9bdaaf5e",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147471",
+  "title_orig": "Путин и Шариф приняли совместное заявление по итогам переговоров",
+  "text_orig": "По итогам переговоров президент России Владимир Путин и премьер-министр Пакистана Шахбаз Шариф приняли совместное заявление. Стороны договорились начать проработку соглашений об упрощении визового режима для краткосрочных поездок и о взаимном признании образования, квалификаций и ученых степеней.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 21:45:07 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Путин и Шариф приняли совместное заявление по итогам переговоров",
+  "summary_en": "По итогам переговоров президент России Владимир Путин и премьер-министр Пакистана Шахбаз Шариф приняли совместное заявление. Стороны договорились начать проработку соглашений об упрощении визового режима для краткосрочных поездок и о взаимном признан",
+  "topic": "other"
+ },
+ {
+  "id": "26ef759a18a206292f4f08efe85bce9e",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147386",
+  "title_orig": "Хуанг заявил в Конгрессе США о непричастности Megaspeed к поставкам чипов в Китай",
+  "text_orig": "Глава Nvidia Дженсен Хуанг заявил в Конгрессе США, что сингапурская компания Megaspeed, один из крупнейших покупателей чипов компании, не поставляла их в Китай в обход экспортных ограничений. Кроме того, Nvidia соблюдала все законы об экспортном контроле и национальной безопасности, уточнил он.",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 01 Dec 2026 19:59:08 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Хуанг заявил в Конгрессе США о непричастности Megaspeed к поставкам чипов в Китай",
+  "summary_en": "Глава Nvidia Дженсен Хуанг заявил в Конгрессе США, что сингапурская компания Megaspeed, один из крупнейших покупателей чипов компании, не поставляла их в Китай в обход экспортных ограничений. Кроме того, Nvidia соблюдала все законы об экспортном конт",
+  "topic": "other"
+ },
+ {
+  "id": "5c196fd14cae9dee270768ab1a5f2c08",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147381",
+  "title_orig": "Премьер-министр Шехбаз Шариф встретился с Владимиром Путиным в Москве",
+  "text_orig": "Премьер-министр Пакистана Шехбаз Шариф прибыл с трехдневным визитом в Москву, в ходе которого 1 декабря провел переговоры в Кремле с президентом РФ Владимиром Путиным. Планировавшаяся в марте поездка в РФ в последний момент была отложена из-за внутриполитической нестабильности в Пакистане.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 19:29:45 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Премьер-министр Шехбаз Шариф встретился с Владимиром Путиным в Москве",
+  "summary_en": "Премьер-министр Пакистана Шехбаз Шариф прибыл с трехдневным визитом в Москву, в ходе которого 1 декабря провел переговоры в Кремле с президентом РФ Владимиром Путиным. Планировавшаяся в марте поездка в РФ в последний момент была отложена из-за внутри",
+  "topic": "other"
+ },
+ {
+  "id": "e5b3c2a0295b605746a30f5a1f9839c0",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147297",
+  "title_orig": "Премьер Пакистана Шахбаз Шариф встретился с Путиным в Кремле",
+  "text_orig": "Премьер-министр Пакистана Шахбаз Шариф и президент Владимир Путин начали переговоры. Встреча проходит в Зеленой гостиной Большого Кремлевского дворца.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Tue, 01 Dec 2026 18:09:09 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Премьер Пакистана Шахбаз Шариф встретился с Путиным в Кремле",
+  "summary_en": "Премьер-министр Пакистана Шахбаз Шариф и президент Владимир Путин начали переговоры. Встреча проходит в Зеленой гостиной Большого Кремлевского дворца.",
+  "topic": "other"
+ },
+ {
+  "id": "469657ba64797cffdcfd0bc33d0b12fa",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2211675/reuters-soobshchilo-ob-ispytanii-kitaem-novogo-vooruzheniia-na-okolozemnoi-orbite-izi",
+  "title_orig": "Reuters сообщило об испытании Китаем нового вооружения на околоземной орбите",
+  "text_orig": "Китай в конце октября провел испытание нового образца космического вооружения, вызвавшее обеспокоенность представителей американской администрации. Об этом 1 декабря сообщило агентство Reuters со ссылкой на четыре осведомленных источника. По сведениям собеседников агентства, испытания прошли на низкой околоземной орбите. Ранее информация о проведении подобных мероприятий китайской стороной публично не раскрывалась.",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 01 Dec 2026 21:47:36 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Reuters сообщило об испытании Китаем нового вооружения на околоземной орбите",
+  "summary_en": "Китай в конце октября провел испытание нового образца космического вооружения, вызвавшее обеспокоенность представителей американской администрации. Об этом 1 декабря сообщило агентство Reuters со ссылкой на четыре осведомленных источника. По сведения",
+  "topic": "other"
+ },
+ {
+  "id": "e4d9a5fc36cedb86262aa06b85f2bd4f",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2211665/tramp-zaiavil-ob-otkaze-ssha-ot-zakliucheniia-soglasheniia-s-iranom-izi",
+  "title_orig": "Трамп заявил об отказе США от заключения соглашения с Ираном",
+  "text_orig": "Соединенные Штаты больше не стремятся к заключению соглашения с Ираном о прекращении конфликта. Об этом 1 декабря заявил американский президент Дональд Трамп . «А мы, по правде говоря, и не ищем никакого соглашения. Мы больше не считаем, что оно нам нужно. Они не выполнили того, что должны были сделать», — сказал он, трансляцию вел YouTube-канал DRM News.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 01 Dec 2026 21:43:11 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Трамп заявил об отказе США от заключения соглашения с Ираном",
+  "summary_en": "Соединенные Штаты больше не стремятся к заключению соглашения с Ираном о прекращении конфликта. Об этом 1 декабря заявил американский президент Дональд Трамп . «А мы, по правде говоря, и не ищем никакого соглашения. Мы больше не считаем, что оно нам ",
+  "topic": "other"
+ },
+ {
+  "id": "fc0c67e7822ccf32a183e6af05af9d15",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2211653/tramp-zaiavil-ob-ispytaniiakh-amerikanskikh-vooruzhenii-v-kosmose-izi",
+  "title_orig": "Трамп заявил об испытаниях американских вооружений в космосе",
+  "text_orig": "США проводят испытания вооружений в космосе и значительно опережают Россию и Китай в этой сфере. Об этом 1 декабря заявил американский президент Дональд Трамп во время встречи с президентом Азербайджана Ильхамом Алиевым в Овальном кабинете Белого дома.",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 01 Dec 2026 21:14:06 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Трамп заявил об испытаниях американских вооружений в космосе",
+  "summary_en": "США проводят испытания вооружений в космосе и значительно опережают Россию и Китай в этой сфере. Об этом 1 декабря заявил американский президент Дональд Трамп во время встречи с президентом Азербайджана Ильхамом Алиевым в Овальном кабинете Белого дом",
+  "topic": "other"
+ },
+ {
+  "id": "77ef3df826a24627fe91932fbf58211e",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912",
+  "title_orig": "Трамп заявил об отказе от стремления к сделке с Ираном",
+  "text_orig": "США больше не стремятся «ни к какому соглашению — ни в каком виде и ни в какой форме», заявил Трамп. По его мнению, Иран «не выполнил того, что должен был»",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 01 Dec 2026 21:38:07 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Трамп заявил об отказе от стремления к сделке с Ираном",
+  "summary_en": "США больше не стремятся «ни к какому соглашению — ни в каком виде и ни в какой форме», заявил Трамп. По его мнению, Иран «не выполнил того, что должен был»",
+  "topic": "other"
+ },
+ {
+  "id": "818600ee3cf53111e9cb5429e85c5109",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/28/10/2026/6ae1f6ec891614ddb86259ce",
+  "title_orig": "Трамп рассказал об испытаниях оружия США в космосе",
+  "text_orig": "Президент США заявил о преимуществе над Россией и Китаем в космосе, но не уточнил, какое оружие испытывают там американские военные. Москва выступает против гонки вооружений на орбите",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 01 Dec 2026 21:16:31 +0300",
+  "added": "2026-12-01T19:44",
+  "title_en": "Трамп рассказал об испытаниях оружия США в космосе",
+  "summary_en": "Президент США заявил о преимуществе над Россией и Китаем в космосе, но не уточнил, какое оружие испытывают там американские военные. Москва выступает против гонки вооружений на орбите",
+  "topic": "other"
+ },
+ {
   "id": "5f6fabb3bffe2bea9deb4cd13b4e3763",
   "source": "TASS (English)",
   "country": "Russia",
