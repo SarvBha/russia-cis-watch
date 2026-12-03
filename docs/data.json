@@ -1,5 +1,56 @@
 [
  {
+  "id": "78607ff448db1932c8e031896c482c2b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2228209",
+  "title_orig": "Russia to boost oil, gas supplies to Pakistan at Islamabad's request — Energy Minister",
+  "text_orig": "Prices and volumes are discussed directly between Russian and Pakistani companies, Sergey Tsivilyov noted",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Wed, 02 Dec 2026 14:44:02 +0300",
+  "added": "2026-12-03T01:53",
+  "title_en": "Russia to boost oil, gas supplies to Pakistan at Islamabad's request — Energy Minister",
+  "summary_en": "Prices and volumes are discussed directly between Russian and Pakistani companies, Sergey Tsivilyov noted",
+  "topic": "other"
+ },
+ {
+  "id": "b15ebe03da26cd7b5a2a0573b983d6a8",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147976",
+  "title_orig": "Мишустин заявил о возможности «в разы» нарастить товарооборот с Пакистаном // Мишустин встретился с премьером Пакистана Шарифом",
+  "text_orig": "Премьер-министр Михаил Мишустин встретился в Кремле с премьер-министром Пакистана Шахбазом Шарифом. Господин Мишустин заявил, что взаимный товарооборот двух стран в этом году растет.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Wed, 02 Dec 2026 14:22:27 +0300",
+  "added": "2026-12-03T01:53",
+  "title_en": "Мишустин заявил о возможности «в разы» нарастить товарооборот с Пакистаном // Мишустин встретился с премьером Пакистана Шарифом",
+  "summary_en": "Премьер-министр Михаил Мишустин встретился в Кремле с премьер-министром Пакистана Шахбазом Шарифом. Господин Мишустин заявил, что взаимный товарооборот двух стран в этом году растет.",
+  "topic": "other"
+ },
+ {
+  "id": "06f5220c17a96dbb0eddcf48d498ce04",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9147893",
+  "title_orig": "Премьер Пакистана выразил надежду на восстановление авиасообщения с Россией",
+  "text_orig": "Прямое авиасообщение между Россией и Пакистаном может быть восстановлено в ближайшее время. Об этом заявил премьер-министр исламской республики Шахбаз Шариф.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Wed, 02 Dec 2026 13:19:05 +0300",
+  "added": "2026-12-03T01:53",
+  "title_en": "Премьер Пакистана выразил надежду на восстановление авиасообщения с Россией",
+  "summary_en": "Прямое авиасообщение между Россией и Пакистаном может быть восстановлено в ближайшее время. Об этом заявил премьер-министр исламской республики Шахбаз Шариф.",
+  "topic": "other"
+ },
+ {
   "id": "e825fcfb0f5a20bda7ac25232676e918",
   "source": "Kommersant",
   "country": "Russia",
