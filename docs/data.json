@@ -1,5 +1,73 @@
 [
  {
+  "id": "129b1158e75dbdf2e8d1df5d75b27571",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/defense/2229359",
+  "title_orig": "Russia, Myanmar complete naval exercise in Andaman Sea",
+  "text_orig": "Over several days, sailors from Russia and Myanmar practiced tactical maneuvering and communications, as well as forming joint naval formations, and conducted a mock naval battle against a simulated enemy’s task force",
+  "tags": [
+   "Myanmar"
+  ],
+  "published": "Fri, 04 Dec 2026 07:25:01 +0300",
+  "added": "2026-12-04T06:57",
+  "title_en": "Russia, Myanmar complete naval exercise in Andaman Sea",
+  "summary_en": "Over several days, sailors from Russia and Myanmar practiced tactical maneuvering and communications, as well as forming joint naval formations, and conducted a mock naval battle against a simulated enemy’s task force",
+  "topic": "other"
+ },
+ {
+  "id": "b397300a10b42c9c5d977c57a66e4145",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229357",
+  "title_orig": "Iran ready to give painful response to new US attacks — politician",
+  "text_orig": "Mohammad Ali Amani stressed that Iran's military leadership has delivered all the necessary warnings",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 04 Dec 2026 06:53:00 +0300",
+  "added": "2026-12-04T06:57",
+  "title_en": "Iran ready to give painful response to new US attacks — politician",
+  "summary_en": "Mohammad Ali Amani stressed that Iran's military leadership has delivered all the necessary warnings",
+  "topic": "other"
+ },
+ {
+  "id": "dba3e92c63ef3577e57164212b7faa60",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9149412",
+  "title_orig": "Парламент Индии одобрил увеличение числа депутатов и введение квот для женщин",
+  "text_orig": "Верхняя палата парламента Индии одобрила законопроекты о расширении законодательных органов и изменении границ избирательных округов. Тем самым устранено ключевое препятствие для радикальной избирательной реформы премьер-министра Нарендры Моди, сообщает агентство Reuters.",
+  "tags": [
+   "India"
+  ],
+  "published": "Fri, 04 Dec 2026 07:38:34 +0300",
+  "added": "2026-12-04T06:57",
+  "title_en": "Парламент Индии одобрил увеличение числа депутатов и введение квот для женщин",
+  "summary_en": "Верхняя палата парламента Индии одобрила законопроекты о расширении законодательных органов и изменении границ избирательных округов. Тем самым устранено ключевое препятствие для радикальной избирательной реформы премьер-министра Нарендры Моди, сообщ",
+  "topic": "other"
+ },
+ {
+  "id": "283edf1236cd6f4a2c8f902c45902dc5",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/29/11/2026/6b0be7fe6dec7e10aee15110",
+  "title_orig": "В КНДР назвали визит Ким Чен Ына в Китай «историческим шагом»",
+  "text_orig": "Визит лидера КНДР Ким Чен Ына в Китай назвали «историческим шагом» для развития отношений двух стран, сообщило Центральное телеграфное агентство Кореи (ЦТАК).",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 04 Dec 2026 07:11:01 +0300",
+  "added": "2026-12-04T06:57",
+  "title_en": "В КНДР назвали визит Ким Чен Ына в Китай «историческим шагом»",
+  "summary_en": "Визит лидера КНДР Ким Чен Ына в Китай назвали «историческим шагом» для развития отношений двух стран, сообщило Центральное телеграфное агентство Кореи (ЦТАК).",
+  "topic": "other"
+ },
+ {
   "id": "5c80d82928989e60247a16671be622de",
   "source": "TASS (English)",
   "country": "Russia",
