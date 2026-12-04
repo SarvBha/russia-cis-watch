@@ -1,5 +1,39 @@
 [
  {
+  "id": "5c80d82928989e60247a16671be622de",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229327",
+  "title_orig": "Iran ready for security cooperation with neighbors — parliament speaker",
+  "text_orig": "Bagher Ghalibaf opined that the security and economic development of Iran and its neighbors are inseparable",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 04 Dec 2026 01:53:00 +0300",
+  "added": "2026-12-04T01:54",
+  "title_en": "Iran ready for security cooperation with neighbors — parliament speaker",
+  "summary_en": "Bagher Ghalibaf opined that the security and economic development of Iran and its neighbors are inseparable",
+  "topic": "other"
+ },
+ {
+  "id": "8d83eed5cd7f9552576bef778ec33e79",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229291",
+  "title_orig": "India to hold international Aero India exhibition in Bangalore on February 8-12",
+  "text_orig": "The exhibition will provide a common platform for leading global aerospace and defense companies, policymakers, technical experts, innovators, industry representatives, and military personnel",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 03 Dec 2026 22:51:28 +0300",
+  "added": "2026-12-04T01:54",
+  "title_en": "India to hold international Aero India exhibition in Bangalore on February 8-12",
+  "summary_en": "The exhibition will provide a common platform for leading global aerospace and defense companies, policymakers, technical experts, innovators, industry representatives, and military personnel",
+  "topic": "other"
+ },
+ {
   "id": "6ea4ce83afeccb64dc0bcb41b281fd6c",
   "source": "TASS (English)",
   "country": "Russia",
