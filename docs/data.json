@@ -1,5 +1,75 @@
 [
  {
+  "id": "f296b537ec8a9b68c33e7c85764bba5c",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229871",
+  "title_orig": "Pakistan ready to host US-Iran talks again — PM",
+  "text_orig": "Shehbaz Sharif expressed hope that the talks \"will lead to a positive and final result\"",
+  "tags": [
+   "Pakistan",
+   "Iran"
+  ],
+  "published": "Fri, 04 Dec 2026 19:42:22 +0300",
+  "added": "2026-12-04T18:52",
+  "title_en": "Pakistan ready to host US-Iran talks again — PM",
+  "summary_en": "Shehbaz Sharif expressed hope that the talks \"will lead to a positive and final result\"",
+  "topic": "other"
+ },
+ {
+  "id": "e27605e203d4098e78b7019b6bc8d49b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229829",
+  "title_orig": "Macron-Burnham conversation shows Europe is in panic — Indian expert",
+  "text_orig": "According to Melkulangara Bhadrakumar, the content of the transcript \"doesn't come as a surprise\"",
+  "tags": [
+   "India"
+  ],
+  "published": "Fri, 04 Dec 2026 18:04:06 +0300",
+  "added": "2026-12-04T18:52",
+  "title_en": "Macron-Burnham conversation shows Europe is in panic — Indian expert",
+  "summary_en": "According to Melkulangara Bhadrakumar, the content of the transcript \"doesn't come as a surprise\"",
+  "topic": "other"
+ },
+ {
+  "id": "6f9e1ae652abddc320c8b51b92c0d81b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229811",
+  "title_orig": "Iran ready to talk with US, even as Trump breaks agreements — Pezeshkian",
+  "text_orig": "The Iranian president recalled that an agreement was prepared and signed during Islamabad talks",
+  "tags": [
+   "Pakistan",
+   "Iran"
+  ],
+  "published": "Fri, 04 Dec 2026 17:45:10 +0300",
+  "added": "2026-12-04T18:52",
+  "title_en": "Iran ready to talk with US, even as Trump breaks agreements — Pezeshkian",
+  "summary_en": "The Iranian president recalled that an agreement was prepared and signed during Islamabad talks",
+  "topic": "other"
+ },
+ {
+  "id": "5c4296c09ac51b40ddee29d45a09e206",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2229795",
+  "title_orig": "Iranian leader calls on ECO nations to create region-wide comprehensive security system",
+  "text_orig": "Masoud Pezeshkian emphasized the inadmissibility of using the land, airspace and capabilities of some countries in the region against others",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 04 Dec 2026 17:30:22 +0300",
+  "added": "2026-12-04T18:52",
+  "title_en": "Iranian leader calls on ECO nations to create region-wide comprehensive security system",
+  "summary_en": "Masoud Pezeshkian emphasized the inadmissibility of using the land, airspace and capabilities of some countries in the region against others",
+  "topic": "other"
+ },
+ {
   "id": "fab2dcffbff719eebdd432b6003febff",
   "source": "TASS (English)",
   "country": "Russia",
