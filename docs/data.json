@@ -1,5 +1,73 @@
 [
  {
+  "id": "8d07dfd4dd7afeebff82fa605bf52fb7",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230015",
+  "title_orig": "Iran to act in its own interests in resolving conflict — foreign minister",
+  "text_orig": "Abbas Araghchi said that friendly nations are offering assistance in resolving the conflict around Iran, including through mediation and relaying messages",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 05 Dec 2026 03:46:52 +0300",
+  "added": "2026-12-05T00:56",
+  "title_en": "Iran to act in its own interests in resolving conflict — foreign minister",
+  "summary_en": "Abbas Araghchi said that friendly nations are offering assistance in resolving the conflict around Iran, including through mediation and relaying messages",
+  "topic": "other"
+ },
+ {
+  "id": "5cf6f3fcd5902aeabe7f99f55f640c27",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261205/tramp-2136280276.html",
+  "title_orig": "Трамп заявил, что мирное соглашение с Ираном должно быть долгосрочным",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 05 Dec 2026 02:50:25 +0300",
+  "added": "2026-12-05T00:56",
+  "title_en": "Трамп заявил, что мирное соглашение с Ираном должно быть долгосрочным",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "1bd3757fb2218e3386afd5a9ddacb67d",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9164292",
+  "title_orig": "КСИР сообщил о подрыве нефтяного танкера восточнее Ормузского пролива",
+  "text_orig": "Нефтяной танкер подорвался на морской мине восточнее Ормузского пролива, заявили военно-морские силы Корпуса стражей Исламской революции Ирана (КСИР). По их версии, судно следовало маршрутом, который Тегеран не согласовал.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 05 Dec 2026 02:41:35 +0300",
+  "added": "2026-12-05T00:56",
+  "title_en": "КСИР сообщил о подрыве нефтяного танкера восточнее Ормузского пролива",
+  "summary_en": "Нефтяной танкер подорвался на морской мине восточнее Ормузского пролива, заявили военно-морские силы Корпуса стражей Исламской революции Ирана (КСИР). По их версии, судно следовало маршрутом, который Тегеран не согласовал.",
+  "topic": "other"
+ },
+ {
+  "id": "e5b7f8acb28cd66d39fa234e0fbf12d8",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/25/08/2026/6a8d67239a7947dba85a2eed",
+  "title_orig": "США уничтожили второй за неделю минный катер Ирана в Ормузском проливе",
+  "text_orig": "Американские военные уничтожили иранский безэкипажный катер, пытавшийся ставить мины в Ормузском проливе, сообщило Центральное командование ВС США (CENTCOM) в сети Х.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 05 Dec 2026 03:47:07 +0300",
+  "added": "2026-12-05T00:56",
+  "title_en": "США уничтожили второй за неделю минный катер Ирана в Ормузском проливе",
+  "summary_en": "Американские военные уничтожили иранский безэкипажный катер, пытавшийся ставить мины в Ормузском проливе, сообщило Центральное командование ВС США (CENTCOM) в сети Х.",
+  "topic": "other"
+ },
+ {
   "id": "f296b537ec8a9b68c33e7c85764bba5c",
   "source": "TASS (English)",
   "country": "Russia",
