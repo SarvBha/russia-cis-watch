@@ -1,5 +1,56 @@
 [
  {
+  "id": "d52882f22b5be972cde7171719533063",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2230173",
+  "title_orig": "Shijiazhuang, Russian Railways launch new cross-border route",
+  "text_orig": "The first China-Russia express train under this project with clothing and household appliances to Russia was launched on Saturday",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 05 Dec 2026 20:03:14 +0300",
+  "added": "2026-12-05T18:39",
+  "title_en": "Shijiazhuang, Russian Railways launch new cross-border route",
+  "summary_en": "The first China-Russia express train under this project with clothing and household appliances to Russia was launched on Saturday",
+  "topic": "other"
+ },
+ {
+  "id": "14b975b8f7e158ef9572e9a30aa0a721",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2230101",
+  "title_orig": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
+  "text_orig": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any preconditions or ultimatums\"",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 05 Dec 2026 16:17:43 +0300",
+  "added": "2026-12-05T18:39",
+  "title_en": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
+  "summary_en": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly a",
+  "topic": "other"
+ },
+ {
+  "id": "73f4ce189a4fbf2ef5abecc774202f4e",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9164440",
+  "title_orig": "Иран предложил создать систему коллективной безопасности в Персидском заливе",
+  "text_orig": "Тегеран считает необходимым сформировать новый региональный механизм коллективной безопасности в зоне Персидского залива. По мнению министра иностранных дел Ирана Аббаса Арагчи, такой подход позволит положить конец военному противостоянию на Ближнем Востоке.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 05 Dec 2026 16:52:23 +0300",
+  "added": "2026-12-05T18:39",
+  "title_en": "Иран предложил создать систему коллективной безопасности в Персидском заливе",
+  "summary_en": "Тегеран считает необходимым сформировать новый региональный механизм коллективной безопасности в зоне Персидского залива. По мнению министра иностранных дел Ирана Аббаса Арагчи, такой подход позволит положить конец военному противостоянию на Ближнем ",
+  "topic": "other"
+ },
+ {
   "id": "34d399a2add38fc87ffad6c31ef6865f",
   "source": "Kommersant",
   "country": "Russia",
