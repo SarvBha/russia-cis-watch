@@ -1,5 +1,90 @@
 [
  {
+  "id": "ae031e41ef95094e4bd15bea49701d70",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230249",
+  "title_orig": "Kim Jong Un’s visit to China historic — Rodong Sinmun",
+  "text_orig": "According to it, the trip contributed to further rapprochement of the peoples of the two countries, the protection of their common interests, and the maintenance of a favorable strategic environment",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 06 Dec 2026 08:15:47 +0300",
+  "added": "2026-12-06T06:52",
+  "title_en": "Kim Jong Un’s visit to China historic — Rodong Sinmun",
+  "summary_en": "According to it, the trip contributed to further rapprochement of the peoples of the two countries, the protection of their common interests, and the maintenance of a favorable strategic environment",
+  "topic": "other"
+ },
+ {
+  "id": "569bc9c465ab415443d374e41130c127",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230237",
+  "title_orig": "Friendly fire could have downed F-16 in Middle East — NYT",
+  "text_orig": "US officials told the newspaper that the military does not rule out that the aircraft was the target of an Iranian surface-to-air missile",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 06 Dec 2026 05:22:45 +0300",
+  "added": "2026-12-06T06:52",
+  "title_en": "Friendly fire could have downed F-16 in Middle East — NYT",
+  "summary_en": "US officials told the newspaper that the military does not rule out that the aircraft was the target of an Iranian surface-to-air missile",
+  "topic": "other"
+ },
+ {
+  "id": "01553fd1a4285fa97abdc34014727b6b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230215",
+  "title_orig": "US not to take on excessive burden to ensure security of its allies — Hegseth",
+  "text_orig": "The Defense secretary added that the US would prioritize the defense of the Western hemisphere \"while deterring China through strength, not confrontation\"",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 06 Dec 2026 01:54:30 +0300",
+  "added": "2026-12-06T06:52",
+  "title_en": "US not to take on excessive burden to ensure security of its allies — Hegseth",
+  "summary_en": "The Defense secretary added that the US would prioritize the defense of the Western hemisphere \"while deterring China through strength, not confrontation\"",
+  "topic": "other"
+ },
+ {
+  "id": "eedfa59f202a0e9ea88ce8bd9b0424fd",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9164544",
+  "title_orig": "Власти Ирана объяснили, почему Хаменеи не появляется на публике",
+  "text_orig": "Верховный лидер Ирана Моджтаба Хаменеи воздерживается от публичных появлений из соображений безопасности, однако сохраняет полный контроль над ситуацией в республике, сообщил на Дохийском форуме глава иранского МИД Аббас Аракчи. По его словам, у руководства страны налажена связь с господином Хаменеи, поэтому он регулярно получает доклады, дает указания и остается в курсе всех событий.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 06 Dec 2026 06:32:57 +0300",
+  "added": "2026-12-06T06:52",
+  "title_en": "Власти Ирана объяснили, почему Хаменеи не появляется на публике",
+  "summary_en": "Верховный лидер Ирана Моджтаба Хаменеи воздерживается от публичных появлений из соображений безопасности, однако сохраняет полный контроль над ситуацией в республике, сообщил на Дохийском форуме глава иранского МИД Аббас Аракчи. По его словам, у руко",
+  "topic": "other"
+ },
+ {
+  "id": "9ae3129d88327e42dc24451a8c6718fc",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9164542",
+  "title_orig": "Пентагон проверяет версию о крушении F-16 у Ирана из-за «дружественного огня»",
+  "text_orig": "Пентагон проверяет версию о том, что американский истребитель F-16, потерпевший крушение в районе Ормузского пролива, был по ошибке сбит силами ВВС США. Как пишут The Wall Street Journal и The New York Times со ссылкой на источники, основной версией военного командования сейчас является «дружественный огонь» — предполагается, что самолет мог поразить другой F-16.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 06 Dec 2026 05:39:28 +0300",
+  "added": "2026-12-06T06:52",
+  "title_en": "Пентагон проверяет версию о крушении F-16 у Ирана из-за «дружественного огня»",
+  "summary_en": "Пентагон проверяет версию о том, что американский истребитель F-16, потерпевший крушение в районе Ормузского пролива, был по ошибке сбит силами ВВС США. Как пишут The Wall Street Journal и The New York Times со ссылкой на источники, основной версией ",
+  "topic": "other"
+ },
+ {
   "id": "d52882f22b5be972cde7171719533063",
   "source": "TASS (English)",
   "country": "Russia",
