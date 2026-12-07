@@ -1,5 +1,125 @@
 [
  {
+  "id": "a3ae5078815bd21793315ad2385a452f",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230743",
+  "title_orig": "Araghchi says Iran to pay any price for its independence",
+  "text_orig": "Washington’s policy of applying the sanctions pressure on Tehran has yielded no results in the past and will not yield any in the future, the Iranian foreign minister said",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 15:40:58 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "Araghchi says Iran to pay any price for its independence",
+  "summary_en": "Washington’s policy of applying the sanctions pressure on Tehran has yielded no results in the past and will not yield any in the future, the Iranian foreign minister said",
+  "topic": "other"
+ },
+ {
+  "id": "3bfeef22c8592d98ed628f962abb4436",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230699",
+  "title_orig": "Iran possesses stronger defense capabilities than ever before — diplomat",
+  "text_orig": "Esmaeil Baghaei pointed to Tehran's increased experience",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 14:57:22 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "Iran possesses stronger defense capabilities than ever before — diplomat",
+  "summary_en": "Esmaeil Baghaei pointed to Tehran's increased experience",
+  "topic": "other"
+ },
+ {
+  "id": "771de558e29614c40cb1312481974986",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230677",
+  "title_orig": "Iran is both ready to defend itself, resume negotiations with US — diplomat",
+  "text_orig": "Esmaeil Baghaei said that Iran’s present-day key priority is to enhance its defense capabilities",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 14:03:31 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "Iran is both ready to defend itself, resume negotiations with US — diplomat",
+  "summary_en": "Esmaeil Baghaei said that Iran’s present-day key priority is to enhance its defense capabilities",
+  "topic": "other"
+ },
+ {
+  "id": "c90722bdd813474f3f645addd2cdb522",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230603",
+  "title_orig": "UNICEF delegation visits school, gym hit by strikes in Iran",
+  "text_orig": "The visit was organized at the invitation of the Iranian side",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 12:25:49 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "UNICEF delegation visits school, gym hit by strikes in Iran",
+  "summary_en": "The visit was organized at the invitation of the Iranian side",
+  "topic": "other"
+ },
+ {
+  "id": "d406f9f95408ef63c68efae96301b1c5",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261207/mid-2136717556.html",
+  "title_orig": "МИД Ирана вызвал посла Азербайджана после заявлений Алиева в Белом доме",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 14:44:29 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "МИД Ирана вызвал посла Азербайджана после заявлений Алиева в Белом доме",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "7651f5dcc1851cb01df4c363656e4c19",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9165236",
+  "title_orig": "Теракт на руднике Reko Diq обострил отношения Индии и Пакистана",
+  "text_orig": "Власти Пакистана расследуют громкий теракт на медно-золоторудном проекте Reko Diq в провинции Белуджистан, в результате которого погибли граждане Австралии и ЮАР. Нападение на рудник совершили боевики-белуджи, которых, по версии пакистанских властей, направляет Индия.",
+  "tags": [
+   "India",
+   "Pakistan"
+  ],
+  "published": "Mon, 07 Dec 2026 14:21:31 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "Теракт на руднике Reko Diq обострил отношения Индии и Пакистана",
+  "summary_en": "Власти Пакистана расследуют громкий теракт на медно-золоторудном проекте Reko Diq в провинции Белуджистан, в результате которого погибли граждане Австралии и ЮАР. Нападение на рудник совершили боевики-белуджи, которых, по версии пакистанских властей,",
+  "topic": "other"
+ },
+ {
+  "id": "55fdf5958d7758c4849a750668019005",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/07/12/2026/6b16a0dc8c9ef282635c922d",
+  "title_orig": "Тегеран вызвал посла Азербайджана после слов Алиева об иранской экономике",
+  "text_orig": "МИД Ирана вызвал посла Азербайджана после слов президента Ильхама Алиева об экономике страны.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 15:25:34 +0300",
+  "added": "2026-12-07T12:56",
+  "title_en": "Тегеран вызвал посла Азербайджана после слов Алиева об иранской экономике",
+  "summary_en": "МИД Ирана вызвал посла Азербайджана после слов президента Ильхама Алиева об экономике страны.",
+  "topic": "other"
+ },
+ {
   "id": "a71e57cf879c227460c7ee3aa82ab215",
   "source": "RBC",
   "country": "Russia",
