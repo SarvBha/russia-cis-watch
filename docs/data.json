@@ -1,5 +1,107 @@
 [
  {
+  "id": "fd0d80f3b3b279303b6e879bdcbac018",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2230949",
+  "title_orig": "US sees no need in resuming major combat operations against Iran — Vice President",
+  "text_orig": "The president of the US Donald Trump can use military options to change that, JD Vance said",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 07 Dec 2026 23:04:44 +0300",
+  "added": "2026-12-08T00:50",
+  "title_en": "US sees no need in resuming major combat operations against Iran — Vice President",
+  "summary_en": "The president of the US Donald Trump can use military options to change that, JD Vance said",
+  "topic": "other"
+ },
+ {
+  "id": "9c7233d592125303b1e3e74e671b6faf",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261208/tramp-2136832841.html",
+  "title_orig": "Трамп не планирует возобновлять военные действия против Ирана, пишут СМИ",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 08 Dec 2026 01:01:34 +0300",
+  "added": "2026-12-08T00:50",
+  "title_en": "Трамп не планирует возобновлять военные действия против Ирана, пишут СМИ",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "a92512e57372f4f3f95f115f60591d84",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9165722",
+  "title_orig": "Бессент считает, что к концу декабря Иран лишится нефтяных доходов",
+  "text_orig": "Иран к концу декабря полностью потеряет доходы от нефти, заявил министр финансов США Скотт Бессент в соцсети X. По его словам, это произойдет впервые за 47 лет.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 08 Dec 2026 03:31:43 +0300",
+  "added": "2026-12-08T00:50",
+  "title_en": "Бессент считает, что к концу декабря Иран лишится нефтяных доходов",
+  "summary_en": "Иран к концу декабря полностью потеряет доходы от нефти, заявил министр финансов США Скотт Бессент в соцсети X. По его словам, это произойдет впервые за 47 лет.",
+  "topic": "other"
+ },
+ {
+  "id": "91382f5759c3cafc8181ac6fa6ee899b",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9165694",
+  "title_orig": "Синдаров впервые проиграл Гукешу в матче за шахматную корону",
+  "text_orig": "Представитель Узбекистана Жавохир Синдаров впервые уступил действующему чемпиону мира, индийскому шахматисту Доммараджу Гукешу, в проходящем в Женеве матче за звание чемпиона мира по шахматам. Победу черными Гукеш одержал в 11-й партии на 68-м ходе.",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 07 Dec 2026 23:47:31 +0300",
+  "added": "2026-12-08T00:50",
+  "title_en": "Синдаров впервые проиграл Гукешу в матче за шахматную корону",
+  "summary_en": "Представитель Узбекистана Жавохир Синдаров впервые уступил действующему чемпиону мира, индийскому шахматисту Доммараджу Гукешу, в проходящем в Женеве матче за звание чемпиона мира по шахматам. Победу черными Гукеш одержал в 11-й партии на 68-м ходе.",
+  "topic": "other"
+ },
+ {
+  "id": "2a5cf534754620d486b60ad7b52f396a",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/557d18039a79477111621eed",
+  "title_orig": "В Индии сотни человек ищут тигра, сбежавшего из вольера зоопарка",
+  "text_orig": "В Индии третий день продолжаются поиски 12-летнего тигра, сбежавшего из вольера центра спасения и реабилитации диких животных при зоопарке Аригнар Анна в Вандалуре (штат Тамилнад), сообщает Press Trust of India (PTI).",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 07 Dec 2026 23:01:55 +0300",
+  "added": "2026-12-08T00:50",
+  "title_en": "В Индии сотни человек ищут тигра, сбежавшего из вольера зоопарка",
+  "summary_en": "В Индии третий день продолжаются поиски 12-летнего тигра, сбежавшего из вольера центра спасения и реабилитации диких животных при зоопарке Аригнар Анна в Вандалуре (штат Тамилнад), сообщает Press Trust of India (PTI).",
+  "topic": "other"
+ },
+ {
+  "id": "64645a6690f7994b15ef444aafefb563",
+  "source": "Eurasianet",
+  "country": "Central Asia / Caucasus",
+  "source_type": "independent media",
+  "url": "https://eurasianet.org/afghan-instability-clouding-connectivity-prospects-for-central-and-south-asia",
+  "title_orig": "Afghan instability clouding connectivity prospects for Central and South Asia",
+  "text_orig": "Forecast warns Afghanistan’s security woes may deepen this winter.",
+  "tags": [
+   "Afghanistan"
+  ],
+  "published": "Dec 7, 2026",
+  "added": "2026-12-08T00:50",
+  "title_en": "Afghan instability clouding connectivity prospects for Central and South Asia",
+  "summary_en": "Forecast warns Afghanistan’s security woes may deepen this winter.",
+  "topic": "other"
+ },
+ {
   "id": "d237575f32e9c178aad261460582a981",
   "source": "TASS (English)",
   "country": "Russia",
