@@ -1,5 +1,90 @@
 [
  {
+  "id": "e0ddcc6dddb737fc4b03c13c491ba0bd",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2231941",
+  "title_orig": "Japan uses fake pretexts trying to justify its militarization — Russian MFA",
+  "text_orig": "Maria Zakharova noted that in a recent interview, Japanese Defense Minister Shinjiro Koizumi tried to justify Tokyo’s plans for rapid military build-up by citing alleged threats from Russia, China, and North Korea",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 09 Dec 2026 15:13:41 +0300",
+  "added": "2026-12-09T13:16",
+  "title_en": "Japan uses fake pretexts trying to justify its militarization — Russian MFA",
+  "summary_en": "Maria Zakharova noted that in a recent interview, Japanese Defense Minister Shinjiro Koizumi tried to justify Tokyo’s plans for rapid military build-up by citing alleged threats from Russia, China, and North Korea",
+  "topic": "other"
+ },
+ {
+  "id": "29180d52302f971fc4c0c42e84511945",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/society/2231887",
+  "title_orig": "India to use elephants to capture tiger that escaped from zoo — newspaper",
+  "text_orig": "According to the report, the elephants are helping search teams navigate the rugged forest terrain and supporting operations involving large animals",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 09 Dec 2026 14:15:11 +0300",
+  "added": "2026-12-09T13:16",
+  "title_en": "India to use elephants to capture tiger that escaped from zoo — newspaper",
+  "summary_en": "According to the report, the elephants are helping search teams navigate the rugged forest terrain and supporting operations involving large animals",
+  "topic": "other"
+ },
+ {
+  "id": "ed78135e03962a936179226659ad2db0",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2231685",
+  "title_orig": "Iran confident Iraq will not yield to US pressure regarding sanctions — Araghchi",
+  "text_orig": "The peoples of Iran and Iraq are linked by deep historical, cultural, and religious ties, the minister noted",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 09 Dec 2026 10:47:44 +0300",
+  "added": "2026-12-09T13:16",
+  "title_en": "Iran confident Iraq will not yield to US pressure regarding sanctions — Araghchi",
+  "summary_en": "The peoples of Iran and Iraq are linked by deep historical, cultural, and religious ties, the minister noted",
+  "topic": "other"
+ },
+ {
+  "id": "85df5a38dc9bb9d2a9a720cc58f2febf",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2216082/rossiiskii-bespilotnik-garpiia-vpervye-pokazali-na-mezhdunarodnoi-vystavke-v-knr-izi",
+  "title_orig": "Российский беспилотник «Гарпия» впервые показали на международной выставке в КНР",
+  "text_orig": "Концерн воздушно-космической обороны «Алмаз-Антей» впервые представил на выставке Airshow China 2026 в Китае образец российского беспилотного летательного аппарата дальнего действия «Гарпия». Об этом «Известиям» 9 декабря сообщил директор департамента внешнеэкономической деятельности концерна Александр Обельчак.",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 09 Dec 2026 15:57:07 +0300",
+  "added": "2026-12-09T13:16",
+  "title_en": "Российский беспилотник «Гарпия» впервые показали на международной выставке в КНР",
+  "summary_en": "Концерн воздушно-космической обороны «Алмаз-Антей» впервые представил на выставке Airshow China 2026 в Китае образец российского беспилотного летательного аппарата дальнего действия «Гарпия». Об этом «Известиям» 9 декабря сообщил директор департамент",
+  "topic": "other"
+ },
+ {
+  "id": "3ad1bb8fb7efb173e13511685092c7fa",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6a8293679a7947d85564e7e9",
+  "title_orig": "Слонов в Индии отправили на поиски сбежавшего «тигра-людоеда». Видео",
+  "text_orig": "Тигр сбежал из вольера зоопарка в штате Тамилнад, его ищут пятый день. В операции задействовано более 500 человек, живые козы и два поисковых слона. Как пытаются поймать тигра — в материале РБК",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 09 Dec 2026 14:38:13 +0300",
+  "added": "2026-12-09T13:16",
+  "title_en": "Слонов в Индии отправили на поиски сбежавшего «тигра-людоеда». Видео",
+  "summary_en": "Тигр сбежал из вольера зоопарка в штате Тамилнад, его ищут пятый день. В операции задействовано более 500 человек, живые козы и два поисковых слона. Как пытаются поймать тигра — в материале РБК",
+  "topic": "other"
+ },
+ {
   "id": "43f55017b521ca935cbc734b222aa15a",
   "source": "TASS (English)",
   "country": "Russia",
