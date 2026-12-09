@@ -1,5 +1,56 @@
 [
  {
+  "id": "a59ce1af95cffc48dce484621e1ff870",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2231527",
+  "title_orig": "Another tanker strikes mine in Strait of Hormuz — Iranian military",
+  "text_orig": "The Strait of Hormuz \"is not a route for free passage,\" the Iranian military said",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 08 Dec 2026 21:51:54 +0300",
+  "added": "2026-12-09T00:57",
+  "title_en": "Another tanker strikes mine in Strait of Hormuz — Iranian military",
+  "summary_en": "The Strait of Hormuz \"is not a route for free passage,\" the Iranian military said",
+  "topic": "other"
+ },
+ {
+  "id": "eba982c402adf5481512cde9f4a896d5",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9166621",
+  "title_orig": "Генинспекторы США оценили затраты на войну с Ираном более чем в $46 млрд",
+  "text_orig": "США потратили более $46,6 млрд на военную кампанию против Ирана. Такую оценку дали генеральные инспекторы Пентагона, Госдепартамента и Агентства США по международному развитию в совместном докладе.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 09 Dec 2026 03:30:51 +0300",
+  "added": "2026-12-09T00:57",
+  "title_en": "Генинспекторы США оценили затраты на войну с Ираном более чем в $46 млрд",
+  "summary_en": "США потратили более $46,6 млрд на военную кампанию против Ирана. Такую оценку дали генеральные инспекторы Пентагона, Госдепартамента и Агентства США по международному развитию в совместном докладе.",
+  "topic": "other"
+ },
+ {
+  "id": "d0d0fa0809eb62ceda15237d1b24ee4d",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2215810/2026-12-09/kitai-stal-vtorym-po-populiarnosti-napravleniem-dlia-rossiiskikh-turistov",
+  "title_orig": "Китай стал вторым по популярности направлением для российских туристов",
+  "text_orig": "Китай занял второе место после Турции по популярности среди российских туристов благодаря введению безвизового режима. Об этом 8 декабря заявил спецпредставитель президента РФ по связям с международными организациями, сопредседатель Российско-китайского комитета мира, дружбы и развития Борис Титов на встрече с журналистами.",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 09 Dec 2026 00:42:55 +0300",
+  "added": "2026-12-09T00:57",
+  "title_en": "Китай стал вторым по популярности направлением для российских туристов",
+  "summary_en": "Китай занял второе место после Турции по популярности среди российских туристов благодаря введению безвизового режима. Об этом 8 декабря заявил спецпредставитель президента РФ по связям с международными организациями, сопредседатель Российско-китайск",
+  "topic": "other"
+ },
+ {
   "id": "f88b221d8b5852a458b17e0070b9d433",
   "source": "TASS (English)",
   "country": "Russia",
