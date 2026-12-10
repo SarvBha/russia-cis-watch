@@ -1,5 +1,90 @@
 [
  {
+  "id": "d20f1d868d723f3a7063cbabad1e758d",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2233251",
+  "title_orig": "EAEU creates conditions for companies to enter foreign markets — PM Mishustin",
+  "text_orig": "Negotiations on trade agreements with India and Tunisia are underway, Mikhail Mishustin said",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 10 Dec 2026 21:57:58 +0300",
+  "added": "2026-12-10T19:02",
+  "title_en": "EAEU creates conditions for companies to enter foreign markets — PM Mishustin",
+  "summary_en": "Negotiations on trade agreements with India and Tunisia are underway, Mikhail Mishustin said",
+  "topic": "other"
+ },
+ {
+  "id": "d174fbaa8f7d934e753d346f6eeebe37",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2233151",
+  "title_orig": "World leaders need dialogue to boost trust — Putin",
+  "text_orig": "Russian President Vladimir Putin, Chinese President Xi Jinping, and US leader Donald Trump held a trilateral meeting on the sidelines of the APEC summit in Shenzhen",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 17:52:59 +0300",
+  "added": "2026-12-10T19:02",
+  "title_en": "World leaders need dialogue to boost trust — Putin",
+  "summary_en": "Russian President Vladimir Putin, Chinese President Xi Jinping, and US leader Donald Trump held a trilateral meeting on the sidelines of the APEC summit in Shenzhen",
+  "topic": "other"
+ },
+ {
+  "id": "094b623a1114384404fcca71b3b4e24e",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2233143",
+  "title_orig": "Putin highly praises Chinese President Xi’s role in organizing trilateral summit meeting",
+  "text_orig": "The Russian president noted that some issues were important from the perspective of ensuring international stability",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 17:46:04 +0300",
+  "added": "2026-12-10T19:02",
+  "title_en": "Putin highly praises Chinese President Xi’s role in organizing trilateral summit meeting",
+  "summary_en": "The Russian president noted that some issues were important from the perspective of ensuring international stability",
+  "topic": "other"
+ },
+ {
+  "id": "983e8a6aea40adb48e2fb5cb08fd0463",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2233061",
+  "title_orig": "Russia, China, US show ability to reach agreements with Shenzhen declaration — Putin",
+  "text_orig": "The Russian leader highlighted that it was good that a joint document had been agreed on",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 16:51:19 +0300",
+  "added": "2026-12-10T19:02",
+  "title_en": "Russia, China, US show ability to reach agreements with Shenzhen declaration — Putin",
+  "summary_en": "The Russian leader highlighted that it was good that a joint document had been agreed on",
+  "topic": "other"
+ },
+ {
+  "id": "1de4968df5826fec4008ec433f67715a",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2233011",
+  "title_orig": "Putin says his meeting with US, China leaders not new Yalta",
+  "text_orig": "The Russian leader recalled that it was in Yalta that the victory over Nazism was recorded",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 16:25:40 +0300",
+  "added": "2026-12-10T19:02",
+  "title_en": "Putin says his meeting with US, China leaders not new Yalta",
+  "summary_en": "The Russian leader recalled that it was in Yalta that the victory over Nazism was recorded",
+  "topic": "other"
+ },
+ {
   "id": "ce109a0ebd557533dd089f983db33acc",
   "source": "TASS (English)",
   "country": "Russia",
