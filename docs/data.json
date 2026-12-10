@@ -1,5 +1,176 @@
 [
  {
+  "id": "ce109a0ebd557533dd089f983db33acc",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2232949",
+  "title_orig": "Putin says Russia offered Iran air defense systems",
+  "text_orig": "The Russian leader stressed that Moscow is giving priority to its own needs and is not currently exporting air defense systems",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 10 Dec 2026 15:53:40 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Putin says Russia offered Iran air defense systems",
+  "summary_en": "The Russian leader stressed that Moscow is giving priority to its own needs and is not currently exporting air defense systems",
+  "topic": "other"
+ },
+ {
+  "id": "342f29c32ff149e4b766fdb6b0b9f8c9",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2232337",
+  "title_orig": "China urges vigilance amid Japan’s offensive build-up — diplomat",
+  "text_orig": "According to a draft revision of Japan's security documents, Tokyo is planning to introduce exceptions to its long-standing ban on bringing nuclear weapons into the country",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 11:59:44 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "China urges vigilance amid Japan’s offensive build-up — diplomat",
+  "summary_en": "According to a draft revision of Japan's security documents, Tokyo is planning to introduce exceptions to its long-standing ban on bringing nuclear weapons into the country",
+  "topic": "other"
+ },
+ {
+  "id": "d3383351d939be52eb105214fa86b281",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261210/putin-2137561653.html",
+  "title_orig": "Путин допустил новую встречу с лидерами Китая и США",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 15:51:03 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин допустил новую встречу с лидерами Китая и США",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "f5dc782200684abd7ed8ee1b3c42a407",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9168237",
+  "title_orig": "Путин: в Шэньчжэне с Трампом и Си обсуждали вопросы, о которых пока рано говорить",
+  "text_orig": "Президент Владимир Путин, отвечая на вопрос спецкорреспондента «Ъ» Андрея Колесникова на прямой линии, заявил, что во время встречи на саммите АТЭС в Шэньчжэне с президентом США Дональдом Трампом и председателем КНР Си Цзиньпином обсуждались «некоторые вопрос», о которых пока рано говорить публично, но они являются важными. «Некоторые вопросы — рано об этом говорить — они с точки зрения международной стабильности являются на мой взгляд важными», — ответил Владимир Путин на вопрос о том, о чем договорились, что решили в Шэньчжэне.",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 16:18:42 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин: в Шэньчжэне с Трампом и Си обсуждали вопросы, о которых пока рано говорить",
+  "summary_en": "Президент Владимир Путин, отвечая на вопрос спецкорреспондента «Ъ» Андрея Колесникова на прямой линии, заявил, что во время встречи на саммите АТЭС в Шэньчжэне с президентом США Дональдом Трампом и председателем КНР Си Цзиньпином обсуждались «некотор",
+  "topic": "other"
+ },
+ {
+  "id": "b65b65caa31433c72dea1bb74319ef29",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9167966",
+  "title_orig": "Спутники зафиксировали формирование циклонов-близнецов рядом с Мальдивами",
+  "text_orig": "В Индийском океане рядом с экватором развивается редчайшее метеорологическое явление – формирование циклонов-близнецов. Его зафиксировали европейские и индийские метеорологические спутники.",
+  "tags": [
+   "India",
+   "Maldives"
+  ],
+  "published": "Thu, 10 Dec 2026 13:52:40 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Спутники зафиксировали формирование циклонов-близнецов рядом с Мальдивами",
+  "summary_en": "В Индийском океане рядом с экватором развивается редчайшее метеорологическое явление – формирование циклонов-близнецов. Его зафиксировали европейские и индийские метеорологические спутники.",
+  "topic": "other"
+ },
+ {
+  "id": "59d3308f5b7e3b7a347c91409d63e8a9",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9167585",
+  "title_orig": "Трамп отказался прекращать военную операцию против Ирана",
+  "text_orig": "Президент США Дональд Трамп выступил против прекращения конфликта с Ираном и вывода американских войск с Ближнего Востока. По его словам, «вернуть домой войска и уйти» требует Демократическая партия.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 10 Dec 2026 04:56:41 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Трамп отказался прекращать военную операцию против Ирана",
+  "summary_en": "Президент США Дональд Трамп выступил против прекращения конфликта с Ираном и вывода американских войск с Ближнего Востока. По его словам, «вернуть домой войска и уйти» требует Демократическая партия.",
+  "topic": "other"
+ },
+ {
+  "id": "67709feb0eaa5867f395c8e3edc50019",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2217056/video/putin-o-trekhstoronnei-vstreche-v-kitae",
+  "title_orig": "Путин о трехсторонней встрече в Китае",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 15:53:14 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин о трехсторонней встрече в Китае",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "31dc01f5101affd860ceefd079e75439",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2217052/2026-12-10/putin-otkazalsia-sravnivat-vstrechu-s-trampom-i-si-tczinpinom-s-ialtoi",
+  "title_orig": "Путин отказался сравнивать встречу с Трампом и Си Цзиньпином с Ялтой",
+  "text_orig": "Президент России Владимир Путин заявил, что встречу с лидерами США и Китая Дональдом Трампом и Си Цзиньпином в Шэньчжэне нельзя сравнивать с Ялтинской конференцией 1945 года. Об этом глава государства сообщил 10 декабря.",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 15:49:48 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин отказался сравнивать встречу с Трампом и Си Цзиньпином с Ялтой",
+  "summary_en": "Президент России Владимир Путин заявил, что встречу с лидерами США и Китая Дональдом Трампом и Си Цзиньпином в Шэньчжэне нельзя сравнивать с Ялтинской конференцией 1945 года. Об этом глава государства сообщил 10 декабря.",
+  "topic": "other"
+ },
+ {
+  "id": "0eb0e8a65c139b96dff4b40700bda845",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/10/12/2026/6b1aa23f26931962b5f72e7b",
+  "title_orig": "Путин ответил на вопрос, была ли встреча с Си и Трампом новой «Ялтой»",
+  "text_orig": "Президент России Владимир Путин заявил, что встреча с председателем КНР Си Цзиньпином и главой Белого дома Дональдом Трампом «никакая не Ялта».",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 10 Dec 2026 16:03:53 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин ответил на вопрос, была ли встреча с Си и Трампом новой «Ялтой»",
+  "summary_en": "Президент России Владимир Путин заявил, что встреча с председателем КНР Си Цзиньпином и главой Белого дома Дональдом Трампом «никакая не Ялта».",
+  "topic": "other"
+ },
+ {
+  "id": "b0fa373e1b64a65105c9cf0367aab2b2",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b1a94451ee289d3f0d8b52e",
+  "title_orig": "Путин рассказал, как Иран отказывался покупать системы ПВО в России",
+  "text_orig": "Иранские власти отказались от поставок российских систем ПВО, так как посчитали это нецелесообразным, рассказал Путин. Он отметил, что Россия не будет поставлять ПВО за границу, пока не удовлетворит свои потребности",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 10 Dec 2026 15:23:56 +0300",
+  "added": "2026-12-10T13:25",
+  "title_en": "Путин рассказал, как Иран отказывался покупать системы ПВО в России",
+  "summary_en": "Иранские власти отказались от поставок российских систем ПВО, так как посчитали это нецелесообразным, рассказал Путин. Он отметил, что Россия не будет поставлять ПВО за границу, пока не удовлетворит свои потребности",
+  "topic": "other"
+ },
+ {
   "id": "171868afbe294223ec466a44c4654402",
   "source": "Izvestia",
   "country": "Russia",
