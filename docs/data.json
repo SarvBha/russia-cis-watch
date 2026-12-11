@@ -1,5 +1,56 @@
 [
  {
+  "id": "3ffcd540c09af5539ff485cd3a828336",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2233281",
+  "title_orig": "Iran receives assurances that there are no threats from Iraqi Kurdistan — top diplomat",
+  "text_orig": "Iranian Foreign Minister Abbas Araghchi stressed that Tehran is committed to preserving the neighboring country’s unity and territorial integrity and stands for settling any disputes through dialogue",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 10 Dec 2026 23:20:00 +0300",
+  "added": "2026-12-11T01:03",
+  "title_en": "Iran receives assurances that there are no threats from Iraqi Kurdistan — top diplomat",
+  "summary_en": "Iranian Foreign Minister Abbas Araghchi stressed that Tehran is committed to preserving the neighboring country’s unity and territorial integrity and stands for settling any disputes through dialogue",
+  "topic": "other"
+ },
+ {
+  "id": "2a8ee64092c7fbf9ebd69ae8b13cb3e8",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261211/ssha-iran-2137671106.html",
+  "title_orig": "США и Иран ведут закулисные переговоры, заявил американский дипломат",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 11 Dec 2026 03:19:19 +0300",
+  "added": "2026-12-11T01:03",
+  "title_en": "США и Иран ведут закулисные переговоры, заявил американский дипломат",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "9f7fb6e3a6019e93199da76f5b594518",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9168510",
+  "title_orig": "Жавохир Синдаров стал чемпионом мира по шахматам",
+  "text_orig": "21-летний гроссмейстер из Узбекистана Жавохир Синдаров стал 19-м чемпионом мира по шахматам. Он обыграл индийского гроссмейстера Гукеша Доммараджу со счетом 7,5:5,5.",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 10 Dec 2026 22:41:45 +0300",
+  "added": "2026-12-11T01:03",
+  "title_en": "Жавохир Синдаров стал чемпионом мира по шахматам",
+  "summary_en": "21-летний гроссмейстер из Узбекистана Жавохир Синдаров стал 19-м чемпионом мира по шахматам. Он обыграл индийского гроссмейстера Гукеша Доммараджу со счетом 7,5:5,5.",
+  "topic": "other"
+ },
+ {
   "id": "d20f1d868d723f3a7063cbabad1e758d",
   "source": "TASS (English)",
   "country": "Russia",
