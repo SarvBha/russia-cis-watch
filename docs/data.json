@@ -1,5 +1,57 @@
 [
  {
+  "id": "0887705b25cc1e49146975007b73796b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2233711",
+  "title_orig": "France wants US, China, EU to coordinate on AI guardrails — foreign minister",
+  "text_orig": "Jean-Noel Barrot believes that European countries can influence international discussions on the matter thanks to their investment in AI development",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 11 Dec 2026 17:00:54 +0300",
+  "added": "2026-12-11T18:59",
+  "title_en": "France wants US, China, EU to coordinate on AI guardrails — foreign minister",
+  "summary_en": "Jean-Noel Barrot believes that European countries can influence international discussions on the matter thanks to their investment in AI development",
+  "topic": "other"
+ },
+ {
+  "id": "37b18091577079da112a989f3698b876",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261211/putin-2137863817.html",
+  "title_orig": "Путин и Трамп еще в Китае договорились созвониться перед саммитом G20",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 11 Dec 2026 20:40:43 +0300",
+  "added": "2026-12-11T19:00",
+  "title_en": "Путин и Трамп еще в Китае договорились созвониться перед саммитом G20",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "0a8190b8ade96f7cad4f5b3d5a7c56bf",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b1a87587ac5309d38ae16d1",
+  "title_orig": "В Индии снимок рукопожатия Путина, Моди и Си назвали кадром 2026 года",
+  "text_orig": "Фотографию рукопожатия президента России Владимира Путина, премьер-министра Индии Нарендры Моди и председателя КНР Си Цзиньпина на саммите БРИКС в Нью-Дели включили в подборку десяти снимков главных событий 2026 года.",
+  "tags": [
+   "India",
+   "China"
+  ],
+  "published": "Fri, 11 Dec 2026 19:54:38 +0300",
+  "added": "2026-12-11T19:00",
+  "title_en": "В Индии снимок рукопожатия Путина, Моди и Си назвали кадром 2026 года",
+  "summary_en": "Фотографию рукопожатия президента России Владимира Путина, премьер-министра Индии Нарендры Моди и председателя КНР Си Цзиньпина на саммите БРИКС в Нью-Дели включили в подборку десяти снимков главных событий 2026 года.",
+  "topic": "other"
+ },
+ {
   "id": "1228ee7bb78d175cd482a51dd584cd05",
   "source": "TASS (English)",
   "country": "Russia",
