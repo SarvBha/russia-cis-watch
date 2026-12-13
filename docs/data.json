@@ -1,5 +1,73 @@
 [
  {
+  "id": "266609c5ccfc7c14184948d78bfaeb56",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/society/2234247",
+  "title_orig": "Tiger that escaped from zoo in southern India recaptured after nine-day search",
+  "text_orig": "Tamil Nadu authorities launched a massive search operation, even enlisting the help of a specially trained elephant",
+  "tags": [
+   "India"
+  ],
+  "published": "Sun, 13 Dec 2026 13:13:32 +0300",
+  "added": "2026-12-13T12:56",
+  "title_en": "Tiger that escaped from zoo in southern India recaptured after nine-day search",
+  "summary_en": "Tamil Nadu authorities launched a massive search operation, even enlisting the help of a specially trained elephant",
+  "topic": "other"
+ },
+ {
+  "id": "3333b78badd2d7a6d2c72844ba04434b",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9183708",
+  "title_orig": "Глава МИД Ирана посетил Ливию впервые за 15 лет и отправится в Нигер",
+  "text_orig": "Министр иностранных дел Ирана Аббас Арагчи вечером 12 декабря прибыл в Триполи. Ливия впервые за 15 лет приняла главу иранского МИД.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 13 Dec 2026 14:15:37 +0300",
+  "added": "2026-12-13T12:56",
+  "title_en": "Глава МИД Ирана посетил Ливию впервые за 15 лет и отправится в Нигер",
+  "summary_en": "Министр иностранных дел Ирана Аббас Арагчи вечером 12 декабря прибыл в Триполи. Ливия впервые за 15 лет приняла главу иранского МИД.",
+  "topic": "other"
+ },
+ {
+  "id": "981b9ca1f6eee265d387331f38943555",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9183656",
+  "title_orig": "КСИР заявил о подрыве трех танкеров в Ормузском проливе",
+  "text_orig": "Три нефтяных танкера подорвались на морских минах и загорелись в Ормузском проливе в ночь на 13 декабря, заявили ВМС Корпуса стражей Исламской революции (КСИР) Ирана. По их утверждению, суда следовали по не разрешенным Тегераном маршрутам под прикрытием американской военной авиации.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 13 Dec 2026 12:09:51 +0300",
+  "added": "2026-12-13T12:56",
+  "title_en": "КСИР заявил о подрыве трех танкеров в Ормузском проливе",
+  "summary_en": "Три нефтяных танкера подорвались на морских минах и загорелись в Ормузском проливе в ночь на 13 декабря, заявили ВМС Корпуса стражей Исламской революции (КСИР) Ирана. По их утверждению, суда следовали по не разрешенным Тегераном маршрутам под прикрыт",
+  "topic": "other"
+ },
+ {
+  "id": "9d1f1662d6f3a411926bf6c0dd8821c8",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9183594",
+  "title_orig": "Канада и Индия заключили соглашение о свободной торговле",
+  "text_orig": "Канада и Индия договорились снизить либо отменить пошлины более чем по 95% товарных позиций. Эти условия закреплены в заключенном странами соглашении о свободной торговле, сообщает Associated Press (AP).",
+  "tags": [
+   "India"
+  ],
+  "published": "Sun, 13 Dec 2026 07:36:19 +0300",
+  "added": "2026-12-13T12:56",
+  "title_en": "Канада и Индия заключили соглашение о свободной торговле",
+  "summary_en": "Канада и Индия договорились снизить либо отменить пошлины более чем по 95% товарных позиций. Эти условия закреплены в заключенном странами соглашении о свободной торговле, сообщает Associated Press (AP).",
+  "topic": "other"
+ },
+ {
   "id": "901c19e4602bf31b1ddaf35967a0a37b",
   "source": "Kommersant",
   "country": "Russia",
