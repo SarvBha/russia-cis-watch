@@ -1,5 +1,141 @@
 [
  {
+  "id": "2cd702856a25deb31d36ceaf0cca9c43",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2234617",
+  "title_orig": "Middle East needs security pact involving all region's nations, Iran included — diplomat",
+  "text_orig": "According to Iraqi Foreign Minister Fuad Hussein, his country has already suggested that these countries hold a meeting in Baghdad to discuss regional security issues",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 15:24:32 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "Middle East needs security pact involving all region's nations, Iran included — diplomat",
+  "summary_en": "According to Iraqi Foreign Minister Fuad Hussein, his country has already suggested that these countries hold a meeting in Baghdad to discuss regional security issues",
+  "topic": "other"
+ },
+ {
+  "id": "79bfc474519bf1d828755e9a800bc29b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2234575",
+  "title_orig": "EU adjusts rhetoric on Russia in talks with China",
+  "text_orig": "European Commission President Ursula von der Leyen and European Council President Antonio Costa called on China to support a credible path toward peace",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 14:10:01 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "EU adjusts rhetoric on Russia in talks with China",
+  "summary_en": "European Commission President Ursula von der Leyen and European Council President Antonio Costa called on China to support a credible path toward peace",
+  "topic": "other"
+ },
+ {
+  "id": "43d885a931ce0577b04f6c66a8997e97",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184471",
+  "title_orig": "Руководство ЕС сменило риторику по России на переговорах с Китаем в США",
+  "text_orig": "Руководство Евросоюза воздержалось от критики сотрудничества России и Китая по итога встречи с председателем КНР Си Цзиньпином в Майами. Совместное заявление главы Евросовета Антониу Кошты и председателя Еврокомиссии Урсулы фон дер Ляйен опубликовано на сайте Совета ЕС.",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 13:55:08 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "Руководство ЕС сменило риторику по России на переговорах с Китаем в США",
+  "summary_en": "Руководство Евросоюза воздержалось от критики сотрудничества России и Китая по итога встречи с председателем КНР Си Цзиньпином в Майами. Совместное заявление главы Евросовета Антониу Кошты и председателя Еврокомиссии Урсулы фон дер Ляйен опубликовано",
+  "topic": "other"
+ },
+ {
+  "id": "349bd5bd077449108c76ca4087e2f533",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184457",
+  "title_orig": "SZ: Мерц попросил Си Цзиньпина оказать давление на Россию из-за Украины",
+  "text_orig": "Канцлер Германии Фридрих Мерц призвал председателя КНР Си Цзиньпина использовать влияние страны для давления на Россию по вопросу конфликта на Украине. Эту тему стороны обсуждали на встрече перед саммитом «Группы двадцати» (G20), сообщила Suddeutsche Zeitung (SZ).",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 13:34:01 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "SZ: Мерц попросил Си Цзиньпина оказать давление на Россию из-за Украины",
+  "summary_en": "Канцлер Германии Фридрих Мерц призвал председателя КНР Си Цзиньпина использовать влияние страны для давления на Россию по вопросу конфликта на Украине. Эту тему стороны обсуждали на встрече перед саммитом «Группы двадцати» (G20), сообщила Suddeutsche",
+  "topic": "other"
+ },
+ {
+  "id": "b767497a2a51ac29edf74d659b6baf54",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184310",
+  "title_orig": "Axios: саудовский министр обороны призвал Трампа к деэскалации войны с Ираном",
+  "text_orig": "Министр обороны Саудовской Аравии принц Халид бен Сальман призвал президента США Дональда Трампа к деэскалации в отношениях с Ираном и стабилизации ситуации на Ближнем Востоке. Как сообщило издание Axios со ссылкой на высокопоставленных саудовских чиновников, министр заявил это на встрече с господином Трампом в Майами 13 декабря.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 12:57:16 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "Axios: саудовский министр обороны призвал Трампа к деэскалации войны с Ираном",
+  "summary_en": "Министр обороны Саудовской Аравии принц Халид бен Сальман призвал президента США Дональда Трампа к деэскалации в отношениях с Ираном и стабилизации ситуации на Ближнем Востоке. Как сообщило издание Axios со ссылкой на высокопоставленных саудовских чи",
+  "topic": "other"
+ },
+ {
+  "id": "2334d88ff25fb0c5525c5979a417b9bc",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184161",
+  "title_orig": "Иран сообщил о подрыве трех танкеров на минах в Ормузском проливе",
+  "text_orig": "Три нефтяных танкера подорвались на минах в восточной части Ормузского пролива. Суда загорелись и не смогли продолжать движение, сообщила пресс-служба военно-морских сил (ВМС) Ирана.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 11:48:10 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "Иран сообщил о подрыве трех танкеров на минах в Ормузском проливе",
+  "summary_en": "Три нефтяных танкера подорвались на минах в восточной части Ормузского пролива. Суда загорелись и не смогли продолжать движение, сообщила пресс-служба военно-морских сил (ВМС) Ирана.",
+  "topic": "other"
+ },
+ {
+  "id": "f23e943f32fb96deecf6cf438df48ea9",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184201",
+  "title_orig": "Пакистан заинтересовался опытом ЦРПТ в борьбе с контрафактом",
+  "text_orig": "Делегация Центра развития перспективных технологий (ЦРПТ), оператора системы «Честный знак», провела переговоры с премьер-министром Пакистана Шахбазом Шарифом и министром финансов Мухаммадом Аурангзебом. Делегацию возглавил председатель совета директоров ЦРПТ Михаил Дубин.",
+  "tags": [
+   "Pakistan"
+  ],
+  "published": "Mon, 14 Dec 2026 11:28:25 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "Пакистан заинтересовался опытом ЦРПТ в борьбе с контрафактом",
+  "summary_en": "Делегация Центра развития перспективных технологий (ЦРПТ), оператора системы «Честный знак», провела переговоры с премьер-министром Пакистана Шахбазом Шарифом и министром финансов Мухаммадом Аурангзебом. Делегацию возглавил председатель совета директ",
+  "topic": "other"
+ },
+ {
+  "id": "e0ec73a182d2e7a66a95f81345a5734b",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/23/11/2026/6b0465c4041ba324514bd557",
+  "title_orig": "DPA узнало о просьбе Мерца к Си повлиять на позицию России по Украине",
+  "text_orig": "По данным DPA, Мерц попросил Си Цзиньпина «задействовать свое влияние» на Москву для прекращения конфликта перед саммитом G20. Пекин выступает за прекращение боевых действий, Москва настаивает на устранении первопричин конфликта",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 15:14:30 +0300",
+  "added": "2026-12-14T13:35",
+  "title_en": "DPA узнало о просьбе Мерца к Си повлиять на позицию России по Украине",
+  "summary_en": "По данным DPA, Мерц попросил Си Цзиньпина «задействовать свое влияние» на Москву для прекращения конфликта перед саммитом G20. Пекин выступает за прекращение боевых действий, Москва настаивает на устранении первопричин конфликта",
+  "topic": "other"
+ },
+ {
   "id": "f6e502ab986f97c717f4e59b2bf4b816",
   "source": "TASS (English)",
   "country": "Russia",
