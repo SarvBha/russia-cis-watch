@@ -1,5 +1,141 @@
 [
  {
+  "id": "f6e502ab986f97c717f4e59b2bf4b816",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2234403",
+  "title_orig": "Indian airline IndiGo cancels 281 flights due to Microsoft services outage",
+  "text_orig": "The airline said it was taking steps to adjust its flight schedule to minimize inconvenience to passengers",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 08:52:28 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Indian airline IndiGo cancels 281 flights due to Microsoft services outage",
+  "summary_en": "The airline said it was taking steps to adjust its flight schedule to minimize inconvenience to passengers",
+  "topic": "other"
+ },
+ {
+  "id": "1feabb0ceb22077fcc9aba0f6cc9d352",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/emergencies/2234387",
+  "title_orig": "Two miners killed, 48 trapped in coal mine explosion in India",
+  "text_orig": "According to preliminary data, 82 workers were at the facility when the explosion occurred on Sunday evening",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 07:19:21 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Two miners killed, 48 trapped in coal mine explosion in India",
+  "summary_en": "According to preliminary data, 82 workers were at the facility when the explosion occurred on Sunday evening",
+  "topic": "other"
+ },
+ {
+  "id": "6d7d9e8afd04fafce4e46fcae4f196f7",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2234365",
+  "title_orig": "Democrats’ actions could lead to US defeat in conflict with Iran — Trump",
+  "text_orig": "According to the US president, possible attempts by the opposition Democratic Party to restrict military funding are \"the only way we can lose the war\"",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 05:33:39 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Democrats’ actions could lead to US defeat in conflict with Iran — Trump",
+  "summary_en": "According to the US president, possible attempts by the opposition Democratic Party to restrict military funding are \"the only way we can lose the war\"",
+  "topic": "other"
+ },
+ {
+  "id": "8240c5e18a261b42660616bce9f86c10",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2234363",
+  "title_orig": "Trump suggests US could intensify military operations against Iran",
+  "text_orig": "According to the official, the US could go on the offensive \"and just finish it all off\"",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 05:29:13 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Trump suggests US could intensify military operations against Iran",
+  "summary_en": "According to the official, the US could go on the offensive \"and just finish it all off\"",
+  "topic": "other"
+ },
+ {
+  "id": "119a99813d1ed2f9d3daba5720614aa8",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261214/ritorika-2138187416.html",
+  "title_orig": "Руководство ЕС сменило риторику по России на переговорах с Китаем в США",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 09:15:26 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Руководство ЕС сменило риторику по России на переговорах с Китаем в США",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "169c4115dc1b838537989fd9e95bb1fb",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9184107",
+  "title_orig": "Си Цзиньпин и Мерц обсудили украинский конфликт на встрече в Майами",
+  "text_orig": "Российско-украинский конфликт стал одной из тем встречи председателя КНР Си Цзиньпина с канцлером Германии Фридрихом Мерцем в Майами. Об этом сообщило Центральное телевидение Китая.",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 14 Dec 2026 10:13:09 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "Си Цзиньпин и Мерц обсудили украинский конфликт на встрече в Майами",
+  "summary_en": "Российско-украинский конфликт стал одной из тем встречи председателя КНР Си Цзиньпина с канцлером Германии Фридрихом Мерцем в Майами. Об этом сообщило Центральное телевидение Китая.",
+  "topic": "other"
+ },
+ {
+  "id": "c55fc76023f5f1e64a62d62d3d7e63a9",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9183961",
+  "title_orig": "В Индии двое рабочих погибли при взрыве на угольной шахте",
+  "text_orig": "В Бенгалии на востоке Индии произошел взрыв на угольной шахте. Два человека погибли.",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 04:22:32 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "В Индии двое рабочих погибли при взрыве на угольной шахте",
+  "summary_en": "В Бенгалии на востоке Индии произошел взрыв на угольной шахте. Два человека погибли.",
+  "topic": "other"
+ },
+ {
+  "id": "81ec1f4f252a3a09d58e2f3df1589ae2",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/technology_and_media/13/11/2026/6af6d9cd6e6bd5856c94e4ed",
+  "title_orig": "В Индии из-за сбоя в Microsoft Azure отменили более 250 рейсов",
+  "text_orig": "В работе облачных сервисов Microsoft Azure произошел новый масштабный сбой, из-за которого крупнейшая авиакомпания Индии IndiGo отменила более 250 рейсов, сообщает CNBC.",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 08:55:19 +0300",
+  "added": "2026-12-14T07:53",
+  "title_en": "В Индии из-за сбоя в Microsoft Azure отменили более 250 рейсов",
+  "summary_en": "В работе облачных сервисов Microsoft Azure произошел новый масштабный сбой, из-за которого крупнейшая авиакомпания Индии IndiGo отменила более 250 рейсов, сообщает CNBC.",
+  "topic": "other"
+ },
+ {
   "id": "7d0a6bb7b6b98c06649a412bf504b9e2",
   "source": "TASS (English)",
   "country": "Russia",
