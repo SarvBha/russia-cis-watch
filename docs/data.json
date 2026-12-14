@@ -1,5 +1,90 @@
 [
  {
+  "id": "7d0a6bb7b6b98c06649a412bf504b9e2",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2234329",
+  "title_orig": "Five oil tankers strike mines in Strait of Hormuz during day — IRGC",
+  "text_orig": "The Iranian military reiterated that the entire Strait of Hormuz is controlled by the IRGC Navy",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 13 Dec 2026 23:26:06 +0300",
+  "added": "2026-12-14T01:06",
+  "title_en": "Five oil tankers strike mines in Strait of Hormuz during day — IRGC",
+  "summary_en": "The Iranian military reiterated that the entire Strait of Hormuz is controlled by the IRGC Navy",
+  "topic": "other"
+ },
+ {
+  "id": "0fca6e3cfc75252256fec5cf95aa6e8e",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9183958",
+  "title_orig": "США опровергли заявление Ирана о подрыве пяти танкеров в Ормузском проливе",
+  "text_orig": "Центральное командование Вооруженных сил США (CENTCOM) отвергло заявление властей Ирана о том, что при проходе через Ормузский пролив подорвались пять танкеров. «Ни одно судно никогда не подрывалось на морских минах при следовании по международно признанным судоходным путям в Ормузском проливе»,-- указано в заявлении командования в соцсети X.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 14 Dec 2026 03:44:47 +0300",
+  "added": "2026-12-14T01:06",
+  "title_en": "США опровергли заявление Ирана о подрыве пяти танкеров в Ормузском проливе",
+  "summary_en": "Центральное командование Вооруженных сил США (CENTCOM) отвергло заявление властей Ирана о том, что при проходе через Ормузский пролив подорвались пять танкеров. «Ни одно судно никогда не подрывалось на морских минах при следовании по международно при",
+  "topic": "other"
+ },
+ {
+  "id": "c9ce9a15d84269eb71dc8df9aa00e65c",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/14/12/2026/6b1f3281b33e5ec0ed61f645",
+  "title_orig": "Трамп рассказал, что намерен обсудить вопросы войны и мира на саммите G20",
+  "text_orig": "Президент США Дональд Трамп сообщил, что на саммите G20 лидеры обсудят вопросы торговли, войны и мира, его слов приводит India Today.",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 03:07:25 +0300",
+  "added": "2026-12-14T01:06",
+  "title_en": "Трамп рассказал, что намерен обсудить вопросы войны и мира на саммите G20",
+  "summary_en": "Президент США Дональд Трамп сообщил, что на саммите G20 лидеры обсудят вопросы торговли, войны и мира, его слов приводит India Today.",
+  "topic": "other"
+ },
+ {
+  "id": "bed8314cd878a062bf28ceddcf895132",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6aaac7ec589300f636cbb37f",
+  "title_orig": "Взрыв произошел в шахте на востоке Индии",
+  "text_orig": "В результате взрыва на угольной шахте в регионе Бенгалия на востоке Индии погибли два горняка.",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 14 Dec 2026 01:59:55 +0300",
+  "added": "2026-12-14T01:06",
+  "title_en": "Взрыв произошел в шахте на востоке Индии",
+  "summary_en": "В результате взрыва на угольной шахте в регионе Бенгалия на востоке Индии погибли два горняка.",
+  "topic": "other"
+ },
+ {
+  "id": "c1ddd73ca0734e2828348b7d7abce802",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b1d7f456c62b83f828052b1",
+  "title_orig": "Трамп опубликовал видео прибытия Си на саммит G20",
+  "text_orig": "Китайский лидер Си Цзиньпин прибыл в США для участия в саммите G20, который пройдет 14-15 декабря в Майами.",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 13 Dec 2026 23:38:04 +0300",
+  "added": "2026-12-14T01:06",
+  "title_en": "Трамп опубликовал видео прибытия Си на саммит G20",
+  "summary_en": "Китайский лидер Си Цзиньпин прибыл в США для участия в саммите G20, который пройдет 14-15 декабря в Майами.",
+  "topic": "other"
+ },
+ {
   "id": "60dbba43ce092de4663dc2d34feed24b",
   "source": "TASS (English)",
   "country": "Russia",
