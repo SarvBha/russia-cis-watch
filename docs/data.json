@@ -1,5 +1,73 @@
 [
  {
+  "id": "677e27e1d547a90024e82e958c59bd47",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2235119",
+  "title_orig": "Iran, Sahel states agree to establish strategic defense partnership",
+  "text_orig": "The sides expressed their willingness to step up efforts to combat terrorism and counter interference in their domestic affairs",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 15 Dec 2026 10:04:26 +0300",
+  "added": "2026-12-15T07:33",
+  "title_en": "Iran, Sahel states agree to establish strategic defense partnership",
+  "summary_en": "The sides expressed their willingness to step up efforts to combat terrorism and counter interference in their domestic affairs",
+  "topic": "other"
+ },
+ {
+  "id": "eb524304f08897ca92f94594683e8aa8",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9185132",
+  "title_orig": "Премьер Индии на G20 предложил новую расшифровку ВВП",
+  "text_orig": "Странам G20 необходимо переосмыслить понятие валового внутреннего продукта (ВВП), заявил премьер-министр Индии Нарендра Моди. Он призвал перейти к «более ориентированному на человека подходу».",
+  "tags": [
+   "India"
+  ],
+  "published": "Tue, 15 Dec 2026 08:14:32 +0300",
+  "added": "2026-12-15T07:33",
+  "title_en": "Премьер Индии на G20 предложил новую расшифровку ВВП",
+  "summary_en": "Странам G20 необходимо переосмыслить понятие валового внутреннего продукта (ВВП), заявил премьер-министр Индии Нарендра Моди. Он призвал перейти к «более ориентированному на человека подходу».",
+  "topic": "other"
+ },
+ {
+  "id": "2b7a7e3bfcccdb9285a163bc4d9d0735",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9185090",
+  "title_orig": "Fox: США отразили атаку Ирана на авиабазу Али аль-Салем в Кувейте",
+  "text_orig": "Американские военные отразили иранскую атаку на авиабазу Али аль-Салем в Кувейте, которую используют США. Об этом сообщил Fox News со ссылкой на источник.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 15 Dec 2026 06:22:22 +0300",
+  "added": "2026-12-15T07:33",
+  "title_en": "Fox: США отразили атаку Ирана на авиабазу Али аль-Салем в Кувейте",
+  "summary_en": "Американские военные отразили иранскую атаку на авиабазу Али аль-Салем в Кувейте, которую используют США. Об этом сообщил Fox News со ссылкой на источник.",
+  "topic": "other"
+ },
+ {
+  "id": "6fc1558ed099287d2643d3f4ba5f322f",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9185081",
+  "title_orig": "Глава МИД Шри-Ланки посетит Москву с рабочим визитом",
+  "text_orig": "Министр иностранных дел, трудоустройства за рубежом и туризма Шри-Ланки Виджит Херат 15–18 декабря совершит рабочую поездку в Москву. Его пригласил глава российского МИД Сергей Лавров.",
+  "tags": [
+   "Sri Lanka"
+  ],
+  "published": "Tue, 15 Dec 2026 04:24:59 +0300",
+  "added": "2026-12-15T07:33",
+  "title_en": "Глава МИД Шри-Ланки посетит Москву с рабочим визитом",
+  "summary_en": "Министр иностранных дел, трудоустройства за рубежом и туризма Шри-Ланки Виджит Херат 15–18 декабря совершит рабочую поездку в Москву. Его пригласил глава российского МИД Сергей Лавров.",
+  "topic": "other"
+ },
+ {
   "id": "9085e9b93e086acc2f69d402e293a188",
   "source": "TASS (English)",
   "country": "Russia",
