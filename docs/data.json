@@ -1,5 +1,22 @@
 [
  {
+  "id": "70f65840952916f3f74bc885d331a8be",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2235883",
+  "title_orig": "US, Chinese leaders’ meeting lasted over 2.5 hours — White House",
+  "text_orig": "No further details were provided",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 16 Dec 2026 06:56:01 +0300",
+  "added": "2026-12-16T06:35",
+  "title_en": "US, Chinese leaders’ meeting lasted over 2.5 hours — White House",
+  "summary_en": "No further details were provided",
+  "topic": "other"
+ },
+ {
   "id": "c1f530d60a685b32c45e28a0df8e9090",
   "source": "TASS (English)",
   "country": "Russia",
