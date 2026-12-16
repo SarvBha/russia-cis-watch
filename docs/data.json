@@ -1,5 +1,57 @@
 [
  {
+  "id": "c1f530d60a685b32c45e28a0df8e9090",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2235749",
+  "title_orig": "Russia, China agree to expedite agreements on new energy projects",
+  "text_orig": "Russian Energy Minister Sergey Tsivilyov met with Wang Hongzhi, head of China’s National Energy Administration, with the sides agreeing to expedite efforts to reach agreements on a number of new projects and facilitate an increase in energy supplies",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 15 Dec 2026 23:01:00 +0300",
+  "added": "2026-12-16T00:53",
+  "title_en": "Russia, China agree to expedite agreements on new energy projects",
+  "summary_en": "Russian Energy Minister Sergey Tsivilyov met with Wang Hongzhi, head of China’s National Energy Administration, with the sides agreeing to expedite efforts to reach agreements on a number of new projects and facilitate an increase in energy supplies",
+  "topic": "other"
+ },
+ {
+  "id": "eb0600d8a3965510dd75f168efa30a6a",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2220165/si-tczinpin-prizval-strany-g20-obespechit-stabilnost-tcen-na-energiiu-izi",
+  "title_orig": "Си Цзиньпин призвал страны G20 обеспечить стабильность цен на энергию",
+  "text_orig": "Председатель КНР Си Цзиньпин 15 декабря в ходе пленарного заседания саммита G20 в Майами (штат Флорида) призвал государства «группы двадцати» гарантировать стабильность мировых цен на энергоресурсы и усилить наблюдение за состоянием рынков. Об этом сообщило агентство Report .",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 16 Dec 2026 01:28:00 +0300",
+  "added": "2026-12-16T00:53",
+  "title_en": "Си Цзиньпин призвал страны G20 обеспечить стабильность цен на энергию",
+  "summary_en": "Председатель КНР Си Цзиньпин 15 декабря в ходе пленарного заседания саммита G20 в Майами (штат Флорида) призвал государства «группы двадцати» гарантировать стабильность мировых цен на энергоресурсы и усилить наблюдение за состоянием рынков. Об этом с",
+  "topic": "other"
+ },
+ {
+  "id": "dd6a9956f9365f5a73efb265de086000",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/25/10/2026/6addbeb5f40ddfcc7f9bcd80",
+  "title_orig": "FA рассказал о «патологиях» держав, которые могут помешать их гегемонии",
+  "text_orig": "Внутренние проблемы США, Китая, ЕС, Японии и Индии ограничивают их возможности влиять на мировой порядок. При этом ослабление крупных держав повышает риск международных конфликтов и вакуума влияния, отмечает издание",
+  "tags": [
+   "India",
+   "China"
+  ],
+  "published": "Tue, 15 Dec 2026 22:19:01 +0300",
+  "added": "2026-12-16T00:53",
+  "title_en": "FA рассказал о «патологиях» держав, которые могут помешать их гегемонии",
+  "summary_en": "Внутренние проблемы США, Китая, ЕС, Японии и Индии ограничивают их возможности влиять на мировой порядок. При этом ослабление крупных держав повышает риск международных конфликтов и вакуума влияния, отмечает издание",
+  "topic": "other"
+ },
+ {
   "id": "3a875525cb678f90976aa2de882450bb",
   "source": "TASS (English)",
   "country": "Russia",
