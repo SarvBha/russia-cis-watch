@@ -1,5 +1,141 @@
 [
  {
+  "id": "bd3d9b37302ca089c31671cb465de683",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2236891",
+  "title_orig": "EU imposes export restrictions on 19 companies from six countries",
+  "text_orig": "The list includes entities from Russia, Turkey, Thailand, the UAE, India and Serbia",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 17 Dec 2026 15:26:52 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "EU imposes export restrictions on 19 companies from six countries",
+  "summary_en": "The list includes entities from Russia, Turkey, Thailand, the UAE, India and Serbia",
+  "topic": "other"
+ },
+ {
+  "id": "d5f14336682c0c4eb4edcad7d9149d98",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2236847",
+  "title_orig": "Sri Lanka to purchase oil from Russia once it resolves internal issues — foreign minister",
+  "text_orig": "Vijitha Herath pointed to specific internal procedures that need to be addressed",
+  "tags": [
+   "Sri Lanka"
+  ],
+  "published": "Thu, 17 Dec 2026 14:43:02 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Sri Lanka to purchase oil from Russia once it resolves internal issues — foreign minister",
+  "summary_en": "Vijitha Herath pointed to specific internal procedures that need to be addressed",
+  "topic": "other"
+ },
+ {
+  "id": "b3093f445edea7ba2bbddb560f0aa3a4",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2236841",
+  "title_orig": "Russia grateful to Sri Lanka for its position on Ukraine — Lavrov",
+  "text_orig": "The two sides reaffirmed their stance on the need for a reliable, long-term resolution to the Ukrainian crisis through an agreement that addresses the root causes of the situation",
+  "tags": [
+   "Sri Lanka"
+  ],
+  "published": "Thu, 17 Dec 2026 14:42:22 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Russia grateful to Sri Lanka for its position on Ukraine — Lavrov",
+  "summary_en": "The two sides reaffirmed their stance on the need for a reliable, long-term resolution to the Ukrainian crisis through an agreement that addresses the root causes of the situation",
+  "topic": "other"
+ },
+ {
+  "id": "94f5ddaca5bd2cb0f815574186598726",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2236819",
+  "title_orig": "Major powers’ agreement ensures world calm, Chinese foreign minister says",
+  "text_orig": "Wang Yi noted that China consistently upholded the principle of equality of all states regardless of their size",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 17 Dec 2026 14:14:04 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Major powers’ agreement ensures world calm, Chinese foreign minister says",
+  "summary_en": "Wang Yi noted that China consistently upholded the principle of equality of all states regardless of their size",
+  "topic": "other"
+ },
+ {
+  "id": "40fa983add16e321e310fb606dfb9426",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2236657",
+  "title_orig": "Xi Jinping, Putin give new momentum to Beijing-Moscow relations in 2026 — Chinese diplomat",
+  "text_orig": "Guo Jiakun noted that China and Russia held important high-level meetings dedicated to the 30th anniversary of the establishment of their strategic partnership",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 17 Dec 2026 11:36:26 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Xi Jinping, Putin give new momentum to Beijing-Moscow relations in 2026 — Chinese diplomat",
+  "summary_en": "Guo Jiakun noted that China and Russia held important high-level meetings dedicated to the 30th anniversary of the establishment of their strategic partnership",
+  "topic": "other"
+ },
+ {
+  "id": "8ec40d022f73d4ead06afeaed3923383",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/emergencies/2236637",
+  "title_orig": "Death toll in India coal mine blast rises to 33",
+  "text_orig": "According to the reports, 29 people may still remain under the rubble almost 84 hours after the incident",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 17 Dec 2026 10:52:48 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Death toll in India coal mine blast rises to 33",
+  "summary_en": "According to the reports, 29 people may still remain under the rubble almost 84 hours after the incident",
+  "topic": "other"
+ },
+ {
+  "id": "55e71889fdf408b25d9d84629dff284b",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261217/bespilotnik-2139153668.html",
+  "title_orig": "Иранские военные заявили о перехвате американского беспилотника MQM-170",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 17 Dec 2026 15:12:58 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "Иранские военные заявили о перехвате американского беспилотника MQM-170",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "5649a3c33b3536a60da2f822f14e34d9",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9187123",
+  "title_orig": "ЕС и Индия подписали соглашение о свободной торговле спустя 20 лет переговоров",
+  "text_orig": "Евросоюз (ЕС) и Индия подписали в Брюсселе соглашение о свободной торговле, сообщает Politico. Договор охватит рынки, на которых живет четверть населения мира.",
+  "tags": [
+   "India"
+  ],
+  "published": "Thu, 17 Dec 2026 10:07:08 +0300",
+  "added": "2026-12-17T12:32",
+  "title_en": "ЕС и Индия подписали соглашение о свободной торговле спустя 20 лет переговоров",
+  "summary_en": "Евросоюз (ЕС) и Индия подписали в Брюсселе соглашение о свободной торговле, сообщает Politico. Договор охватит рынки, на которых живет четверть населения мира.",
+  "topic": "other"
+ },
+ {
   "id": "77421bfd7e83f33b29a9510ca98f5361",
   "source": "Kommersant",
   "country": "Russia",
