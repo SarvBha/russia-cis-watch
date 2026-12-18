@@ -1,5 +1,74 @@
 [
  {
+  "id": "9bd9ec3c59c266cc42e508f8cf45c0c3",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2237419",
+  "title_orig": "Iranian diplomat urges US service members to refuse to take part in war against Tehran",
+  "text_orig": "Esmaeil Baghaei expressed respect for Alejandro Muniz, \"who resigned from the military as a conscientious objector to the unlawful US war against Iran\"",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 17 Dec 2026 23:35:54 +0300",
+  "added": "2026-12-18T00:31",
+  "title_en": "Iranian diplomat urges US service members to refuse to take part in war against Tehran",
+  "summary_en": "Esmaeil Baghaei expressed respect for Alejandro Muniz, \"who resigned from the military as a conscientious objector to the unlawful US war against Iran\"",
+  "topic": "other"
+ },
+ {
+  "id": "1558bd7d429d146283399041ba8e3567",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9187613",
+  "title_orig": "Морской экспорт угля из России вырос на 10% в этом году",
+  "text_orig": "Россия увеличила экспорт угля через порты на 10% за январь—ноябрь. В последний осенний месяц поставки сократились, но в декабре отмечаются оживление отгрузок и рост спроса в Китае и Индии.",
+  "tags": [
+   "India",
+   "China"
+  ],
+  "published": "Thu, 17 Dec 2026 17:04:42 +0300",
+  "added": "2026-12-18T00:32",
+  "title_en": "Морской экспорт угля из России вырос на 10% в этом году",
+  "summary_en": "Россия увеличила экспорт угля через порты на 10% за январь—ноябрь. В последний осенний месяц поставки сократились, но в декабре отмечаются оживление отгрузок и рост спроса в Китае и Индии.",
+  "topic": "other"
+ },
+ {
+  "id": "89f49bdcbb0df8ce92454bf98c9fb9eb",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9187519",
+  "title_orig": "Израиль по ошибке ударил по миротворцам на склоне горы Хермон",
+  "text_orig": "Израиль нанес 16 декабря артиллерийский удар по посту миротворцев ООН на склоне горы Хермон в Сирии, убив четверых военнослужащих из Непала. Армия обороны Израиля (ЦАХАЛ) признала ответственность за инцидент, пояснив, что трагедия произошла из-за того, что снаряд отклонился от цели.",
+  "tags": [
+   "Nepal"
+  ],
+  "published": "Thu, 17 Dec 2026 15:48:07 +0300",
+  "added": "2026-12-18T00:32",
+  "title_en": "Израиль по ошибке ударил по миротворцам на склоне горы Хермон",
+  "summary_en": "Израиль нанес 16 декабря артиллерийский удар по посту миротворцев ООН на склоне горы Хермон в Сирии, убив четверых военнослужащих из Непала. Армия обороны Израиля (ЦАХАЛ) признала ответственность за инцидент, пояснив, что трагедия произошла из-за тог",
+  "topic": "other"
+ },
+ {
+  "id": "4f5025437b306dfb09179440350392d4",
+  "source": "Eurasianet",
+  "country": "Central Asia / Caucasus",
+  "source_type": "independent media",
+  "url": "https://eurasianet.org/china-expands-its-role-in-central-asias-air-defense-and-military-cooperation",
+  "title_orig": "China expands its role in Central Asia's air defense and military cooperation",
+  "text_orig": "Eurasianet partner post from Central Asia-Caucasus Analyst",
+  "tags": [
+   "China"
+  ],
+  "published": "Dec 17, 2026",
+  "added": "2026-12-18T00:32",
+  "title_en": "China expands its role in Central Asia's air defense and military cooperation",
+  "summary_en": "Eurasianet partner post from Central Asia-Caucasus Analyst",
+  "topic": "other"
+ },
+ {
   "id": "bd3d9b37302ca089c31671cb465de683",
   "source": "TASS (English)",
   "country": "Russia",
