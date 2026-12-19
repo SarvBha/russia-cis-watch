@@ -1,5 +1,39 @@
 [
  {
+  "id": "aa515d96cfcd4e2ba5b90a4fbc0a5392",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2238167",
+  "title_orig": "Russian, US, Chinese leaders broach nuclear issue at trilateral talks — Medvedev",
+  "text_orig": "Issues related to limiting the development and use of nuclear weapons are a pressing topic, Dmitry Medvedev said",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 18 Dec 2026 22:44:56 +0300",
+  "added": "2026-12-19T00:31",
+  "title_en": "Russian, US, Chinese leaders broach nuclear issue at trilateral talks — Medvedev",
+  "summary_en": "Issues related to limiting the development and use of nuclear weapons are a pressing topic, Dmitry Medvedev said",
+  "topic": "other"
+ },
+ {
+  "id": "fd188af944ef0acde2bf1254a4fabab3",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2238155",
+  "title_orig": "Iranian facility beneath Mount Pickaxe can withstand even nuclear strike — MP",
+  "text_orig": "Alaeddin Boroujerdi warned that should the United States resume its aggression against Iran, US military bases outside the Middle East could become targets of Iranian missile strikes",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 18 Dec 2026 21:46:34 +0300",
+  "added": "2026-12-19T00:31",
+  "title_en": "Iranian facility beneath Mount Pickaxe can withstand even nuclear strike — MP",
+  "summary_en": "Alaeddin Boroujerdi warned that should the United States resume its aggression against Iran, US military bases outside the Middle East could become targets of Iranian missile strikes",
+  "topic": "other"
+ },
+ {
   "id": "8643c58f3e41f64a867efb3d35603ca3",
   "source": "TASS (English)",
   "country": "Russia",
