@@ -1,5 +1,56 @@
 [
  {
+  "id": "e35a59fc2b5ed42e80cba8b07627f2a2",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2238257",
+  "title_orig": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+  "text_orig": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 19 Dec 2026 10:27:10 +0300",
+  "added": "2026-12-19T12:27",
+  "title_en": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+  "summary_en": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
+  "topic": "other"
+ },
+ {
+  "id": "dc4119f4d9077830539124a8bc242d94",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2238251",
+  "title_orig": "Putin-Xi-Trump meeting lays basis for strategic dialogue — Russian envoy",
+  "text_orig": "As the host, the Chinese side created the necessary conditions and fostered an atmosphere conducive to open and frank discussions, allowing the three leaders to exchange views in depth on a wide range of issues, Russian Ambassador to China Igor Morgulov said",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 19 Dec 2026 09:54:44 +0300",
+  "added": "2026-12-19T12:27",
+  "title_en": "Putin-Xi-Trump meeting lays basis for strategic dialogue — Russian envoy",
+  "summary_en": "As the host, the Chinese side created the necessary conditions and fostered an atmosphere conducive to open and frank discussions, allowing the three leaders to exchange views in depth on a wide range of issues, Russian Ambassador to China Igor Morgu",
+  "topic": "other"
+ },
+ {
+  "id": "2bcb35d29ac7200bd769e32c7d06dea2",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9203485",
+  "title_orig": "Посол России в КНР оценил перспективы трехстороннего диалога",
+  "text_orig": "Трехсторонний саммит России, Китая и США в Шэньчжэне заложил основу для стратегического диалога между ведущими мировыми центрами силы. Об этом заявил посол России в КНР Игорь Моргулов в интервью китайской газете Global Times.",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 19 Dec 2026 10:01:09 +0300",
+  "added": "2026-12-19T12:27",
+  "title_en": "Посол России в КНР оценил перспективы трехстороннего диалога",
+  "summary_en": "Трехсторонний саммит России, Китая и США в Шэньчжэне заложил основу для стратегического диалога между ведущими мировыми центрами силы. Об этом заявил посол России в КНР Игорь Моргулов в интервью китайской газете Global Times.",
+  "topic": "other"
+ },
+ {
   "id": "c3c1525e1e75c05e5cd7567064d84fc1",
   "source": "RBC",
   "country": "Russia",
