@@ -1,5 +1,39 @@
 [
  {
+  "id": "67a0a3d65c8dc766a85bf99affa37d46",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2238309",
+  "title_orig": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
+  "text_orig": "One of the tankers was struck by an explosion north of Ghannam Island and the other in the eastern part of the Strait of Hormuz",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 19 Dec 2026 16:14:20 +0300",
+  "added": "2026-12-19T18:22",
+  "title_en": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
+  "summary_en": "One of the tankers was struck by an explosion north of Ghannam Island and the other in the eastern part of the Strait of Hormuz",
+  "topic": "other"
+ },
+ {
+  "id": "ed27189210e35142fccd5ade9fc0c32b",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/13/12/2026/6b1e95d289cabbe2c1e0c7e3",
+  "title_orig": "Глава МИД Китая предостерег от гонки в сфере ИИ",
+  "text_orig": "Министр иностранных дел Китая Ван И призвал страны не допустить бесконтрольного развития и соревнования в сфере искусственного интеллекта (ИИ).",
+  "tags": [
+   "China"
+  ],
+  "published": "Sat, 19 Dec 2026 18:54:25 +0300",
+  "added": "2026-12-19T18:22",
+  "title_en": "Глава МИД Китая предостерег от гонки в сфере ИИ",
+  "summary_en": "Министр иностранных дел Китая Ван И призвал страны не допустить бесконтрольного развития и соревнования в сфере искусственного интеллекта (ИИ).",
+  "topic": "other"
+ },
+ {
   "id": "e35a59fc2b5ed42e80cba8b07627f2a2",
   "source": "TASS (English)",
   "country": "Russia",
