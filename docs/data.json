@@ -1,5 +1,56 @@
 [
  {
+  "id": "59718cf2bb7fa671556d4f1d25def6a7",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2238375",
+  "title_orig": "Pentagon does not see US stuck in war against Iran",
+  "text_orig": "Deputy Secretary of War for Political Affairs Elbridge Colby noted that the US have achieved in degrading Iran's ability to project military force in the region",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 19 Dec 2026 23:17:07 +0300",
+  "added": "2026-12-20T00:22",
+  "title_en": "Pentagon does not see US stuck in war against Iran",
+  "summary_en": "Deputy Secretary of War for Political Affairs Elbridge Colby noted that the US have achieved in degrading Iran's ability to project military force in the region",
+  "topic": "other"
+ },
+ {
+  "id": "0fec0dca9e96cb2822bb0a3e5b4155f0",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9203708",
+  "title_orig": "В подборку главных фото года от The Times вошел кадр с Путиным с саммита АТЭС",
+  "text_orig": "Фотография лидеров России, Китая и США с саммита АТЭС вошла в подборку главных снимков 2026 года британской газеты The Times. Кадр сделан на саммите, который прошел 19 ноября в Шэньчжэне.",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 20 Dec 2026 02:15:03 +0300",
+  "added": "2026-12-20T00:23",
+  "title_en": "В подборку главных фото года от The Times вошел кадр с Путиным с саммита АТЭС",
+  "summary_en": "Фотография лидеров России, Китая и США с саммита АТЭС вошла в подборку главных снимков 2026 года британской газеты The Times. Кадр сделан на саммите, который прошел 19 ноября в Шэньчжэне.",
+  "topic": "other"
+ },
+ {
+  "id": "aae862c1f5fba80e4280e0435efba894",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/20/12/2026/6b26f2517fef2439886bf4d2",
+  "title_orig": "FT рассказала о риске США не принять закон об обороне впервые за 65 лет",
+  "text_orig": "Спор о законности войны с Ираном грозит сорвать принятие конгрессом США законопроекта о национальной обороне (NDAA) впервые за 65 лет, пишет Financial Times.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 20 Dec 2026 03:05:48 +0300",
+  "added": "2026-12-20T00:23",
+  "title_en": "FT рассказала о риске США не принять закон об обороне впервые за 65 лет",
+  "summary_en": "Спор о законности войны с Ираном грозит сорвать принятие конгрессом США законопроекта о национальной обороне (NDAA) впервые за 65 лет, пишет Financial Times.",
+  "topic": "other"
+ },
+ {
   "id": "67a0a3d65c8dc766a85bf99affa37d46",
   "source": "TASS (English)",
   "country": "Russia",
