@@ -1,5 +1,108 @@
 [
  {
+  "id": "ee65f37a2531f479376d3bf019e71f55",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2238747",
+  "title_orig": "Iran, US continue exchanging messages through mediators — Foreign Ministry",
+  "text_orig": "Iranian Foreign Ministry Spokesman Esmaeil Baghaei noted that the United States expects to achieve through economic pressure on the Islamic Republic the objectives it had failed to attain by military means",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 21 Dec 2026 13:40:26 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "Iran, US continue exchanging messages through mediators — Foreign Ministry",
+  "summary_en": "Iranian Foreign Ministry Spokesman Esmaeil Baghaei noted that the United States expects to achieve through economic pressure on the Islamic Republic the objectives it had failed to attain by military means",
+  "topic": "other"
+ },
+ {
+  "id": "d60a8576325d00ece7730de50dab3858",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2238657",
+  "title_orig": "Trade turnover between EAEU, China could reach record $350 bln by year-end — EEC minister",
+  "text_orig": "Trade with China has grown by more than 22% this year, Andrey Slepnev said",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 21 Dec 2026 11:41:47 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "Trade turnover between EAEU, China could reach record $350 bln by year-end — EEC minister",
+  "summary_en": "Trade with China has grown by more than 22% this year, Andrey Slepnev said",
+  "topic": "other"
+ },
+ {
+  "id": "f2189f3d5dfe1d8c25e4f28689cad1e3",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9204511",
+  "title_orig": "КСИР готов прорвать блокаду США Ормузского пролива",
+  "text_orig": "У Ирана «есть воля» прорвать американскую блокаду Ормузского пролива, заявил советник командующего Корпусом стражей Исламской революции (КСИР) Хамидреза Могаддамфар. По его словам, некоторые меры будут носить военный характер, подробности он не привел.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 21 Dec 2026 12:46:50 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "КСИР готов прорвать блокаду США Ормузского пролива",
+  "summary_en": "У Ирана «есть воля» прорвать американскую блокаду Ормузского пролива, заявил советник командующего Корпусом стражей Исламской революции (КСИР) Хамидреза Могаддамфар. По его словам, некоторые меры будут носить военный характер, подробности он не приве",
+  "topic": "other"
+ },
+ {
+  "id": "771c0ec8d96e0cb603bbb9cc2451253d",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9204443",
+  "title_orig": "Министр по торговле ЕЭК: товары КНР стали дешевле российских на 30% на рынке РФ",
+  "text_orig": "Китайские товары получили на российском рынке ценовое преимущество перед отечественными более чем в 30%. Об этом рассказал министр по торговле Евразийской экономической комиссии (ЕЭК) Андрей Слепнев в интервью «Ведомостям».",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 21 Dec 2026 11:37:53 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "Министр по торговле ЕЭК: товары КНР стали дешевле российских на 30% на рынке РФ",
+  "summary_en": "Китайские товары получили на российском рынке ценовое преимущество перед отечественными более чем в 30%. Об этом рассказал министр по торговле Евразийской экономической комиссии (ЕЭК) Андрей Слепнев в интервью «Ведомостям».",
+  "topic": "other"
+ },
+ {
+  "id": "ab961c40b1117a5d783a25bc37184ad6",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9204233",
+  "title_orig": "ВМС США сообщили о перехвате 174 судов с начала блокады Ирана",
+  "text_orig": "Военно-морские силы (ВМС) США с середины июля по 20 декабря перехватили и направили по другому курсу 174 торговых судна, связанных с Ираном. Они шли в иранские порты либо покидали их.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 21 Dec 2026 08:12:10 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "ВМС США сообщили о перехвате 174 судов с начала блокады Ирана",
+  "summary_en": "Военно-морские силы (ВМС) США с середины июля по 20 декабря перехватили и направили по другому курсу 174 торговых судна, связанных с Ираном. Они шли в иранские порты либо покидали их.",
+  "topic": "other"
+ },
+ {
+  "id": "647b7d9f1f2fd0abd46855007e8e15ca",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9204196",
+  "title_orig": "Наркокризис на севере Индии обострился из-за дронов",
+  "text_orig": "Контрабандисты начали доставлять героин из Пакистана в Индию дронами, что усугубило наркокризис в штате Пенджаб на северо-западе страны, сообщает «Би-би-си». По данным Пограничной службы Индии, за январь—ноябрь 2026 года в штате изъяли из сброшенных беспилотниками грузов более чем втрое больше героина, чем за весь 2025 год.",
+  "tags": [
+   "India",
+   "Pakistan"
+  ],
+  "published": "Mon, 21 Dec 2026 07:10:31 +0300",
+  "added": "2026-12-21T12:42",
+  "title_en": "Наркокризис на севере Индии обострился из-за дронов",
+  "summary_en": "Контрабандисты начали доставлять героин из Пакистана в Индию дронами, что усугубило наркокризис в штате Пенджаб на северо-западе страны, сообщает «Би-би-си». По данным Пограничной службы Индии, за январь—ноябрь 2026 года в штате изъяли из сброшенных ",
+  "topic": "other"
+ },
+ {
   "id": "55a7e5e437537a59f68401cec5a92929",
   "source": "TASS (English)",
   "country": "Russia",
