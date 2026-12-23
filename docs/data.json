@@ -1,5 +1,108 @@
 [
  {
+  "id": "54e636883ad1f7cd42c202f2dfe1edd2",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2240033",
+  "title_orig": "Russia, India progress in mutual settlements — Indian exporters federation",
+  "text_orig": "Progress was achieved due to expansion of national currency settlement mechanisms, FIEO President Subhash Chander Ralhan noted",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 23 Dec 2026 15:18:35 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "Russia, India progress in mutual settlements — Indian exporters federation",
+  "summary_en": "Progress was achieved due to expansion of national currency settlement mechanisms, FIEO President Subhash Chander Ralhan noted",
+  "topic": "other"
+ },
+ {
+  "id": "377e7622522c61c3976957593ded0127",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2239841",
+  "title_orig": "Iran seizes 13th US-made MQM-170 drone using electronic warfare — IRGC",
+  "text_orig": "The IRGC emphasized that operations to seize US military equipment were ongoing",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 12:54:13 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "Iran seizes 13th US-made MQM-170 drone using electronic warfare — IRGC",
+  "summary_en": "The IRGC emphasized that operations to seize US military equipment were ongoing",
+  "topic": "other"
+ },
+ {
+  "id": "13a2620df5ba681ee21746d361fb1bd7",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9207041",
+  "title_orig": "Лавров заявил о готовности России содействовать сближению Ирана и арабских стран",
+  "text_orig": "Россия готова содействовать налаживанию диалога между Ираном и арабскими государствами Персидского залива. Об этом заявил министр иностранных дел России Сергей Лавров на пресс-конференции по итогам седьмой сессии Российско-арабского форума сотрудничества в Москве.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 14:58:17 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "Лавров заявил о готовности России содействовать сближению Ирана и арабских стран",
+  "summary_en": "Россия готова содействовать налаживанию диалога между Ираном и арабскими государствами Персидского залива. Об этом заявил министр иностранных дел России Сергей Лавров на пресс-конференции по итогам седьмой сессии Российско-арабского форума сотрудниче",
+  "topic": "other"
+ },
+ {
+  "id": "c813b873cbd4690e207c6d108fbef226",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9206990",
+  "title_orig": "Лидер оппозиции Бангладеш возвращается в страну, где ее хотят казнить",
+  "text_orig": "Экс-премьер Бангладеш Шейх Хасина, после отстранения от власти в 2024 году укрывавшаяся в Индии и приговоренная к смертной казни, намерена в ближайшие дни добровольно вернуться в страну, несмотря на угрозу ареста и приведения приговора в исполнение. Сторонники Хасины устраивают массовые беспорядки.",
+  "tags": [
+   "India",
+   "Bangladesh"
+  ],
+  "published": "Wed, 23 Dec 2026 14:03:12 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "Лидер оппозиции Бангладеш возвращается в страну, где ее хотят казнить",
+  "summary_en": "Экс-премьер Бангладеш Шейх Хасина, после отстранения от власти в 2024 году укрывавшаяся в Индии и приговоренная к смертной казни, намерена в ближайшие дни добровольно вернуться в страну, несмотря на угрозу ареста и приведения приговора в исполнение. ",
+  "topic": "other"
+ },
+ {
+  "id": "12ffa47f5b19dd086c3efee7d495b89c",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9206752",
+  "title_orig": "NYT: разведка США обнаружила чипы Nvidia в иранских БПЛА",
+  "text_orig": "Американские разведслужбы обнаружили чипы компании Nvidia в иранских беспилотниках, применявшихся для атак на объекты США на Ближнем Востоке. Об этом сообщила газета The New York Times (NYT) со ссылкой на представителей оборонных ведомств.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 11:28:15 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "NYT: разведка США обнаружила чипы Nvidia в иранских БПЛА",
+  "summary_en": "Американские разведслужбы обнаружили чипы компании Nvidia в иранских беспилотниках, применявшихся для атак на объекты США на Ближнем Востоке. Об этом сообщила газета The New York Times (NYT) со ссылкой на представителей оборонных ведомств.",
+  "topic": "other"
+ },
+ {
+  "id": "6294484e33983bb9baca15d762181a8e",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/tv/23/12/2026/6b2b6a19e33423319c5dcb51",
+  "title_orig": "Февраль 2026: переговоры в Абу-Даби, операция против Ирана",
+  "text_orig": "На 1 февраля 2026 года курс доллара — ₽75,73, Brent — $69 за баррель, индекс Мосбиржи — 2782 пункта.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 14:00:09 +0300",
+  "added": "2026-12-23T12:38",
+  "title_en": "Февраль 2026: переговоры в Абу-Даби, операция против Ирана",
+  "summary_en": "На 1 февраля 2026 года курс доллара — ₽75,73, Brent — $69 за баррель, индекс Мосбиржи — 2782 пункта.",
+  "topic": "other"
+ },
+ {
   "id": "7d840ad643dccb393ed9aab280bb352d",
   "source": "Kommersant",
   "country": "Russia",
