@@ -1,5 +1,58 @@
 [
  {
+  "id": "e1a949580d484c845f0348a2639dd2ca",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2239663",
+  "title_orig": "G20 respects Putin and believe global problems cannot be solved without Russia — Tokayev",
+  "text_orig": "Kassym-Jomart Tokayev also recalled the November summit of the leaders of the United States, China, and Russia in Shenzhen",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 22 Dec 2026 23:21:00 +0300",
+  "added": "2026-12-23T00:30",
+  "title_en": "G20 respects Putin and believe global problems cannot be solved without Russia — Tokayev",
+  "summary_en": "Kassym-Jomart Tokayev also recalled the November summit of the leaders of the United States, China, and Russia in Shenzhen",
+  "topic": "other"
+ },
+ {
+  "id": "38c5e9975067fd09c8fa28c1a4c79166",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2239649",
+  "title_orig": "Easing tensions around Iran to help open Russia-Pakistan rail link",
+  "text_orig": "During the Pakistani prime minister’s recent visit to the Russian Federation, we devoted considerable attention to finally establishing rail links between our countries - through the territory of the Islamic Republic of Iran, through Afghanistan, through Kazakhstan, and through Azerbaijan, said Russian Deputy Prime Minister Alexey Overchuk",
+  "tags": [
+   "Pakistan",
+   "Afghanistan",
+   "Iran"
+  ],
+  "published": "Tue, 22 Dec 2026 22:19:27 +0300",
+  "added": "2026-12-23T00:30",
+  "title_en": "Easing tensions around Iran to help open Russia-Pakistan rail link",
+  "summary_en": "During the Pakistani prime minister’s recent visit to the Russian Federation, we devoted considerable attention to finally establishing rail links between our countries - through the territory of the Islamic Republic of Iran, through Afghanistan, thr",
+  "topic": "other"
+ },
+ {
+  "id": "8d387e47e59c17eac6b3a117eee12c7b",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2239643",
+  "title_orig": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+  "text_orig": "In particular, Pete Hegseth will need to address the number of US military casualties",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 22 Dec 2026 21:58:57 +0300",
+  "added": "2026-12-23T00:30",
+  "title_en": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+  "summary_en": "In particular, Pete Hegseth will need to address the number of US military casualties",
+  "topic": "other"
+ },
+ {
   "id": "ba3ea6920a1e9790f13e09d19684dd47",
   "source": "TASS (English)",
   "country": "Russia",
