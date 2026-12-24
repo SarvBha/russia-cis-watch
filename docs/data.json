@@ -1,5 +1,73 @@
 [
  {
+  "id": "51849653270f85255a08d800e5c57d7c",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2240289",
+  "title_orig": "Israeli defense minister seeks prosecution of Netanyahu over order to strike Iran",
+  "text_orig": "Avigdor Liberman said that former Prime Minister Benjamin Netanyahu was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 23:20:17 +0300",
+  "added": "2026-12-24T00:32",
+  "title_en": "Israeli defense minister seeks prosecution of Netanyahu over order to strike Iran",
+  "summary_en": "Avigdor Liberman said that former Prime Minister Benjamin Netanyahu was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power",
+  "topic": "other"
+ },
+ {
+  "id": "2e1c7140478da8c4272288e065dc72b2",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2240209",
+  "title_orig": "Lavrov, top Iraqi diplomat call for preventing military operations in Persian Gulf",
+  "text_orig": "The parties held a thorough exchange of views on key aspects of the international and regional agenda, with a focus on the situation surrounding Iran",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 23 Dec 2026 19:59:58 +0300",
+  "added": "2026-12-24T00:32",
+  "title_en": "Lavrov, top Iraqi diplomat call for preventing military operations in Persian Gulf",
+  "summary_en": "The parties held a thorough exchange of views on key aspects of the international and regional agenda, with a focus on the situation surrounding Iran",
+  "topic": "other"
+ },
+ {
+  "id": "af3f69f6a199879d9b36899e5f1c4037",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9207528",
+  "title_orig": "США и Китай продлили торговое перемирие до июля",
+  "text_orig": "Торговые договоренности между США и Китаем будут действовать до 10 июля 2027 года — стороны согласовали продление на шесть месяцев. О новом сроке соглашения написал американский министр финансов Скотт Бессент.",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 24 Dec 2026 01:43:39 +0300",
+  "added": "2026-12-24T00:32",
+  "title_en": "США и Китай продлили торговое перемирие до июля",
+  "summary_en": "Торговые договоренности между США и Китаем будут действовать до 10 июля 2027 года — стороны согласовали продление на шесть месяцев. О новом сроке соглашения написал американский министр финансов Скотт Бессент.",
+  "topic": "other"
+ },
+ {
+  "id": "8c5959c12dfd056ba367d65e81ea71b0",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b1b6dd8254827adc717dbf1",
+  "title_orig": "В Израиле призвали судить Нетаньяху за приказ нанести удар по Ирану",
+  "text_orig": "Министр обороны Израиля Авигдор Либерман выступил за проведение уголовного расследования в отношении бывшего премьер-министра страны Биньямина Нетаньяху в связи с его заявлением о приказе нанести новый удар по Ирану.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 24 Dec 2026 00:59:33 +0300",
+  "added": "2026-12-24T00:32",
+  "title_en": "В Израиле призвали судить Нетаньяху за приказ нанести удар по Ирану",
+  "summary_en": "Министр обороны Израиля Авигдор Либерман выступил за проведение уголовного расследования в отношении бывшего премьер-министра страны Биньямина Нетаньяху в связи с его заявлением о приказе нанести новый удар по Ирану.",
+  "topic": "other"
+ },
+ {
   "id": "54e636883ad1f7cd42c202f2dfe1edd2",
   "source": "TASS (English)",
   "country": "Russia",
