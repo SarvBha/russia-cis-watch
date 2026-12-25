@@ -1,5 +1,107 @@
 [
  {
+  "id": "21bd0b41d5f5a620654d87b0d6241f59",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2241055",
+  "title_orig": "Chinese MFA urges US to abandon threats to use force against Cuba",
+  "text_orig": "Guo Jiakun stressed that the use of force or the threat of using force in international relations \"constitutes a major violation of the UN Charter and creates a serious threat to global and regional peace and security\"",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 25 Dec 2026 12:43:05 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Chinese MFA urges US to abandon threats to use force against Cuba",
+  "summary_en": "Guo Jiakun stressed that the use of force or the threat of using force in international relations \"constitutes a major violation of the UN Charter and creates a serious threat to global and regional peace and security\"",
+  "topic": "other"
+ },
+ {
+  "id": "e895685cdfd2de37190d95cf5689fce0",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2240997",
+  "title_orig": "Russia, India expand trade in 2026 — Federation of Indian Export Organizations",
+  "text_orig": "FIEO President Subhash Chander Ralhan recalled that trade between the two countries had amounted to $47.7 bln in January-July 2026",
+  "tags": [
+   "India"
+  ],
+  "published": "Fri, 25 Dec 2026 10:22:51 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Russia, India expand trade in 2026 — Federation of Indian Export Organizations",
+  "summary_en": "FIEO President Subhash Chander Ralhan recalled that trade between the two countries had amounted to $47.7 bln in January-July 2026",
+  "topic": "other"
+ },
+ {
+  "id": "24863a624025ddf94f58fe6a65b725d4",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2240957",
+  "title_orig": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
+  "text_orig": "Spokesperson Liu Chang said that the legislation, which may be adopted, \"is a serious departure from the common understanding between the two presidents\" and earlier agreements attained during China-US consultations",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 25 Dec 2026 06:11:11 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
+  "summary_en": "Spokesperson Liu Chang said that the legislation, which may be adopted, \"is a serious departure from the common understanding between the two presidents\" and earlier agreements attained during China-US consultations",
+  "topic": "other"
+ },
+ {
+  "id": "46c57fb60b18aedfc01654b54391292a",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9208688",
+  "title_orig": "Axios: спецпосланник США Уиткофф вел тайные переговоры с «Талибаном»",
+  "text_orig": "Спецпосланник президента США Стив Уиткофф несколько месяцев вел неофициальные переговоры с правящим в Афганистане движение «Талибан», сообщает Axios со ссылкой на источники. По их словам, стороны обсуждали ситуацию с пропавшим без вести американцем Махмудом Шахом Хабиби.",
+  "tags": [
+   "Afghanistan"
+  ],
+  "published": "Fri, 25 Dec 2026 08:47:48 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Axios: спецпосланник США Уиткофф вел тайные переговоры с «Талибаном»",
+  "summary_en": "Спецпосланник президента США Стив Уиткофф несколько месяцев вел неофициальные переговоры с правящим в Афганистане движение «Талибан», сообщает Axios со ссылкой на источники. По их словам, стороны обсуждали ситуацию с пропавшим без вести американцем М",
+  "topic": "other"
+ },
+ {
+  "id": "70cbb65102e33cdff6cb12cf10b65485",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9208608",
+  "title_orig": "Посол Китая в США: ограничение экспорта чипов подорвет экономический порядок",
+  "text_orig": "Принятие США закона об ужесточении контроля за экспортом чипов разрушит международный торговый и экономический порядок и навредит двусторонним отношениям Китая и США. Об этом в интервью ТАСС заявил пресс-секретарь посольства КНР в Вашингтоне Лю Чан.",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 25 Dec 2026 07:55:26 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Посол Китая в США: ограничение экспорта чипов подорвет экономический порядок",
+  "summary_en": "Принятие США закона об ужесточении контроля за экспортом чипов разрушит международный торговый и экономический порядок и навредит двусторонним отношениям Китая и США. Об этом в интервью ТАСС заявил пресс-секретарь посольства КНР в Вашингтоне Лю Чан.",
+  "topic": "other"
+ },
+ {
+  "id": "3cfec945dd4ee38475df9a691bd87f22",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9208595",
+  "title_orig": "Таджикистан усилил контроль на границе с Китаем из-за коронавируса MERS",
+  "text_orig": "Власти Таджикистана принимают меры по предотвращению завоза и распространения коронавируса ближневосточного респираторного синдрома (MERS-CoV) после выявления случаев заражения в Китае. Об этом сообщила пресс-служба Министерства здравоохранения и социальной защиты населения республики.",
+  "tags": [
+   "China"
+  ],
+  "published": "Fri, 25 Dec 2026 06:49:56 +0300",
+  "added": "2026-12-25T12:31",
+  "title_en": "Таджикистан усилил контроль на границе с Китаем из-за коронавируса MERS",
+  "summary_en": "Власти Таджикистана принимают меры по предотвращению завоза и распространения коронавируса ближневосточного респираторного синдрома (MERS-CoV) после выявления случаев заражения в Китае. Об этом сообщила пресс-служба Министерства здравоохранения и соц",
+  "topic": "other"
+ },
+ {
   "id": "b155553c460227ef9e99b4fc274a6e97",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6719,23 +6821,6 @@
   "added": "2026-12-01T13:18",
   "title_en": "ВМС Ирана сообщили о подрыве танкера на мине к востоку от Ормузского пролива",
   "summary_en": "Военно-морские силы Ирана заявили, что нефтяной танкер подорвался на мине и загорелся в районе к востоку от Ормузского пролива. Об этом сообщает агентство Mehr со ссылкой на заявление иранских ВМС.",
-  "topic": "other"
- },
- {
-  "id": "4f3718862fbd848fed327096be589d85",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9145143",
-  "title_orig": "WP: Иран использовал Starlink для ударов по базам США",
-  "text_orig": "Иран задействовал спутниковый интернет Starlink Илона Маска для поддержки военных операций против американских сил на Ближнем Востоке. Об этом сообщает The Washington Post со ссылкой на четыре источника.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 29 Nov 2026 00:50:10 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "WP: Иран использовал Starlink для ударов по базам США",
-  "summary_en": "Иран задействовал спутниковый интернет Starlink Илона Маска для поддержки военных операций против американских сил на Ближнем Востоке. Об этом сообщает The Washington Post со ссылкой на четыре источника.",
   "topic": "other"
  }
 ]
