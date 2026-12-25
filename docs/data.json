@@ -1,5 +1,73 @@
 [
  {
+  "id": "b155553c460227ef9e99b4fc274a6e97",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2240917",
+  "title_orig": "Iran won't limit scope of its response in case of new aggression — ambassador to Tunisia",
+  "text_orig": "Mir Massoud Hosseinian rejected US President Donald Trump’s statements about the alleged destruction of Iran’s military capabilities",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 24 Dec 2026 23:37:29 +0300",
+  "added": "2026-12-25T00:32",
+  "title_en": "Iran won't limit scope of its response in case of new aggression — ambassador to Tunisia",
+  "summary_en": "Mir Massoud Hosseinian rejected US President Donald Trump’s statements about the alleged destruction of Iran’s military capabilities",
+  "topic": "other"
+ },
+ {
+  "id": "6c6273bc2dafeffd451d063c64a00b87",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2240899",
+  "title_orig": "Tehran to break through naval blockade in coming days or weeks — ambassador to Tunisia",
+  "text_orig": "Mir Massoud Hosseinian acknowledged that the naval blockade is affecting Iran’s exports and revenues, but emphasized that the country has alternative routes for exporting its products",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 24 Dec 2026 21:56:57 +0300",
+  "added": "2026-12-25T00:32",
+  "title_en": "Tehran to break through naval blockade in coming days or weeks — ambassador to Tunisia",
+  "summary_en": "Mir Massoud Hosseinian acknowledged that the naval blockade is affecting Iran’s exports and revenues, but emphasized that the country has alternative routes for exporting its products",
+  "topic": "other"
+ },
+ {
+  "id": "96686d8486a7067b820ca484d9d69a4e",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261225/uitkoff-2141153352.html",
+  "title_orig": "Уиткофф вел негласные переговоры с \"Талибаном\", пишут СМИ",
+  "text_orig": "",
+  "tags": [
+   "Afghanistan"
+  ],
+  "published": "Fri, 25 Dec 2026 02:39:30 +0300",
+  "added": "2026-12-25T00:32",
+  "title_en": "Уиткофф вел негласные переговоры с \"Талибаном\", пишут СМИ",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "33f9af88bf45ef66dc1dc69a7df3a4f6",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6ab7c8989a6709ae6b3b9fd1",
+  "title_orig": "FT узнала, как ограничения Китая осложнили выпуск дронов на Украине",
+  "text_orig": "Китай в ноябре ужесточил экспортные ограничения на реактивные двигатели для дронов, и украинские производители столкнулись с трудностями при закупках даже через посредников, пишет FT. Москва осуждает военную помощь Киеву",
+  "tags": [
+   "China"
+  ],
+  "published": "Thu, 24 Dec 2026 23:16:40 +0300",
+  "added": "2026-12-25T00:33",
+  "title_en": "FT узнала, как ограничения Китая осложнили выпуск дронов на Украине",
+  "summary_en": "Китай в ноябре ужесточил экспортные ограничения на реактивные двигатели для дронов, и украинские производители столкнулись с трудностями при закупках даже через посредников, пишет FT. Москва осуждает военную помощь Киеву",
+  "topic": "other"
+ },
+ {
   "id": "5f1dbf672a9d4aacd2931b7b0bfcbcb2",
   "source": "Kommersant",
   "country": "Russia",
