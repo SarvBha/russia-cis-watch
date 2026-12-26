@@ -1,5 +1,57 @@
 [
  {
+  "id": "4be9e8e24188798d42ffd7e1e71d3e0a",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2241521",
+  "title_orig": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+  "text_orig": "Among those injured were nationals of Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia, the kingdom’s civilian defense spokesman said",
+  "tags": [
+   "India",
+   "Bangladesh"
+  ],
+  "published": "Sat, 26 Dec 2026 19:02:06 +0300",
+  "added": "2026-12-26T18:25",
+  "title_en": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+  "summary_en": "Among those injured were nationals of Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia, the kingdom’s civilian defense spokesman said",
+  "topic": "other"
+ },
+ {
+  "id": "823f2f61efdc5f84d2c8944189a1c003",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2241505",
+  "title_orig": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
+  "text_orig": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 26 Dec 2026 16:44:45 +0300",
+  "added": "2026-12-26T18:25",
+  "title_en": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
+  "summary_en": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
+  "topic": "other"
+ },
+ {
+  "id": "d3f002a6780fc268441923c8b1fe0bf6",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261226/indiya-2141531004.html",
+  "title_orig": "В Индии 23 подростка сбежали из центра временного содержания, сообщили СМИ",
+  "text_orig": "",
+  "tags": [
+   "India"
+  ],
+  "published": "Sat, 26 Dec 2026 17:41:11 +0300",
+  "added": "2026-12-26T18:25",
+  "title_en": "В Индии 23 подростка сбежали из центра временного содержания, сообщили СМИ",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
   "id": "66f221bb2b45b5fdc20f7aec60b91538",
   "source": "RIA Novosti",
   "country": "Russia",
@@ -6772,57 +6824,6 @@
   "added": "2026-12-01T13:18",
   "title_en": "Ким Чен Ын отправился в Китай // Глава КНДР Ким Чен Ын отправился в Китай по приглашению Си Цзиньпина",
   "summary_en": "Глава КНДР Ким Чен Ын отправился в Китай с государственным визитом по приглашению председателя КНР Си Цзиньпина. Как передает ЦТАК, Ким Чен Ын выехал из Пхеньяна в Пекин на спецпоезде.",
-  "topic": "other"
- },
- {
-  "id": "ece91989f5fd77d2a6f5b3313d430e10",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146451",
-  "title_orig": "AP: Нетаньяху отказался от новых ударов по Ирану",
-  "text_orig": "Премьер-министр Израиля Биньямин Нетаньяху отказался наносить новые удары по Ирану, не заручившись поддержкой США, пишет Associated Press (AP) со ссылкой на источники. По словам собеседников агентства, Биньямин Нетаньяху планировал нанести удар в одиночку.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 01:22:29 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "AP: Нетаньяху отказался от новых ударов по Ирану",
-  "summary_en": "Премьер-министр Израиля Биньямин Нетаньяху отказался наносить новые удары по Ирану, не заручившись поддержкой США, пишет Associated Press (AP) со ссылкой на источники. По словам собеседников агентства, Биньямин Нетаньяху планировал нанести удар в оди",
-  "topic": "other"
- },
- {
-  "id": "fc34287cb1643a0e18ffe4d2fc83cf66",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146395",
-  "title_orig": "Синдаров второй раз подряд обыграл Гукеша в матче за мировую шахматную корону",
-  "text_orig": "Жавохир Синдаров из Узбекистана выиграл черными шестую партию у представителя Индии Доммараджу Гукеша в матче за титул чемпиона мира в Швейцарии. После этой победы Синдаров ведет со счетом 4:2.",
-  "tags": [
-   "India"
-  ],
-  "published": "Mon, 30 Nov 2026 21:14:59 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Синдаров второй раз подряд обыграл Гукеша в матче за мировую шахматную корону",
-  "summary_en": "Жавохир Синдаров из Узбекистана выиграл черными шестую партию у представителя Индии Доммараджу Гукеша в матче за титул чемпиона мира в Швейцарии. После этой победы Синдаров ведет со счетом 4:2.",
-  "topic": "other"
- },
- {
-  "id": "136d27bac0c68c4e27cfe3851fa8970a",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146296",
-  "title_orig": "Премьер-министр Пакистана Шахбаз Шариф впервые прилетел в Россию с визитом",
-  "text_orig": "В Россию с четырехдневным визитом впервые прилетел премьер-министр Пакистана Шахбаз Шариф. Главным пунктом его программы станут намеченные на 1 декабря переговоры с президентом Владимиром Путиным.",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Mon, 30 Nov 2026 19:06:10 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Премьер-министр Пакистана Шахбаз Шариф впервые прилетел в Россию с визитом",
-  "summary_en": "В Россию с четырехдневным визитом впервые прилетел премьер-министр Пакистана Шахбаз Шариф. Главным пунктом его программы станут намеченные на 1 декабря переговоры с президентом Владимиром Путиным.",
   "topic": "other"
  }
 ]
