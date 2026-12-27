@@ -1,5 +1,57 @@
 [
  {
+  "id": "b64271680967da6a46217ea36aa8d877",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2241669",
+  "title_orig": "Russia’s relations with its allies developing steadily — Putin",
+  "text_orig": "Оur trade is growing rapidly, as are our economic ties with China, India, virtually all countries on the African continent, Southeast Asia, and Latin America, the Russian leader told",
+  "tags": [
+   "India",
+   "China"
+  ],
+  "published": "Sun, 27 Dec 2026 14:49:33 +0300",
+  "added": "2026-12-27T12:29",
+  "title_en": "Russia’s relations with its allies developing steadily — Putin",
+  "summary_en": "Оur trade is growing rapidly, as are our economic ties with China, India, virtually all countries on the African continent, Southeast Asia, and Latin America, the Russian leader told",
+  "topic": "other"
+ },
+ {
+  "id": "1027bb75cfae6825eed658fe88f8a61d",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2241665",
+  "title_orig": "Putin reveals he and Trump have ‘certain chemistry’",
+  "text_orig": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 27 Dec 2026 14:28:54 +0300",
+  "added": "2026-12-27T12:29",
+  "title_en": "Putin reveals he and Trump have ‘certain chemistry’",
+  "summary_en": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
+  "topic": "other"
+ },
+ {
+  "id": "64d13b124fc74373638e8d7a526bdfcc",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/27/12/2026/6b30e91f455c3cafdf2ef930",
+  "title_orig": "Путин не стал раскрывать, что Трамп шепнул ему на ухо",
+  "text_orig": "Президент России Владимир Путин не стал раскрывать содержание разговора с американским лидером Дональдом Трампом, который тот шепнул ему на ухо в начале двусторонней встречи в Китае.",
+  "tags": [
+   "China"
+  ],
+  "published": "Sun, 27 Dec 2026 14:18:34 +0300",
+  "added": "2026-12-27T12:29",
+  "title_en": "Путин не стал раскрывать, что Трамп шепнул ему на ухо",
+  "summary_en": "Президент России Владимир Путин не стал раскрывать содержание разговора с американским лидером Дональдом Трампом, который тот шепнул ему на ухо в начале двусторонней встречи в Китае.",
+  "topic": "other"
+ },
+ {
   "id": "8b420092ad4c115b64fef8d63274a59c",
   "source": "RIA Novosti",
   "country": "Russia",
@@ -6773,57 +6825,6 @@
   "added": "2026-12-01T13:18",
   "title_en": "КСИР сообщил о подрыве двух танкеров на минах у берегов Омана",
   "summary_en": "Два танкера подорвались на минах у берегов оманской провинции Мусандам утром 1 декабря, сообщили военно-морские силы Корпуса стражей исламской революции Ирана (КСИР). По данным иранской стороны, ЧП произошло севернее порта Эль-Хасаб, передает агентст",
-  "topic": "other"
- },
- {
-  "id": "b6b31f0e54c0eff40879d8e508158c80",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146562",
-  "title_orig": "Иран заявил о подготовке к прорыву морской блокады США",
-  "text_orig": "Иран готовится прорвать военно-морскую блокаду США, введенную четыре месяца назад, заявил секретарь иранского Высшего совета нацбезопасности Мохсен Резаи. Он считает, что своим решением ввести блокаду Вашингтон начал войну.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 09:47:02 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Иран заявил о подготовке к прорыву морской блокады США",
-  "summary_en": "Иран готовится прорвать военно-морскую блокаду США, введенную четыре месяца назад, заявил секретарь иранского Высшего совета нацбезопасности Мохсен Резаи. Он считает, что своим решением ввести блокаду Вашингтон начал войну.",
-  "topic": "other"
- },
- {
-  "id": "a377951da73822786d3c00b9a35e4e47",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146474",
-  "title_orig": "Премьеру «Дюны» перенесли из-за предупреждения о наводнении в США",
-  "text_orig": "Запланированная на 1 декабря мировая премьера фильма «Дюна: часть третья» в кинотеатре TCL Chinese Theatre в Голливуде перенесена на 2 декабря из-за циклона и предупреждения о возможных наводнениях. Организатор мероприятия Warner Bros. разослал участникам церемонии электронное письмо, в котором на «приоритет безопасности гостей, актеров и всех, кто работает над мероприятием».",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 06:44:50 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Премьеру «Дюны» перенесли из-за предупреждения о наводнении в США",
-  "summary_en": "Запланированная на 1 декабря мировая премьера фильма «Дюна: часть третья» в кинотеатре TCL Chinese Theatre в Голливуде перенесена на 2 декабря из-за циклона и предупреждения о возможных наводнениях. Организатор мероприятия Warner Bros. разослал участ",
-  "topic": "other"
- },
- {
-  "id": "6de346ae795e1fe4031bb152a9eb285e",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146467",
-  "title_orig": "Власти Индии предложили расширить парламент и установить в нем квоты для женщин",
-  "text_orig": "Правительство премьер-министра Индии Нарендры Моди попыталось добиться преимущества над оппозицией в парламенте, предложив законопроекты об увеличении в полтора раза общего количества депутатов к выборам 2029 года и резервировании трети мандатов для женщин, сообщает Reuters. Впервые инициатива была представлена депутатам в апреле, но была заблокирована оппозицией, обвинившей правительство в использовании положения женщин в качестве предлога для перераспределения избирательных округов в свою пользу.",
-  "tags": [
-   "India"
-  ],
-  "published": "Tue, 01 Dec 2026 04:52:49 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Власти Индии предложили расширить парламент и установить в нем квоты для женщин",
-  "summary_en": "Правительство премьер-министра Индии Нарендры Моди попыталось добиться преимущества над оппозицией в парламенте, предложив законопроекты об увеличении в полтора раза общего количества депутатов к выборам 2029 года и резервировании трети мандатов для ",
   "topic": "other"
  }
 ]
