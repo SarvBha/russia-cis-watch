@@ -1,5 +1,107 @@
 [
  {
+  "id": "e494be36aa436015c0204db22ca6a65e",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2242439",
+  "title_orig": "Russia, China request emergency UN Security Council meeting on Cuba",
+  "text_orig": "Cuban Foreign Minister Bruno Rodriguez Parilla demanded that the General Assembly and Security Council urgently convene in connection with the US attack on Havana",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 28 Dec 2026 21:06:03 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Russia, China request emergency UN Security Council meeting on Cuba",
+  "summary_en": "Cuban Foreign Minister Bruno Rodriguez Parilla demanded that the General Assembly and Security Council urgently convene in connection with the US attack on Havana",
+  "topic": "other"
+ },
+ {
+  "id": "4faec0986f7ddf77a1b475a9306d2a2f",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2242327",
+  "title_orig": "Russia to retain status as key energy supplier to India — ambassador",
+  "text_orig": "Despite sanctions pressure, Russia is the largest supplier of oil to India with a market share exceeding 30%, Denis Alipov stressed",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 28 Dec 2026 17:48:40 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Russia to retain status as key energy supplier to India — ambassador",
+  "summary_en": "Despite sanctions pressure, Russia is the largest supplier of oil to India with a market share exceeding 30%, Denis Alipov stressed",
+  "topic": "other"
+ },
+ {
+  "id": "d962edaff21694223430e2448953ee5d",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2242317",
+  "title_orig": "Russia-India trade exceeds $70 bln in first 10 months of 2026 — Russian ambassador",
+  "text_orig": "According to Denis Alipov, Russia is currently among India’s top four trading partners",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 28 Dec 2026 17:43:19 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Russia-India trade exceeds $70 bln in first 10 months of 2026 — Russian ambassador",
+  "summary_en": "According to Denis Alipov, Russia is currently among India’s top four trading partners",
+  "topic": "other"
+ },
+ {
+  "id": "b9224ad5d2010828e42568bc4c370229",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2242289",
+  "title_orig": "Russia, India preparing package of agreements for annual bilateral summit — ambassador",
+  "text_orig": "The sides are currently working on specific dates for this next centerpiece event in Russia-India relations, Russian Ambassador to New Delhi Denis Alipov said",
+  "tags": [
+   "India"
+  ],
+  "published": "Mon, 28 Dec 2026 17:32:04 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Russia, India preparing package of agreements for annual bilateral summit — ambassador",
+  "summary_en": "The sides are currently working on specific dates for this next centerpiece event in Russia-India relations, Russian Ambassador to New Delhi Denis Alipov said",
+  "topic": "other"
+ },
+ {
+  "id": "77a461c3dfbf0a70570f4260f83c2467",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9225986",
+  "title_orig": "Россия и КНР запросили экстренное заседание Совбеза ООН из-за атаки США на Кубу",
+  "text_orig": "Россия и Китай запросили экстренное заседание Совета безопасности ООН по поводу атаки США на Кубу. Об этом сообщил пресс-секретарь постоянного представительства России при ООН Евгений Успенский.",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 28 Dec 2026 20:17:33 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Россия и КНР запросили экстренное заседание Совбеза ООН из-за атаки США на Кубу",
+  "summary_en": "Россия и Китай запросили экстренное заседание Совета безопасности ООН по поводу атаки США на Кубу. Об этом сообщил пресс-секретарь постоянного представительства России при ООН Евгений Успенский.",
+  "topic": "other"
+ },
+ {
+  "id": "16e515abc846a63f048c25c48e45d2b9",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/photoreport/28/12/2026/6b32496b799be28cc3fcefe6",
+  "title_orig": "Москва и Пекин потребовали созвать Совбез ООН после удара США по Кубе",
+  "text_orig": "Россия и Китай запросили экстренное заседание Совета Безопасности ООН в связи с американским ударом по Кубе.",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 28 Dec 2026 21:03:35 +0300",
+  "added": "2026-12-28T18:34",
+  "title_en": "Москва и Пекин потребовали созвать Совбез ООН после удара США по Кубе",
+  "summary_en": "Россия и Китай запросили экстренное заседание Совета Безопасности ООН в связи с американским ударом по Кубе.",
+  "topic": "other"
+ },
+ {
   "id": "67ba79392bcc22d318b695468c0f2ed3",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6726,108 +6828,6 @@
   "added": "2026-12-01T19:44",
   "title_en": "Россия и Пакистан проработают соглашение о взаимном признании образования",
   "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "ac1fa46cb48f6295e52059468b907f27",
-  "source": "RIA Novosti",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://ria.ru/20261201/putin-2135320024.html",
-  "title_orig": "Путин и Шариф призвали не допустить использования Афганистана террористами",
-  "text_orig": "",
-  "tags": [
-   "Afghanistan"
-  ],
-  "published": "Tue, 01 Dec 2026 20:37:14 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Путин и Шариф призвали не допустить использования Афганистана террористами",
-  "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "72d342bca4bb7840b68ac2a0c85cdb0f",
-  "source": "RIA Novosti",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://ria.ru/20261201/pakistan-2135316791.html",
-  "title_orig": "Россия и Пакистан подписали соглашение о сотрудничестве в области науки",
-  "text_orig": "",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 20:21:39 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Россия и Пакистан подписали соглашение о сотрудничестве в области науки",
-  "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "26cd6e43567f3b12aa9c16bf31bc29dd",
-  "source": "Kremlin.ru",
-  "country": "Russia",
-  "source_type": "official",
-  "url": "http://kremlin.ru/events/president/news/81414",
-  "title_orig": "Российско-пакистанские переговоры",
-  "text_orig": "В Кремле Президент России Владимир Путин встретился с Премьер-министром Пакистана Шехбазом Шарифом.",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "2026-12-01T20:00:00+04:00",
-  "added": "2026-12-01T19:44",
-  "title_en": "Российско-пакистанские переговоры",
-  "summary_en": "В Кремле Президент России Владимир Путин встретился с Премьер-министром Пакистана Шехбазом Шарифом.",
-  "topic": "other"
- },
- {
-  "id": "93154f70ab2381ca7e40dbd7f330f85c",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147474",
-  "title_orig": "Трамп: США больше не ищут соглашения с Ираном",
-  "text_orig": "Президент США Дональд Трамп заявил, что Вашингтон больше не добивается соглашения с Ираном о прекращении конфликта. По его словам, интереса к договоренностям нет ни в каком формате.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 21:58:27 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Трамп: США больше не ищут соглашения с Ираном",
-  "summary_en": "Президент США Дональд Трамп заявил, что Вашингтон больше не добивается соглашения с Ираном о прекращении конфликта. По его словам, интереса к договоренностям нет ни в каком формате.",
-  "topic": "other"
- },
- {
-  "id": "4595409d34f107abc090bb3d9bdaaf5e",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147471",
-  "title_orig": "Путин и Шариф приняли совместное заявление по итогам переговоров",
-  "text_orig": "По итогам переговоров президент России Владимир Путин и премьер-министр Пакистана Шахбаз Шариф приняли совместное заявление. Стороны договорились начать проработку соглашений об упрощении визового режима для краткосрочных поездок и о взаимном признании образования, квалификаций и ученых степеней.",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 21:45:07 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Путин и Шариф приняли совместное заявление по итогам переговоров",
-  "summary_en": "По итогам переговоров президент России Владимир Путин и премьер-министр Пакистана Шахбаз Шариф приняли совместное заявление. Стороны договорились начать проработку соглашений об упрощении визового режима для краткосрочных поездок и о взаимном признан",
-  "topic": "other"
- },
- {
-  "id": "26ef759a18a206292f4f08efe85bce9e",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147386",
-  "title_orig": "Хуанг заявил в Конгрессе США о непричастности Megaspeed к поставкам чипов в Китай",
-  "text_orig": "Глава Nvidia Дженсен Хуанг заявил в Конгрессе США, что сингапурская компания Megaspeed, один из крупнейших покупателей чипов компании, не поставляла их в Китай в обход экспортных ограничений. Кроме того, Nvidia соблюдала все законы об экспортном контроле и национальной безопасности, уточнил он.",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 19:59:08 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Хуанг заявил в Конгрессе США о непричастности Megaspeed к поставкам чипов в Китай",
-  "summary_en": "Глава Nvidia Дженсен Хуанг заявил в Конгрессе США, что сингапурская компания Megaspeed, один из крупнейших покупателей чипов компании, не поставляла их в Китай в обход экспортных ограничений. Кроме того, Nvidia соблюдала все законы об экспортном конт",
   "topic": "other"
  }
 ]
