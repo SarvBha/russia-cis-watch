@@ -1,5 +1,39 @@
 [
  {
+  "id": "f07a08c06e46fce536b1b4144c3b208b",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9225330",
+  "title_orig": "Трамп: США и Иран продолжают вести переговоры через посредников",
+  "text_orig": "Президент США Дональд Трамп заявил, что Вашингтон продолжает непрямые переговоры с Тегераном, хоть и назвал иранскую сторону «ненадежной» и указал на разногласия между странами. Господин Трамп предупредил, что Тегеран «вступает на очень опасную территорию».",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 05:18:24 +0300",
+  "added": "2026-12-28T06:57",
+  "title_en": "Трамп: США и Иран продолжают вести переговоры через посредников",
+  "summary_en": "Президент США Дональд Трамп заявил, что Вашингтон продолжает непрямые переговоры с Тегераном, хоть и назвал иранскую сторону «ненадежной» и указал на разногласия между странами. Господин Трамп предупредил, что Тегеран «вступает на очень опасную терри",
+  "topic": "other"
+ },
+ {
+  "id": "88f056251d28ec42e90dfbf8441f4ecc",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9225324",
+  "title_orig": "Reuters: Иран не ответил на предложение США о прямых переговорах",
+  "text_orig": "Тегеран пока не ответил на предложение Вашингтона о возобновлении прямых переговоров. Об этом сообщает Reuters со ссылкой на источники.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 04:00:46 +0300",
+  "added": "2026-12-28T06:57",
+  "title_en": "Reuters: Иран не ответил на предложение США о прямых переговорах",
+  "summary_en": "Тегеран пока не ответил на предложение Вашингтона о возобновлении прямых переговоров. Об этом сообщает Reuters со ссылкой на источники.",
+  "topic": "other"
+ },
+ {
   "id": "e6f3eb4a1b52b2686031efd6b60a91e8",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6791,40 +6825,6 @@
   "added": "2026-12-01T13:18",
   "title_en": "Talks between Xi and Kim last about two hours",
   "summary_en": "This the first visit to China by a North Korean leader in 44 years",
-  "topic": "other"
- },
- {
-  "id": "0ecd9e882dbda57e08936646706bdc96",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/economy/2227455",
-  "title_orig": "Uralchem plans to expand cooperation with India in agriculture",
-  "text_orig": "The Russian company views India as one of its key strategic partners, Konstantin Sharipov said",
-  "tags": [
-   "India"
-  ],
-  "published": "Tue, 01 Dec 2026 14:40:47 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Uralchem plans to expand cooperation with India in agriculture",
-  "summary_en": "The Russian company views India as one of its key strategic partners, Konstantin Sharipov said",
-  "topic": "other"
- },
- {
-  "id": "d2afd0c5d203145ffef52e837e1e2ae0",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227443",
-  "title_orig": "Putin, Pakistani PM to hold talks in limited, expanded delegations — Kremlin",
-  "text_orig": "There will also be an exchange of signed documents, Dmitry Peskov said",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 14:05:50 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Putin, Pakistani PM to hold talks in limited, expanded delegations — Kremlin",
-  "summary_en": "There will also be an exchange of signed documents, Dmitry Peskov said",
   "topic": "other"
  }
 ]
