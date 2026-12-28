@@ -1,5 +1,158 @@
 [
  {
+  "id": "e6f3eb4a1b52b2686031efd6b60a91e8",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2241743",
+  "title_orig": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
+  "text_orig": "According to the portal, Washington has a plan for how to move forward regarding Iran and is ready to present it directly to Iranian negotiators, without any mediators",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 00:02:57 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
+  "summary_en": "According to the portal, Washington has a plan for how to move forward regarding Iran and is ready to present it directly to Iranian negotiators, without any mediators",
+  "topic": "other"
+ },
+ {
+  "id": "48d5f3b47748ec2e5103917872c72594",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261228/al-mayadeen-2141731674.html",
+  "title_orig": "СМИ: в Иране считают, что США не готовы к серьезным переговорам",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 01:58:05 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "СМИ: в Иране считают, что США не готовы к серьезным переговорам",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "e7c4ac118bdfa93c4d956457afd0450b",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261228/peregovory-2141731213.html",
+  "title_orig": "Трамп заявил, что США ведут непрямые переговоры с Ираном",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 01:51:28 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Трамп заявил, что США ведут непрямые переговоры с Ираном",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "0d12b75bd6e8396a924a23d150dda6e8",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261227/iran-2141724595.html",
+  "title_orig": "Иран пока не ответил США на предложение о прямых переговорах, пишет Reuters",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 27 Dec 2026 23:25:13 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Иран пока не ответил США на предложение о прямых переговорах, пишет Reuters",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "1893fe99c08daf39f049ba7ceb5bdf69",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261227/iran-2141720489.html",
+  "title_orig": "Вэнс и Бессент предложили Ирану начать прямые переговоры",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 27 Dec 2026 22:27:51 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Вэнс и Бессент предложили Ирану начать прямые переговоры",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "61fa4ee020740afc2b6ea9ddd3fb8c67",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9225320",
+  "title_orig": "Сторонников экс-премьера Бангладеш заподозрили в нападениях на полицию по всей стране // В бангладешском городе Джессор вооруженные люди атаковали патруль полиции",
+  "text_orig": "Вооруженные люди в городе Джессор на западе Бангладеш атаковали патруль полиции. Они открыли по силовикам огонь и забросали их самодельными бомбами.",
+  "tags": [
+   "Bangladesh"
+  ],
+  "published": "Mon, 28 Dec 2026 01:35:02 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Сторонников экс-премьера Бангладеш заподозрили в нападениях на полицию по всей стране // В бангладешском городе Джессор вооруженные люди атаковали патруль полиции",
+  "summary_en": "Вооруженные люди в городе Джессор на западе Бангладеш атаковали патруль полиции. Они открыли по силовикам огонь и забросали их самодельными бомбами.",
+  "topic": "other"
+ },
+ {
+  "id": "f95d9c8acd5c98fe897ae13af582959e",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9225288",
+  "title_orig": "Axios: Вэнс и Бессент послали Ирану письмо о необходимости переговоров",
+  "text_orig": "Вице-президент США Джей Ди Вэнс и министр финансов Скотт Бессент направили руководству Ирана письмо, в котором заявили о необходимости начала переговоров во избежание эскалации конфликта. Об этом сообщил портал Axios со ссылкой на источники.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 27 Dec 2026 22:28:41 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Axios: Вэнс и Бессент послали Ирану письмо о необходимости переговоров",
+  "summary_en": "Вице-президент США Джей Ди Вэнс и министр финансов Скотт Бессент направили руководству Ирана письмо, в котором заявили о необходимости начала переговоров во избежание эскалации конфликта. Об этом сообщил портал Axios со ссылкой на источники.",
+  "topic": "other"
+ },
+ {
+  "id": "7c340d2df90ac2d960e31deee8094f99",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/society/14/12/2026/6b1f883de0dec00554c9d96b",
+  "title_orig": "В Бангладеш произошла серия нападений перед возвращением экс-премьера",
+  "text_orig": "В Бангладеш в результате вооруженных нападений погиб один полицейский, еще не менее 16 сотрудников полиции и трое гражданских получили ранения.",
+  "tags": [
+   "Bangladesh"
+  ],
+  "published": "Mon, 28 Dec 2026 00:39:16 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "В Бангладеш произошла серия нападений перед возвращением экс-премьера",
+  "summary_en": "В Бангладеш в результате вооруженных нападений погиб один полицейский, еще не менее 16 сотрудников полиции и трое гражданских получили ранения.",
+  "topic": "other"
+ },
+ {
+  "id": "dd446b7504a5441e57457ea533ae0325",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b008765e852c8ecfdb011be",
+  "title_orig": "Axios узнал о попытке США начать прямые переговоры с Ираном",
+  "text_orig": "Вице-президент США Джей Ди Вэнс и министр финансов Скотт Бессент в начале декабря направили Ирану письмо с предложением в течение нескольких дней начать прямые переговоры, чтобы избежать эскалации конфликта.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sun, 27 Dec 2026 23:45:43 +0300",
+  "added": "2026-12-28T00:33",
+  "title_en": "Axios узнал о попытке США начать прямые переговоры с Ираном",
+  "summary_en": "Вице-президент США Джей Ди Вэнс и министр финансов Скотт Бессент в начале декабря направили Ирану письмо с предложением в течение нескольких дней начать прямые переговоры, чтобы избежать эскалации конфликта.",
+  "topic": "other"
+ },
+ {
   "id": "b64271680967da6a46217ea36aa8d877",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6672,159 +6825,6 @@
   "added": "2026-12-01T13:18",
   "title_en": "Putin, Pakistani PM to hold talks in limited, expanded delegations — Kremlin",
   "summary_en": "There will also be an exchange of signed documents, Dmitry Peskov said",
-  "topic": "other"
- },
- {
-  "id": "42b3bb74611b97adc277f6a815effd1e",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/economy/2227431",
-  "title_orig": "Russian minister describes China as one of key AI development hubs for Far East",
-  "text_orig": "Alexey Chekunkov added that Russia has strong domestic solutions built on the foundation of so-called open-source models, which most probably represent the future",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 13:50:21 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Russian minister describes China as one of key AI development hubs for Far East",
-  "summary_en": "Alexey Chekunkov added that Russia has strong domestic solutions built on the foundation of so-called open-source models, which most probably represent the future",
-  "topic": "other"
- },
- {
-  "id": "d79232a0c57656a1605c7208df2d6ab9",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/economy/2227413",
-  "title_orig": "Risks in South China Sea increase importance of northern routes — minister",
-  "text_orig": "Interest in Arctic routes is underscored by China's plans to boost transit shipments along the Northern Sea Route to 20 mln metric tons, Alexey Chekunkov noted",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 13:29:41 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Risks in South China Sea increase importance of northern routes — minister",
-  "summary_en": "Interest in Arctic routes is underscored by China's plans to boost transit shipments along the Northern Sea Route to 20 mln metric tons, Alexey Chekunkov noted",
-  "topic": "other"
- },
- {
-  "id": "ee7c4303f3ebe35c04eeaa3c96fb05dc",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2227307",
-  "title_orig": "US discourages Israel from striking Iran this week — agency",
-  "text_orig": "A regional security official said that Israel was \"a step away\" from launching a strike",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 11:37:03 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "US discourages Israel from striking Iran this week — agency",
-  "summary_en": "A regional security official said that Israel was \"a step away\" from launching a strike",
-  "topic": "other"
- },
- {
-  "id": "59d0020ce850afe657f6a236cd633df1",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2227281",
-  "title_orig": "Two tankers hit mines off Oman’s coast in Strait of Hormuz — Iran’s IRGC Navy",
-  "text_orig": "The IRGC warned shipowners and tanker captains that US military support and air escorts did not guarantee safe passage through the strait",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 10:56:49 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Two tankers hit mines off Oman’s coast in Strait of Hormuz — Iran’s IRGC Navy",
-  "summary_en": "The IRGC warned shipowners and tanker captains that US military support and air escorts did not guarantee safe passage through the strait",
-  "topic": "other"
- },
- {
-  "id": "f10ac0f84e36733c2fb652c00bdc3226",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2227259",
-  "title_orig": "North Korean leader Kim Jong Un arrives in Beijing — agency",
-  "text_orig": "Kim is visiting China at the invitation of Chinese President Xi Jinping",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 09:54:53 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "North Korean leader Kim Jong Un arrives in Beijing — agency",
-  "summary_en": "Kim is visiting China at the invitation of Chinese President Xi Jinping",
-  "topic": "other"
- },
- {
-  "id": "a1f7c3af8e405f64e975dae0d3ed9390",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2227209",
-  "title_orig": "North Korean leader Kim Jong Un travels to China by special train for official visit",
-  "text_orig": "According to a report by KCNA, he is accompanied by Jo Yong Won, member of the Presidium of the Political Bureau and secretary of the Central Committee of the WPK, Choe Son Hui, minister of Foreign Affairs, and other senior party and government officials",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 05:24:14 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "North Korean leader Kim Jong Un travels to China by special train for official visit",
-  "summary_en": "According to a report by KCNA, he is accompanied by Jo Yong Won, member of the Presidium of the Political Bureau and secretary of the Central Committee of the WPK, Choe Son Hui, minister of Foreign Affairs, and other senior party and government offic",
-  "topic": "other"
- },
- {
-  "id": "2aab3439aa21c70c1a3849fea2db23a3",
-  "source": "Kremlin.ru",
-  "country": "Russia",
-  "source_type": "official",
-  "url": "http://kremlin.ru/events/president/news/81378",
-  "title_orig": "1 декабря пройдут переговоры Владимира Путина с Премьер-министром Пакистана Шехбазом Шарифом",
-  "text_orig": "",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "2026-11-30T14:30:00+04:00",
-  "added": "2026-12-01T13:18",
-  "title_en": "1 декабря пройдут переговоры Владимира Путина с Премьер-министром Пакистана Шехбазом Шарифом",
-  "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "5501ef896482096d8e88271e5493451c",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146811",
-  "title_orig": "Ким Чен Ын прибыл в Китай с первым государственным визитом",
-  "text_orig": "Лидер КНДР Ким Чен Ын прибыл в Китай с первым государственным визитом. С момента прихода Кима к власти это стало уже седьмой его поездкой в соседнюю страну, но впервые визиту придали высший статус — очевидно, именно поэтому северокорейские СМИ впервые анонсировали визит заранее, а не отчитались о нем по традиции уже по завершении.",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 12:42:18 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "Ким Чен Ын прибыл в Китай с первым государственным визитом",
-  "summary_en": "Лидер КНДР Ким Чен Ын прибыл в Китай с первым государственным визитом. С момента прихода Кима к власти это стало уже седьмой его поездкой в соседнюю страну, но впервые визиту придали высший статус — очевидно, именно поэтому северокорейские СМИ впервы",
-  "topic": "other"
- },
- {
-  "id": "8189a90cb6eded01f95c7707f3749913",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9146680",
-  "title_orig": "КСИР сообщил о подрыве двух танкеров на минах у берегов Омана",
-  "text_orig": "Два танкера подорвались на минах у берегов оманской провинции Мусандам утром 1 декабря, сообщили военно-морские силы Корпуса стражей исламской революции Ирана (КСИР). По данным иранской стороны, ЧП произошло севернее порта Эль-Хасаб, передает агентство Fars.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 11:16:49 +0300",
-  "added": "2026-12-01T13:18",
-  "title_en": "КСИР сообщил о подрыве двух танкеров на минах у берегов Омана",
-  "summary_en": "Два танкера подорвались на минах у берегов оманской провинции Мусандам утром 1 декабря, сообщили военно-морские силы Корпуса стражей исламской революции Ирана (КСИР). По данным иранской стороны, ЧП произошло севернее порта Эль-Хасаб, передает агентст",
   "topic": "other"
  }
 ]
