@@ -1,5 +1,124 @@
 [
  {
+  "id": "df39c3f8bad73e5d7c909f669bdb810d",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/defense/2242785",
+  "title_orig": "Russia, India hold talks on plans to modernize 270 Su-30MKI fighter jets — ambassador",
+  "text_orig": "According to Denis Alipov, \"this long-term work is closely linked to the continued implementation of major existing contracts\"",
+  "tags": [
+   "India"
+  ],
+  "published": "Tue, 29 Dec 2026 14:16:33 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Russia, India hold talks on plans to modernize 270 Su-30MKI fighter jets — ambassador",
+  "summary_en": "According to Denis Alipov, \"this long-term work is closely linked to the continued implementation of major existing contracts\"",
+  "topic": "other"
+ },
+ {
+  "id": "60616a76142ea1e423c2b2b7b3464305",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2242695",
+  "title_orig": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
+  "text_orig": "The consultations, attended by Cambodian PM Hun Manet, Thai PM Anutin Charnvirakul and Chinese Premier Li Qiang, took place on the sidelines of the Fifth Mekong-Lancang Cooperation Summit in Guilin",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 12:15:36 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
+  "summary_en": "The consultations, attended by Cambodian PM Hun Manet, Thai PM Anutin Charnvirakul and Chinese Premier Li Qiang, took place on the sidelines of the Fifth Mekong-Lancang Cooperation Summit in Guilin",
+  "topic": "other"
+ },
+ {
+  "id": "441f02cca7f36b53b7f2e7fc7213e438",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2242663",
+  "title_orig": "Chinese MFA urges US to end military operations against Cuba to prevent escalation",
+  "text_orig": "Many countries, including Latin American nations, have openly condemned the use of force by the United States, the statement reads",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 11:18:18 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Chinese MFA urges US to end military operations against Cuba to prevent escalation",
+  "summary_en": "Many countries, including Latin American nations, have openly condemned the use of force by the United States, the statement reads",
+  "topic": "other"
+ },
+ {
+  "id": "7a85394cc0d404ec4d1a32708179f6ee",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261229/kuba-2142222866.html",
+  "title_orig": "Кубинский посол поблагодарил Россию и Китай за запрос заседания СБ ООН",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 15:20:43 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Кубинский посол поблагодарил Россию и Китай за запрос заседания СБ ООН",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "5b63fc0a5a85cdc8036a03dd04517ffe",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226416",
+  "title_orig": "Пентагон исключил китайского производителя чипов CXMT из черного списка",
+  "text_orig": "Один из крупнейших в мире производителей чипов памяти ChangXin Memory Technologies (CXMT) исключен Пентагоном из перечня компаний, связанных с госорганами КНР. Как отмечает Reuters, военное ведомство США при этом не отменило основания, которые стали причиной включения компании в черный список.",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 13:55:36 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Пентагон исключил китайского производителя чипов CXMT из черного списка",
+  "summary_en": "Один из крупнейших в мире производителей чипов памяти ChangXin Memory Technologies (CXMT) исключен Пентагоном из перечня компаний, связанных с госорганами КНР. Как отмечает Reuters, военное ведомство США при этом не отменило основания, которые стали ",
+  "topic": "other"
+ },
+ {
+  "id": "9f6267a3aeb3070ea8731050fda96d1d",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226403",
+  "title_orig": "В крупных городах Китая ограничили празднования Нового года и Рождества",
+  "text_orig": "Власти ряда крупных городов в Китае отменили или ограничили массовые новогодние и рождественские мероприятия. Как сообщает Bloomberg, это решение власти объясняют заботой о безопасности граждан.",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 13:42:00 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "В крупных городах Китая ограничили празднования Нового года и Рождества",
+  "summary_en": "Власти ряда крупных городов в Китае отменили или ограничили массовые новогодние и рождественские мероприятия. Как сообщает Bloomberg, это решение власти объясняют заботой о безопасности граждан.",
+  "topic": "other"
+ },
+ {
+  "id": "187d263d306bf5ffc29126dae47861ea",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226262",
+  "title_orig": "Индийский моряк погиб при ударе БПЛА по судну",
+  "text_orig": "Судно под флагом Антигуа и Барбуды подверглось атаке беспилотника. На борту находились 17 граждан Индии, один из них погиб, сообщил министр портов, судоходства и водных путей страны Сарбананда Соновал.",
+  "tags": [
+   "India"
+  ],
+  "published": "Tue, 29 Dec 2026 12:07:11 +0300",
+  "added": "2026-12-29T12:41",
+  "title_en": "Индийский моряк погиб при ударе БПЛА по судну",
+  "summary_en": "Судно под флагом Антигуа и Барбуды подверглось атаке беспилотника. На борту находились 17 граждан Индии, один из них погиб, сообщил министр портов, судоходства и водных путей страны Сарбананда Соновал.",
+  "topic": "other"
+ },
+ {
   "id": "bd57e38b084e1d7d8213dba20c94c2a0",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6707,126 +6826,6 @@
   "added": "2026-12-03T01:53",
   "title_en": "Премьер Пакистана выразил надежду на восстановление авиасообщения с Россией",
   "summary_en": "Прямое авиасообщение между Россией и Пакистаном может быть восстановлено в ближайшее время. Об этом заявил премьер-министр исламской республики Шахбаз Шариф.",
-  "topic": "other"
- },
- {
-  "id": "e825fcfb0f5a20bda7ac25232676e918",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147604",
-  "title_orig": "WP: силы ПВО США не смогли отразить атаку иранского БПЛА на базу в Кувейте",
-  "text_orig": "Пентагон расследовал обстоятельства гибели шести американских военнослужащих на базе в Кувейте при ударе иранского беспилотника. В тот день система противовоздушной обороны (ПВО) на американском объекте не смогла обнаружить иранский беспилотник, из-за чего командование не смогло своевременно обеспечить безопасность личного состава.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Wed, 02 Dec 2026 08:56:05 +0300",
-  "added": "2026-12-02T08:02",
-  "title_en": "WP: силы ПВО США не смогли отразить атаку иранского БПЛА на базу в Кувейте",
-  "summary_en": "Пентагон расследовал обстоятельства гибели шести американских военнослужащих на базе в Кувейте при ударе иранского беспилотника. В тот день система противовоздушной обороны (ПВО) на американском объекте не смогла обнаружить иранский беспилотник, из-з",
-  "topic": "other"
- },
- {
-  "id": "8612da2b229d3aca2dfcdb47b1b1566c",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147539",
-  "title_orig": "Си Цзиньпин и Ким Чен Ын провели переговоры // Китай и КНДР договорились развивать сотрудничество и защищать общие интересы",
-  "text_orig": "Председатель КНР Си Цзиньпин и глава КНДР Ким Чен Ын провели переговоры, передает «Синьхуа». Лидер Северной Кореи находится в Пекине с первым государственным визитом с 1982 года, когда Китай посещал основатель КНДР Ким Ир Сен.",
-  "tags": [
-   "China"
-  ],
-  "published": "Wed, 02 Dec 2026 07:18:33 +0300",
-  "added": "2026-12-02T08:02",
-  "title_en": "Си Цзиньпин и Ким Чен Ын провели переговоры // Китай и КНДР договорились развивать сотрудничество и защищать общие интересы",
-  "summary_en": "Председатель КНР Си Цзиньпин и глава КНДР Ким Чен Ын провели переговоры, передает «Синьхуа». Лидер Северной Кореи находится в Пекине с первым государственным визитом с 1982 года, когда Китай посещал основатель КНДР Ким Ир Сен.",
-  "topic": "other"
- },
- {
-  "id": "7faa518b5391780722e12da806222038",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147528",
-  "title_orig": "Пентагон подтвердил сообщения о военных испытаниях Китая в космосе",
-  "text_orig": "Пентагон США заявил, что Китай испытал космическую систему оружия. Ранее Reuters писало, что в октябре Китай испытал кинетическое оружие на низкой околоземной орбите.",
-  "tags": [
-   "China"
-  ],
-  "published": "Wed, 02 Dec 2026 04:52:22 +0300",
-  "added": "2026-12-02T08:02",
-  "title_en": "Пентагон подтвердил сообщения о военных испытаниях Китая в космосе",
-  "summary_en": "Пентагон США заявил, что Китай испытал космическую систему оружия. Ранее Reuters писало, что в октябре Китай испытал кинетическое оружие на низкой околоземной орбите.",
-  "topic": "other"
- },
- {
-  "id": "38e0eba56e771f1501c8fae71bfe94f1",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9147514",
-  "title_orig": "Россия и Пакистан договорились расширять энергетическое сотрудничество",
-  "text_orig": "Премьер-министр Пакистана Шахбаз Шариф после переговоров с президентом России Владимиром Путиным сообщил, что Исламабад и Москва договорились укреплять отношения в сферах торговли, энергетики и промышленности. «Наши переговоры охватили весь спектр пакистано-российских отношений, которые основываются на взаимном уважении, доверии и тесном сотрудничестве.",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Wed, 02 Dec 2026 02:51:11 +0300",
-  "added": "2026-12-02T01:33",
-  "title_en": "Россия и Пакистан договорились расширять энергетическое сотрудничество",
-  "summary_en": "Премьер-министр Пакистана Шахбаз Шариф после переговоров с президентом России Владимиром Путиным сообщил, что Исламабад и Москва договорились укреплять отношения в сферах торговли, энергетики и промышленности. «Наши переговоры охватили весь спектр па",
-  "topic": "other"
- },
- {
-  "id": "ba4f01f164445f16f91b51c2f3ca6465",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227877",
-  "title_orig": "Putin, Pakistani PM note bilateral trade falls short of economic potential",
-  "text_orig": "The leaders of the two countries highly appreciated the cooperation program through 2030 signed on the sidelines of the 11th meeting of the Russian-Pakistani Intergovernmental Commission on Trade, Economic, Scientific, and Technical Cooperation",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 21:53:43 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Putin, Pakistani PM note bilateral trade falls short of economic potential",
-  "summary_en": "The leaders of the two countries highly appreciated the cooperation program through 2030 signed on the sidelines of the 11th meeting of the Russian-Pakistani Intergovernmental Commission on Trade, Economic, Scientific, and Technical Cooperation",
-  "topic": "other"
- },
- {
-  "id": "c5642080114f5a9bdb2c197020df58d1",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227871",
-  "title_orig": "Putin, Sharif note 'flawless coordination' between Russia, Pakistan within SCO",
-  "text_orig": "According to the statement, Vladimir Putin assured Shehbaz Sharif of Russia’s full support for Islamabad’s chairmanship in the organization and wished for a successful meeting of the Council of Heads of State of the SCO member states in 2027",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 21:50:54 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Putin, Sharif note 'flawless coordination' between Russia, Pakistan within SCO",
-  "summary_en": "According to the statement, Vladimir Putin assured Shehbaz Sharif of Russia’s full support for Islamabad’s chairmanship in the organization and wished for a successful meeting of the Council of Heads of State of the SCO member states in 2027",
-  "topic": "other"
- },
- {
-  "id": "3fcba8c61d4adbf6476cc9eb8c8e5553",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227861",
-  "title_orig": "Russia, Pakistan call for preventing use of Afghan territory for terrorism",
-  "text_orig": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif emphasized that terrorism poses a serious threat to peace, security, and development in the region",
-  "tags": [
-   "Pakistan",
-   "Afghanistan"
-  ],
-  "published": "Tue, 01 Dec 2026 21:43:04 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Russia, Pakistan call for preventing use of Afghan territory for terrorism",
-  "summary_en": "Russian President Vladimir Putin and Pakistani Prime Minister Shehbaz Sharif emphasized that terrorism poses a serious threat to peace, security, and development in the region",
   "topic": "other"
  }
 ]
