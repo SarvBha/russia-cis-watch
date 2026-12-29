@@ -1,5 +1,124 @@
 [
  {
+  "id": "5876eda029aaf184dd8bd45a625d30ff",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2242501",
+  "title_orig": "US ‘gamble’ in Cuba to rally Cuban society around its leadership — Medvedev",
+  "text_orig": "The Russian Security Council deputy chairman noted that this had previously happened in Iran",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 23:41:40 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "US ‘gamble’ in Cuba to rally Cuban society around its leadership — Medvedev",
+  "summary_en": "The Russian Security Council deputy chairman noted that this had previously happened in Iran",
+  "topic": "other"
+ },
+ {
+  "id": "a04f4e3bf9e668ffb3659a6bed2189a7",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2242491",
+  "title_orig": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
+  "text_orig": "The meeting will take place at the request of Russia and China",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 28 Dec 2026 23:18:20 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
+  "summary_en": "The meeting will take place at the request of Russia and China",
+  "topic": "other"
+ },
+ {
+  "id": "fc7bfdaf51aeda3c0e161d99066ac6f7",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226038",
+  "title_orig": "Трамп: США потратили на Украину больше вооружений, чем на Иран",
+  "text_orig": "Президент США Дональд Трамп заявил, что объемы американских вооружений, переданных Украине, превысили объемы, израсходованные на конфликт с Ираном. По словам господина Трампа, при администрации бывшего президента Джо Байдена Вашингтон предоставил Киеву финансовую и военную помощь на сумму $350 млрд.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Tue, 29 Dec 2026 01:13:00 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "Трамп: США потратили на Украину больше вооружений, чем на Иран",
+  "summary_en": "Президент США Дональд Трамп заявил, что объемы американских вооружений, переданных Украине, превысили объемы, израсходованные на конфликт с Ираном. По словам господина Трампа, при администрации бывшего президента Джо Байдена Вашингтон предоставил Кие",
+  "topic": "other"
+ },
+ {
+  "id": "f06d79506262988b7a8c75421658c3c8",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226020",
+  "title_orig": "Постпредство России при ООН подтвердило созыв экстренного заседания по Кубе // Совбез ООН проведет экстренное заседание из-за ударов США по Кубе",
+  "text_orig": "Совет Безопасности ООН проведет экстренное заседание из-за ударов США по Кубе. Встреча состоится по запросу России и Китая.",
+  "tags": [
+   "China"
+  ],
+  "published": "Mon, 28 Dec 2026 23:33:27 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "Постпредство России при ООН подтвердило созыв экстренного заседания по Кубе // Совбез ООН проведет экстренное заседание из-за ударов США по Кубе",
+  "summary_en": "Совет Безопасности ООН проведет экстренное заседание из-за ударов США по Кубе. Встреча состоится по запросу России и Китая.",
+  "topic": "other"
+ },
+ {
+  "id": "927ff14407456a7c97b779a4200bffd2",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2227860/2026-12-29/indiiskii-shakhmatist-venkatesh-oderzhal-pobedu-na-chm-po-rapidu-v-stambule",
+  "title_orig": "Индийский шахматист Венкатеш одержал победу на ЧМ по рапиду в Стамбуле",
+  "text_orig": "Индийский шахматист Пранав Венкатеш стал победителем чемпионата мира по рапиду. Турнир 28 декабря завершился в Стамбуле. По итогам 13 партий 20-летний спортсмен набрал 10 очков. Второе место занял лидер мирового рейтинга и рекордсмен по количеству побед на данных соревнованиях норвежец Магнус Карлсен. 36-летний гроссмейстер набрал 9,5 очка и по дополнительным показателям опередил представителя Сербии Алексея Сарану с таким же количеством очков.",
+  "tags": [
+   "India"
+  ],
+  "published": "Tue, 29 Dec 2026 01:46:00 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "Индийский шахматист Венкатеш одержал победу на ЧМ по рапиду в Стамбуле",
+  "summary_en": "Индийский шахматист Пранав Венкатеш стал победителем чемпионата мира по рапиду. Турнир 28 декабря завершился в Стамбуле. По итогам 13 партий 20-летний спортсмен набрал 10 очков. Второе место занял лидер мирового рейтинга и рекордсмен по количеству по",
+  "topic": "other"
+ },
+ {
+  "id": "da48cf551c4cee82a81259430a740995",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/technology_and_media/08/09/2026/6a9f92fd639a31f79d6dc39d",
+  "title_orig": "WSJ назвала преимущество Китая перед США в гонке боевых роботов",
+  "text_orig": "По оценке американских аналитиков, США уступают Пекину в промышленных возможностях За год китайские компании собрали 354 тыс. промышленных роботов, а оборонные предприятия привлекают частный сектор к разработке военных систем",
+  "tags": [
+   "China"
+  ],
+  "published": "Tue, 29 Dec 2026 01:36:32 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "WSJ назвала преимущество Китая перед США в гонке боевых роботов",
+  "summary_en": "По оценке американских аналитиков, США уступают Пекину в промышленных возможностях За год китайские компании собрали 354 тыс. промышленных роботов, а оборонные предприятия привлекают частный сектор к разработке военных систем",
+  "topic": "other"
+ },
+ {
+  "id": "0cbeb3cb3a9a7bf712ba2fcd6d961912",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/16/10/2026/6ad17ce07e0299393214b0ff",
+  "title_orig": "Трамп заявил, что США потратили на Украину больше вооружений, чем на Иран",
+  "text_orig": "Трамп заявил, что США израсходовали в войне с Ираном значительно меньше вооружений, чем отдали Украине. Год назад он объявил о прекращении финансирования Киева, с тех пор Европа закупает оружие у Вашингтона для передачи Киеву",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Mon, 28 Dec 2026 22:19:42 +0300",
+  "added": "2026-12-29T01:00",
+  "title_en": "Трамп заявил, что США потратили на Украину больше вооружений, чем на Иран",
+  "summary_en": "Трамп заявил, что США израсходовали в войне с Ираном значительно меньше вооружений, чем отдали Украине. Год назад он объявил о прекращении финансирования Киева, с тех пор Европа закупает оружие у Вашингтона для передачи Киеву",
+  "topic": "other"
+ },
+ {
   "id": "e494be36aa436015c0204db22ca6a65e",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6709,125 +6828,6 @@
   "added": "2026-12-01T19:44",
   "title_en": "Russian, Pakistani leaders adopt joint statement after talks",
   "summary_en": "The two countries’ ministries and agencies are also expected to sign a substantial package of bilateral documents in various fields",
-  "topic": "other"
- },
- {
-  "id": "9b32d8389146eea959d69451206a73d1",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227773",
-  "title_orig": "Putin says ready to help Pakistan through SCO",
-  "text_orig": "The Russian president said that both countries are actively cooperating on international platforms",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 18:51:14 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Putin says ready to help Pakistan through SCO",
-  "summary_en": "The Russian president said that both countries are actively cooperating on international platforms",
-  "topic": "other"
- },
- {
-  "id": "0c0b7ac6cf63687cb2b5a1b54149d7ad",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227729",
-  "title_orig": "Putin, Pakistani PM to discuss situation in Persian Gulf during meeting — document",
-  "text_orig": "During the high-level talks, the sides plan to exchange their views on regional and international issues",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 18:06:05 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Putin, Pakistani PM to discuss situation in Persian Gulf during meeting — document",
-  "summary_en": "During the high-level talks, the sides plan to exchange their views on regional and international issues",
-  "topic": "other"
- },
- {
-  "id": "91546c2e2f2720097899fedbe9a5cb27",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2227673",
-  "title_orig": "Putin, Pakistani PM begin talks in Kremlin",
-  "text_orig": "Vladimir Putin and Shehbaz Sharif are expected to discuss key aspects of bilateral relations, including cooperation in such sectors as industry, energy, agriculture, and education",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 17:35:04 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Putin, Pakistani PM begin talks in Kremlin",
-  "summary_en": "Vladimir Putin and Shehbaz Sharif are expected to discuss key aspects of bilateral relations, including cooperation in such sectors as industry, energy, agriculture, and education",
-  "topic": "other"
- },
- {
-  "id": "f69ae5dd76cdcf5c37bd025bf851352f",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2227605",
-  "title_orig": "China extends visa-free entry for Russia, 48 more countries for two more years",
-  "text_orig": "This means that holders of regular passports from these countries may enter China visa-free for up to 30 days for business trips, tourism, visiting relatives and friends, exchange programs, or transit",
-  "tags": [
-   "China"
-  ],
-  "published": "Tue, 01 Dec 2026 16:35:03 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "China extends visa-free entry for Russia, 48 more countries for two more years",
-  "summary_en": "This means that holders of regular passports from these countries may enter China visa-free for up to 30 days for business trips, tourism, visiting relatives and friends, exchange programs, or transit",
-  "topic": "other"
- },
- {
-  "id": "e54e48b021b29642e11951a62b5dabfa",
-  "source": "RIA Novosti",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://ria.ru/20261201/tramp-2135322518.html",
-  "title_orig": "США больше не нужно мирное соглашение с Ираном, заявил Трамп",
-  "text_orig": "",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Tue, 01 Dec 2026 20:55:19 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "США больше не нужно мирное соглашение с Ираном, заявил Трамп",
-  "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "e58ff748f096d57fc46469bcb732a82e",
-  "source": "RIA Novosti",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://ria.ru/20261201/simonjan-2135321856.html",
-  "title_orig": "Симоньян и министр Пакистана обменялись меморандумами о медиасотрудничестве",
-  "text_orig": "",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 20:49:37 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Симоньян и министр Пакистана обменялись меморандумами о медиасотрудничестве",
-  "summary_en": "",
-  "topic": "other"
- },
- {
-  "id": "122b3c8aae6928ccfa45c71c26e52797",
-  "source": "RIA Novosti",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://ria.ru/20261201/soglashenie-2135320188.html",
-  "title_orig": "Россия и Пакистан проработают соглашение о взаимном признании образования",
-  "text_orig": "",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Tue, 01 Dec 2026 20:37:33 +0300",
-  "added": "2026-12-01T19:44",
-  "title_en": "Россия и Пакистан проработают соглашение о взаимном признании образования",
-  "summary_en": "",
   "topic": "other"
  }
 ]
