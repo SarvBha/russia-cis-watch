@@ -1,5 +1,90 @@
 [
  {
+  "id": "6a7751ea4ec42563e2f82285886b0e29",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2243645",
+  "title_orig": "Putin, Trump speak highly of contacts in China, note importance for world stability — aide",
+  "text_orig": "\"A positive assessment was given to the bilateral meeting held in Shenzhen and the trilateral talks organized by Chinese President Xi Jinping,\" Yury Ushakov said",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 30 Dec 2026 18:46:30 +0300",
+  "added": "2026-12-30T18:33",
+  "title_en": "Putin, Trump speak highly of contacts in China, note importance for world stability — aide",
+  "summary_en": "\"A positive assessment was given to the bilateral meeting held in Shenzhen and the trilateral talks organized by Chinese President Xi Jinping,\" Yury Ushakov said",
+  "topic": "other"
+ },
+ {
+  "id": "dcaaa0ab23b0b5f7d02983ec64f96f65",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261230/peregovory-2142591788.html",
+  "title_orig": "Путин и Трамп дали позитивную оценку переговорам в Китае, сообщил Ушаков",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 30 Dec 2026 18:18:07 +0300",
+  "added": "2026-12-30T18:33",
+  "title_en": "Путин и Трамп дали позитивную оценку переговорам в Китае, сообщил Ушаков",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "9e6cefa8d0b88af7f12ad63643bc8539",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20261230/ushakov-2142591589.html",
+  "title_orig": "Путин и Трамп отметили важность встречи в Китае, заявил Ушаков",
+  "text_orig": "",
+  "tags": [
+   "China"
+  ],
+  "published": "Wed, 30 Dec 2026 18:17:24 +0300",
+  "added": "2026-12-30T18:33",
+  "title_en": "Путин и Трамп отметили важность встречи в Китае, заявил Ушаков",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "180f6fd641159bcd6a2f0169bec61101",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227305",
+  "title_orig": "На севере Индии погибли 28 человек из-за рекордных снегопадов",
+  "text_orig": "Не менее 28 человек погибли из-за сильных снегопадов и схода лавин на севере Индии, сообщает Hindustan Times. Еще около 1 тыс. человек, включая туристов, пришлось эвакуировать из заблокированных сугробами районов.",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 30 Dec 2026 16:26:07 +0300",
+  "added": "2026-12-30T18:33",
+  "title_en": "На севере Индии погибли 28 человек из-за рекордных снегопадов",
+  "summary_en": "Не менее 28 человек погибли из-за сильных снегопадов и схода лавин на севере Индии, сообщает Hindustan Times. Еще около 1 тыс. человек, включая туристов, пришлось эвакуировать из заблокированных сугробами районов.",
+  "topic": "other"
+ },
+ {
+  "id": "7b7d53d7f3f24480e0ebe4d8d7cb68c3",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2229028/chislo-pogibshikh-iz-za-nepogody-na-severe-indii-uvelichilos-do-28-chelovek-izi",
+  "title_orig": "Число погибших из-за непогоды на севере Индии увеличилось до 28 человек",
+  "text_orig": "Число погибших на севере Индии в результате инцидентов, связанных с непогодой, в том числе со сходом лавин, увеличилось до 28 человек. Об этом 30 декабря сообщила газета Hindustan Times . «Ситуация находится под контролем», — заявил глава правительства Джамму и Кашмира Омар Абдулла, призвав туристов сохранять спокойствие.",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 30 Dec 2026 20:28:00 +0300",
+  "added": "2026-12-30T18:33",
+  "title_en": "Число погибших из-за непогоды на севере Индии увеличилось до 28 человек",
+  "summary_en": "Число погибших на севере Индии в результате инцидентов, связанных с непогодой, в том числе со сходом лавин, увеличилось до 28 человек. Об этом 30 декабря сообщила газета Hindustan Times . «Ситуация находится под контролем», — заявил глава правительст",
+  "topic": "other"
+ },
+ {
   "id": "2dfcf8b5ca836975254a9f1b5feabc41",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6742,91 +6827,6 @@
   "added": "2026-12-04T06:57",
   "title_en": "Russia, Myanmar complete naval exercise in Andaman Sea",
   "summary_en": "Over several days, sailors from Russia and Myanmar practiced tactical maneuvering and communications, as well as forming joint naval formations, and conducted a mock naval battle against a simulated enemy’s task force",
-  "topic": "other"
- },
- {
-  "id": "b397300a10b42c9c5d977c57a66e4145",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229357",
-  "title_orig": "Iran ready to give painful response to new US attacks — politician",
-  "text_orig": "Mohammad Ali Amani stressed that Iran's military leadership has delivered all the necessary warnings",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Fri, 04 Dec 2026 06:53:00 +0300",
-  "added": "2026-12-04T06:57",
-  "title_en": "Iran ready to give painful response to new US attacks — politician",
-  "summary_en": "Mohammad Ali Amani stressed that Iran's military leadership has delivered all the necessary warnings",
-  "topic": "other"
- },
- {
-  "id": "dba3e92c63ef3577e57164212b7faa60",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9149412",
-  "title_orig": "Парламент Индии одобрил увеличение числа депутатов и введение квот для женщин",
-  "text_orig": "Верхняя палата парламента Индии одобрила законопроекты о расширении законодательных органов и изменении границ избирательных округов. Тем самым устранено ключевое препятствие для радикальной избирательной реформы премьер-министра Нарендры Моди, сообщает агентство Reuters.",
-  "tags": [
-   "India"
-  ],
-  "published": "Fri, 04 Dec 2026 07:38:34 +0300",
-  "added": "2026-12-04T06:57",
-  "title_en": "Парламент Индии одобрил увеличение числа депутатов и введение квот для женщин",
-  "summary_en": "Верхняя палата парламента Индии одобрила законопроекты о расширении законодательных органов и изменении границ избирательных округов. Тем самым устранено ключевое препятствие для радикальной избирательной реформы премьер-министра Нарендры Моди, сообщ",
-  "topic": "other"
- },
- {
-  "id": "283edf1236cd6f4a2c8f902c45902dc5",
-  "source": "RBC",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.rbc.ru/politics/29/11/2026/6b0be7fe6dec7e10aee15110",
-  "title_orig": "В КНДР назвали визит Ким Чен Ына в Китай «историческим шагом»",
-  "text_orig": "Визит лидера КНДР Ким Чен Ына в Китай назвали «историческим шагом» для развития отношений двух стран, сообщило Центральное телеграфное агентство Кореи (ЦТАК).",
-  "tags": [
-   "China"
-  ],
-  "published": "Fri, 04 Dec 2026 07:11:01 +0300",
-  "added": "2026-12-04T06:57",
-  "title_en": "В КНДР назвали визит Ким Чен Ына в Китай «историческим шагом»",
-  "summary_en": "Визит лидера КНДР Ким Чен Ына в Китай назвали «историческим шагом» для развития отношений двух стран, сообщило Центральное телеграфное агентство Кореи (ЦТАК).",
-  "topic": "other"
- },
- {
-  "id": "5c80d82928989e60247a16671be622de",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229327",
-  "title_orig": "Iran ready for security cooperation with neighbors — parliament speaker",
-  "text_orig": "Bagher Ghalibaf opined that the security and economic development of Iran and its neighbors are inseparable",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Fri, 04 Dec 2026 01:53:00 +0300",
-  "added": "2026-12-04T01:54",
-  "title_en": "Iran ready for security cooperation with neighbors — parliament speaker",
-  "summary_en": "Bagher Ghalibaf opined that the security and economic development of Iran and its neighbors are inseparable",
-  "topic": "other"
- },
- {
-  "id": "8d83eed5cd7f9552576bef778ec33e79",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229291",
-  "title_orig": "India to hold international Aero India exhibition in Bangalore on February 8-12",
-  "text_orig": "The exhibition will provide a common platform for leading global aerospace and defense companies, policymakers, technical experts, innovators, industry representatives, and military personnel",
-  "tags": [
-   "India"
-  ],
-  "published": "Thu, 03 Dec 2026 22:51:28 +0300",
-  "added": "2026-12-04T01:54",
-  "title_en": "India to hold international Aero India exhibition in Bangalore on February 8-12",
-  "summary_en": "The exhibition will provide a common platform for leading global aerospace and defense companies, policymakers, technical experts, innovators, industry representatives, and military personnel",
   "topic": "other"
  }
 ]
