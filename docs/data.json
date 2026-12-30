@@ -1,5 +1,91 @@
 [
  {
+  "id": "2dfcf8b5ca836975254a9f1b5feabc41",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2243343",
+  "title_orig": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
+  "text_orig": "Russian Deputy Foreign Minister Alexander Pankin recalled that Moscow had repeatedly emphasized, including at the highest level, its support for Tajikistan's priorities during its 2027 CSTO chairmanship",
+  "tags": [
+   "Afghanistan"
+  ],
+  "published": "Wed, 30 Dec 2026 13:55:01 +0300",
+  "added": "2026-12-30T12:35",
+  "title_en": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
+  "summary_en": "Russian Deputy Foreign Minister Alexander Pankin recalled that Moscow had repeatedly emphasized, including at the highest level, its support for Tajikistan's priorities during its 2027 CSTO chairmanship",
+  "topic": "other"
+ },
+ {
+  "id": "696fb4bc7ed0f46c50eeb4fbb203de9a",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/politics/2243319",
+  "title_orig": "Third round of EAEU-India free trade talks to take place in January — Russian ambassador",
+  "text_orig": "Denis Alipov emphasized that the relevant preparatory work was already underway",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 30 Dec 2026 13:01:23 +0300",
+  "added": "2026-12-30T12:35",
+  "title_en": "Third round of EAEU-India free trade talks to take place in January — Russian ambassador",
+  "summary_en": "Denis Alipov emphasized that the relevant preparatory work was already underway",
+  "topic": "other"
+ },
+ {
+  "id": "12436f13fc067ed7482970c3ea919972",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/economy/2243223",
+  "title_orig": "Tourist traffic between Russia, India up 9% in first nine months of 2026",
+  "text_orig": "According to Russian Ambassador to India Denis Alipov, the Indian authorities are actively working to attract tourists and simplify visa formalities",
+  "tags": [
+   "India"
+  ],
+  "published": "Wed, 30 Dec 2026 11:07:04 +0300",
+  "added": "2026-12-30T12:35",
+  "title_en": "Tourist traffic between Russia, India up 9% in first nine months of 2026",
+  "summary_en": "According to Russian Ambassador to India Denis Alipov, the Indian authorities are actively working to attract tourists and simplify visa formalities",
+  "topic": "other"
+ },
+ {
+  "id": "a28e61ad85c5c04990738ecc1f8d9739",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9226915",
+  "title_orig": "Лавров назвал попыткой вмешательства операцию США в Каспийском море",
+  "text_orig": "Россия и другие прикаспийские страны считают недопустимым вмешательство в дела региона извне, заявил глава МИД РФ Сергей Лавров. Так он прокомментировал операцию США «Железные ворота», направленную на предотвращение транспортировки Ираном вооружений через Каспийское море.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 30 Dec 2026 09:54:32 +0300",
+  "added": "2026-12-30T12:35",
+  "title_en": "Лавров назвал попыткой вмешательства операцию США в Каспийском море",
+  "summary_en": "Россия и другие прикаспийские страны считают недопустимым вмешательство в дела региона извне, заявил глава МИД РФ Сергей Лавров. Так он прокомментировал операцию США «Железные ворота», направленную на предотвращение транспортировки Ираном вооружений ",
+  "topic": "other"
+ },
+ {
+  "id": "45bbfa8150da9dea30038321038d804d",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/radio/30/12/2026/6b34e9d3e4f4980080c8f369",
+  "title_orig": "Китай, Индия, Турция и Вьетнам: как меняется деловой туризм в Москве",
+  "text_orig": "Поток деловых туристов из дальнего зарубежья в Москву с 2022 года вырос вдвое. Почти две трети таких бизнес-поездок приходится на Китай, Индию, Турцию и Вьетнам. Московские отели адаптируются к запросам этих гостей",
+  "tags": [
+   "India",
+   "China"
+  ],
+  "published": "Wed, 30 Dec 2026 14:24:19 +0300",
+  "added": "2026-12-30T12:35",
+  "title_en": "Китай, Индия, Турция и Вьетнам: как меняется деловой туризм в Москве",
+  "summary_en": "Поток деловых туристов из дальнего зарубежья в Москву с 2022 года вырос вдвое. Почти две трети таких бизнес-поездок приходится на Китай, Индию, Турцию и Вьетнам. Московские отели адаптируются к запросам этих гостей",
+  "topic": "other"
+ },
+ {
   "id": "88546c86d3136f066b05d3309fddf8b2",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6741,91 +6827,6 @@
   "added": "2026-12-04T01:54",
   "title_en": "India to hold international Aero India exhibition in Bangalore on February 8-12",
   "summary_en": "The exhibition will provide a common platform for leading global aerospace and defense companies, policymakers, technical experts, innovators, industry representatives, and military personnel",
-  "topic": "other"
- },
- {
-  "id": "6ea4ce83afeccb64dc0bcb41b281fd6c",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229259",
-  "title_orig": "Syria's Assad-era debt to Iran doesn't go away just because it refuses to pay, Tehran says",
-  "text_orig": "Foreign Minister Abbas Araghchi thanked Syrian Finance Minister Mohammed Yisr Barnieh for recognizing that Damascus owes Tehran",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Thu, 03 Dec 2026 21:40:47 +0300",
-  "added": "2026-12-03T19:39",
-  "title_en": "Syria's Assad-era debt to Iran doesn't go away just because it refuses to pay, Tehran says",
-  "summary_en": "Foreign Minister Abbas Araghchi thanked Syrian Finance Minister Mohammed Yisr Barnieh for recognizing that Damascus owes Tehran",
-  "topic": "other"
- },
- {
-  "id": "ba5733791e100825fae277775431586f",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9149144",
-  "title_orig": "Белый дом отверг данные о нехватке вооружений в конфликте с Ираном",
-  "text_orig": "Белый дом опроверг публикацию The New York Times о дефиците ракет у США в противостоянии с Ираном. Заместитель пресс-секретаря Анна Келли заявила, что вооруженные силы располагают достаточным количеством боеприпасов для достижения стратегических целей, поставленных президентом Дональдом Трампом.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Thu, 03 Dec 2026 17:40:44 +0300",
-  "added": "2026-12-03T19:39",
-  "title_en": "Белый дом отверг данные о нехватке вооружений в конфликте с Ираном",
-  "summary_en": "Белый дом опроверг публикацию The New York Times о дефиците ракет у США в противостоянии с Ираном. Заместитель пресс-секретаря Анна Келли заявила, что вооруженные силы располагают достаточным количеством боеприпасов для достижения стратегических целе",
-  "topic": "other"
- },
- {
-  "id": "256eb30a2e0515cde6fbcc422d0db78f",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9149125",
-  "title_orig": "Сирия отказалась платить России по кредитам",
-  "text_orig": "Как дал понять Мухаммед Юср Барния, финансовые обязательства Сирии перед Россией и Ираном, накопленные экс-президентом Башаром Асадом,— это «одиозные долги», то есть займы, набранные правящей верхушкой для удержания собственной власти. «Я, как министр финансов, не могу выплатить ничего ни Ирану, ни России,— заявил глава ведомства под аплодисменты присутствовавших на заседании депутатов.— Мы признаем только государственный долг в размере $4,8 млрд и стараемся решить эту проблему наилучшим возможным способом».",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Thu, 03 Dec 2026 17:25:44 +0300",
-  "added": "2026-12-03T19:39",
-  "title_en": "Сирия отказалась платить России по кредитам",
-  "summary_en": "Как дал понять Мухаммед Юср Барния, финансовые обязательства Сирии перед Россией и Ираном, накопленные экс-президентом Башаром Асадом,— это «одиозные долги», то есть займы, набранные правящей верхушкой для удержания собственной власти. «Я, как минист",
-  "topic": "other"
- },
- {
-  "id": "e70562b095e69d981adba25cfe7b8db2",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/economy/2229059",
-  "title_orig": "EAEU trade with Pakistan could grow by $1-2 bln if two ink deal",
-  "text_orig": "According to Minister in charge of Trade of the Eurasian Economic Commission Andrey Slepnev, the current trade volume does not match the scale of the sides' economies",
-  "tags": [
-   "Pakistan"
-  ],
-  "published": "Thu, 03 Dec 2026 16:24:44 +0300",
-  "added": "2026-12-03T13:51",
-  "title_en": "EAEU trade with Pakistan could grow by $1-2 bln if two ink deal",
-  "summary_en": "According to Minister in charge of Trade of the Eurasian Economic Commission Andrey Slepnev, the current trade volume does not match the scale of the sides' economies",
-  "topic": "other"
- },
- {
-  "id": "ee03cd23cd1455dd81749afebb190477",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/defense/2228923",
-  "title_orig": "Russian firm Almaz-Antey to showcase air defense systems at Airshow China in Zhuhai",
-  "text_orig": "The exhibition visitors will also be able to see a model of the Typhoon-PVO(E) combat vehicle for operators of man-portable air defense systems based on the KamAZ-4386 armored chassis",
-  "tags": [
-   "China"
-  ],
-  "published": "Thu, 03 Dec 2026 14:17:26 +0300",
-  "added": "2026-12-03T13:51",
-  "title_en": "Russian firm Almaz-Antey to showcase air defense systems at Airshow China in Zhuhai",
-  "summary_en": "The exhibition visitors will also be able to see a model of the Typhoon-PVO(E) combat vehicle for operators of man-portable air defense systems based on the KamAZ-4386 armored chassis",
   "topic": "other"
  }
 ]
