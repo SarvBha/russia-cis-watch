@@ -1,5 +1,22 @@
 [
  {
+  "id": "88546c86d3136f066b05d3309fddf8b2",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2243165",
+  "title_orig": "US President Trump believes that Iran supplied Cuba with military equipment",
+  "text_orig": "The US leader noted that the investigation into the origin of Cuba's weapons was still ongoing",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Wed, 30 Dec 2026 07:25:44 +0300",
+  "added": "2026-12-30T06:46",
+  "title_en": "US President Trump believes that Iran supplied Cuba with military equipment",
+  "summary_en": "The US leader noted that the investigation into the origin of Cuba's weapons was still ongoing",
+  "topic": "other"
+ },
+ {
   "id": "4ae1b281835c309650af6bb512ccf54c",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6809,23 +6826,6 @@
   "added": "2026-12-03T13:51",
   "title_en": "Russian firm Almaz-Antey to showcase air defense systems at Airshow China in Zhuhai",
   "summary_en": "The exhibition visitors will also be able to see a model of the Typhoon-PVO(E) combat vehicle for operators of man-portable air defense systems based on the KamAZ-4386 armored chassis",
-  "topic": "other"
- },
- {
-  "id": "d420259c398ef920ba8007d10e74a120",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/defense/2228919",
-  "title_orig": "Rosoboronexport to showcase Garpiya-A1(E) munition at Airshow China 2026",
-  "text_orig": "Rosoboronexport proposes broadening the range of products for joint development and production of cutting-edge equipment designed to address emerging threats and security challenges",
-  "tags": [
-   "China"
-  ],
-  "published": "Thu, 03 Dec 2026 14:07:51 +0300",
-  "added": "2026-12-03T13:51",
-  "title_en": "Rosoboronexport to showcase Garpiya-A1(E) munition at Airshow China 2026",
-  "summary_en": "Rosoboronexport proposes broadening the range of products for joint development and production of cutting-edge equipment designed to address emerging threats and security challenges",
   "topic": "other"
  }
 ]
