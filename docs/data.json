@@ -1,5 +1,39 @@
 [
  {
+  "id": "040a53c27a6c2b6aa1c349585b49082f",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2243795",
+  "title_orig": "Tucker Carlson says US plans to resume military operation against Iran",
+  "text_orig": "An American journalist opined that it could happen in the coming days",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 31 Dec 2026 07:36:00 +0300",
+  "added": "2026-12-31T06:48",
+  "title_en": "Tucker Carlson says US plans to resume military operation against Iran",
+  "summary_en": "An American journalist opined that it could happen in the coming days",
+  "topic": "other"
+ },
+ {
+  "id": "d264c92f2825e9ad6dbbf5c4b05347c7",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227478",
+  "title_orig": "NYT: Трамп обсуждает возобновление ударов по Ирану",
+  "text_orig": "Президент США Дональд Трамп «всерьез рассматривает возобновление масштабных ударов» по Ирану, сообщает The New York Times (NYT) со ссылкой на источники. Он вернулся к этой идее из-за продолжающихся иранских атак на суда в Ормузском проливе, а также из-за того, что Тегеран игнорирует предложения Вашингтона о переговорах, говорят собеседники газеты.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 31 Dec 2026 05:45:34 +0300",
+  "added": "2026-12-31T06:48",
+  "title_en": "NYT: Трамп обсуждает возобновление ударов по Ирану",
+  "summary_en": "Президент США Дональд Трамп «всерьез рассматривает возобновление масштабных ударов» по Ирану, сообщает The New York Times (NYT) со ссылкой на источники. Он вернулся к этой идее из-за продолжающихся иранских атак на суда в Ормузском проливе, а также и",
+  "topic": "other"
+ },
+ {
   "id": "69c69ca664359092b705994f4438c2be",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6793,40 +6827,6 @@
   "added": "2026-12-04T18:52",
   "title_en": "Iranian leader calls on ECO nations to create region-wide comprehensive security system",
   "summary_en": "Masoud Pezeshkian emphasized the inadmissibility of using the land, airspace and capabilities of some countries in the region against others",
-  "topic": "other"
- },
- {
-  "id": "fab2dcffbff719eebdd432b6003febff",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229653",
-  "title_orig": "European elites play dangerous game in Ukraine, says Indian expert",
-  "text_orig": "Indian political analyst Nandan Unnikrishnan noted that Indian officials were concerned about the trajectory of efforts to resolve the situation in Ukraine",
-  "tags": [
-   "India"
-  ],
-  "published": "Fri, 04 Dec 2026 14:37:25 +0300",
-  "added": "2026-12-04T13:02",
-  "title_en": "European elites play dangerous game in Ukraine, says Indian expert",
-  "summary_en": "Indian political analyst Nandan Unnikrishnan noted that Indian officials were concerned about the trajectory of efforts to resolve the situation in Ukraine",
-  "topic": "other"
- },
- {
-  "id": "fbbfdb03c27ba4be2c4788470c4b7705",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229637",
-  "title_orig": "Senior security official says Iran won't budge on conditions for reopening Hormuz",
-  "text_orig": "Mohsen Rezaei said that the US leader’s remark shows that he lacks the courage to admit defeat",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Fri, 04 Dec 2026 14:22:01 +0300",
-  "added": "2026-12-04T13:02",
-  "title_en": "Senior security official says Iran won't budge on conditions for reopening Hormuz",
-  "summary_en": "Mohsen Rezaei said that the US leader’s remark shows that he lacks the courage to admit defeat",
   "topic": "other"
  }
 ]
