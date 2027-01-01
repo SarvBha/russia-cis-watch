@@ -1,5 +1,22 @@
 [
  {
+  "id": "7f2325c70e002694c4ee0475fe1a2ff4",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2243535",
+  "title_orig": "FACTBOX: Major international events of 2026",
+  "text_orig": "On February 28, the United States and Israel began a large-scale military operation against Iran",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Thu, 31 Dec 2026 22:31:01 +0300",
+  "added": "2027-01-01T04:53",
+  "title_en": "FACTBOX: Major international events of 2026",
+  "summary_en": "On February 28, the United States and Israel began a large-scale military operation against Iran",
+  "topic": "other"
+ },
+ {
   "id": "c071d27358d3af97ebbe71a71f481189",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6808,24 +6825,6 @@
   "added": "2026-12-05T00:56",
   "title_en": "США уничтожили второй за неделю минный катер Ирана в Ормузском проливе",
   "summary_en": "Американские военные уничтожили иранский безэкипажный катер, пытавшийся ставить мины в Ормузском проливе, сообщило Центральное командование ВС США (CENTCOM) в сети Х.",
-  "topic": "other"
- },
- {
-  "id": "f296b537ec8a9b68c33e7c85764bba5c",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2229871",
-  "title_orig": "Pakistan ready to host US-Iran talks again — PM",
-  "text_orig": "Shehbaz Sharif expressed hope that the talks \"will lead to a positive and final result\"",
-  "tags": [
-   "Pakistan",
-   "Iran"
-  ],
-  "published": "Fri, 04 Dec 2026 19:42:22 +0300",
-  "added": "2026-12-04T18:52",
-  "title_en": "Pakistan ready to host US-Iran talks again — PM",
-  "summary_en": "Shehbaz Sharif expressed hope that the talks \"will lead to a positive and final result\"",
   "topic": "other"
  }
 ]
