@@ -1,5 +1,245 @@
 [
  {
+  "id": "4bdfe0407ac446b5c02e632f2a942177",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2244135",
+  "title_orig": "India, Pakistan exchange lists of prisoners, nuclear facilities",
+  "text_orig": "In particular, India provided the names of 375 civilian prisoners and 50 fishermen being held in custody on its territory",
+  "tags": [
+   "India",
+   "Pakistan"
+  ],
+  "published": "Fri, 01 Jan 2027 23:10:24 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "India, Pakistan exchange lists of prisoners, nuclear facilities",
+  "summary_en": "In particular, India provided the names of 375 civilian prisoners and 50 fishermen being held in custody on its territory",
+  "topic": "other"
+ },
+ {
+  "id": "8fc94f089a860404319e2f4957594f17",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2244131",
+  "title_orig": "UK evacuates its diplomats from Iran — Foreign Office",
+  "text_orig": "The UK evacuated its diplomats from Iran amid reports in the US media about a potential resumption of the US military campaign against Tehran",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 22:08:03 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "UK evacuates its diplomats from Iran — Foreign Office",
+  "summary_en": "The UK evacuated its diplomats from Iran amid reports in the US media about a potential resumption of the US military campaign against Tehran",
+  "topic": "other"
+ },
+ {
+  "id": "82700b76f0e98c0be764dd972ad23680",
+  "source": "TASS (English)",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://tass.com/world/2244129",
+  "title_orig": "Trump to hold second cabinet meeting on Iran in three days — news outlet",
+  "text_orig": "The news outlet’s sources noted that on December 31, Trump discussed the Iranian issue with Israeli Prime Minister Gadi Eisenkot during a phone call",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 22:07:18 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Trump to hold second cabinet meeting on Iran in three days — news outlet",
+  "summary_en": "The news outlet’s sources noted that on December 31, Trump discussed the Iranian issue with Israeli Prime Minister Gadi Eisenkot during a phone call",
+  "topic": "other"
+ },
+ {
+  "id": "ec358886c988297f6e793d2237a04fb1",
+  "source": "RIA Novosti",
+  "country": "Russia",
+  "source_type": "state media",
+  "url": "https://ria.ru/20270101/tramp-2142861376.html",
+  "title_orig": "СМИ: Трамп хочет провести встречу с советниками, чтобы обсудить Иран",
+  "text_orig": "",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 22:59:25 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "СМИ: Трамп хочет провести встречу с советниками, чтобы обсудить Иран",
+  "summary_en": "",
+  "topic": "other"
+ },
+ {
+  "id": "0294901cde11a60d5612a992fbb50b15",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227848",
+  "title_orig": "Axios: Трамп проведет совещание по ситуации вокруг Ирана",
+  "text_orig": "Президент США Дональд Трамп 1 января проведет совещание с руководителями своей команды по национальной безопасности, посвященное ситуации вокруг Ирана. Об этом сообщает Axios со ссылкой на источники.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 23:58:54 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Axios: Трамп проведет совещание по ситуации вокруг Ирана",
+  "summary_en": "Президент США Дональд Трамп 1 января проведет совещание с руководителями своей команды по национальной безопасности, посвященное ситуации вокруг Ирана. Об этом сообщает Axios со ссылкой на источники.",
+  "topic": "other"
+ },
+ {
+  "id": "274ff5dbf40fb721ab5df38638daaa40",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227844",
+  "title_orig": "Число погибших при сходе лавин на севере Индии достигло 72",
+  "text_orig": "Число погибших при сходе лавин в союзной территории Джамму и Кашмир выросло до 72, сообщает AFP со ссылкой на местную полицию. Еще десять человек числятся пропавшими без вести.",
+  "tags": [
+   "India"
+  ],
+  "published": "Fri, 01 Jan 2027 22:03:32 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Число погибших при сходе лавин на севере Индии достигло 72",
+  "summary_en": "Число погибших при сходе лавин в союзной территории Джамму и Кашмир выросло до 72, сообщает AFP со ссылкой на местную полицию. Еще десять человек числятся пропавшими без вести.",
+  "topic": "other"
+ },
+ {
+  "id": "dba5809679a31d61b619cf9e4c32f815",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227843",
+  "title_orig": "Великобритания отозвала сотрудников посольства из Ирана",
+  "text_orig": "МИД Великобритании объявил о временном отзыве сотрудников из Ирана. В заявлении министерство ссылается на ситуацию с безопасностью.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 21:40:11 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Великобритания отозвала сотрудников посольства из Ирана",
+  "summary_en": "МИД Великобритании объявил о временном отзыве сотрудников из Ирана. В заявлении министерство ссылается на ситуацию с безопасностью.",
+  "topic": "other"
+ },
+ {
+  "id": "890a8e921fb61fdf804226bc5aa7d6ab",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227827",
+  "title_orig": "КСИР сообщил о подрыве двух супертанкеров у Ормузского пролива",
+  "text_orig": "Военно-морские силы Корпуса стражей исламской революции (КСИР) Ирана сообщили о двух супертанкерах, поврежденных при подрыве на морских минах в районе Ормузского пролива. Об этом сообщило агентство IRIB со ссылкой на военных.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 18:14:13 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "КСИР сообщил о подрыве двух супертанкеров у Ормузского пролива",
+  "summary_en": "Военно-морские силы Корпуса стражей исламской революции (КСИР) Ирана сообщили о двух супертанкерах, поврежденных при подрыве на морских минах в районе Ормузского пролива. Об этом сообщило агентство IRIB со ссылкой на военных.",
+  "topic": "other"
+ },
+ {
+  "id": "e1d20094bfc9f85485d4c8ab64564e5f",
+  "source": "Kommersant",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.kommersant.ru/doc/9227825",
+  "title_orig": "Индия и Пакистан обменялись списками ядерных объектов и заключенных",
+  "text_orig": "Индия и Пакистан по дипломатическим каналам обменялись списками ядерных объектов и заключенных. Это было сделано в соответствии с двусторонним соглашением от 1988 года -- документ обязывает два соседних государства в начале каждого года уведомлять о ядерных объектах на своей территории, чтобы предотвратить удары по ним.",
+  "tags": [
+   "India",
+   "Pakistan"
+  ],
+  "published": "Fri, 01 Jan 2027 18:09:18 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Индия и Пакистан обменялись списками ядерных объектов и заключенных",
+  "summary_en": "Индия и Пакистан по дипломатическим каналам обменялись списками ядерных объектов и заключенных. Это было сделано в соответствии с двусторонним соглашением от 1988 года -- документ обязывает два соседних государства в начале каждого года уведомлять о ",
+  "topic": "other"
+ },
+ {
+  "id": "6e58f0c8aa9d8fe65928567a206a267d",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2230097/2027-01-02/smi-soobshchili-o-vzryve-v-tegerane",
+  "title_orig": "СМИ сообщили о взрыве в Тегеране",
+  "text_orig": "В Тегеране прогремел взрыв. Об этом 2 января сообщило иранское агентство IRIB. «В Тегеране был слышен звук взрыва», — говорится в публикации в Telegram-канале. Уточняется, что в районах города задействованы силы противовоздушной обороны. Позднее агентство Tasnim дополнило, что в восточной части иранской столицы раздался еще один взрыв.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 02 Jan 2027 01:49:37 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "СМИ сообщили о взрыве в Тегеране",
+  "summary_en": "В Тегеране прогремел взрыв. Об этом 2 января сообщило иранское агентство IRIB. «В Тегеране был слышен звук взрыва», — говорится в публикации в Telegram-канале. Уточняется, что в районах города задействованы силы противовоздушной обороны. Позднее аген",
+  "topic": "other"
+ },
+ {
+  "id": "bdad021fd75666d36ae3214c07110ae7",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2230033/2027-01-01/v-mid-irana-otvergli-obvineniia-v-postavkakh-bespilotnikov-i-vooruzheniia-na-kubu",
+  "title_orig": "В МИД Ирана отвергли обвинения в поставках беспилотников и вооружения на Кубу",
+  "text_orig": "Иран не поставлял беспилотники и другое вооружение Кубе. Об этом 31 декабря заявил официальный представитель МИД Исламской Республики Исмаил Багаи. «Они [представители США ] заявили, что кубинцы получили от Ирана беспилотники и то, что они называют наступательным вооружением. Это абсолютная ложь», — приводит его слова телеканал CBS News .",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 23:14:12 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "В МИД Ирана отвергли обвинения в поставках беспилотников и вооружения на Кубу",
+  "summary_en": "Иран не поставлял беспилотники и другое вооружение Кубе. Об этом 31 декабря заявил официальный представитель МИД Исламской Республики Исмаил Багаи. «Они [представители США ] заявили, что кубинцы получили от Ирана беспилотники и то, что они называют н",
+  "topic": "other"
+ },
+ {
+  "id": "f5301443bd1c6935ebe1d1aaffa3024b",
+  "source": "Izvestia",
+  "country": "Russia",
+  "source_type": "state-aligned media",
+  "url": "https://iz.ru/2230056/axios-soobshchil-o-provedenii-trampom-eshche-odnoi-vstrechi-po-iranu-izi",
+  "title_orig": "Axios сообщил о планах Трампа провести второе за три дня заседание по Ирану",
+  "text_orig": "Президент США Дональд Трамп проведет вторую за три дня встречу со своей командой по национальной безопасности, обсудив обстановку вокруг Ирана. Об этом 1 января сообщил портал Axios со ссылкой на двух американских чиновников.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 22:54:15 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Axios сообщил о планах Трампа провести второе за три дня заседание по Ирану",
+  "summary_en": "Президент США Дональд Трамп проведет вторую за три дня встречу со своей командой по национальной безопасности, обсудив обстановку вокруг Ирана. Об этом 1 января сообщил портал Axios со ссылкой на двух американских чиновников.",
+  "topic": "other"
+ },
+ {
+  "id": "6e750fb701f5544fae8ec8e10a3a5851",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/politics/02/01/2027/6b382e73ef48917412ad6e8a",
+  "title_orig": "Axios заявил о начале новых ударов США и Израиля по Ирану",
+  "text_orig": "Вооруженные силы США и Израиля нанесли удары по ряду целей в Иране, «возобновив активные боевые действия», сообщил Axios со ссылкой на американские и израильские официальные лица.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Sat, 02 Jan 2027 01:52:45 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Axios заявил о начале новых ударов США и Израиля по Ирану",
+  "summary_en": "Вооруженные силы США и Израиля нанесли удары по ряду целей в Иране, «возобновив активные боевые действия», сообщил Axios со ссылкой на американские и израильские официальные лица.",
+  "topic": "other"
+ },
+ {
+  "id": "4148c3937f359a037ab48581097205f7",
+  "source": "RBC",
+  "country": "Russia",
+  "source_type": "commercial media",
+  "url": "https://www.rbc.ru/rbcfreenews/6b2fef1fbd1287b6fcafad18",
+  "title_orig": "Британия эвакуировала сотрудников своего посольства в Иране",
+  "text_orig": "Cотрудники посольства Великобритании в Иране временно отозваны «в связи с ситуацией в области безопасности», сообщили в МИД Соединенного Королевства.",
+  "tags": [
+   "Iran"
+  ],
+  "published": "Fri, 01 Jan 2027 21:47:40 +0300",
+  "added": "2027-01-01T23:06",
+  "title_en": "Британия эвакуировала сотрудников своего посольства в Иране",
+  "summary_en": "Cотрудники посольства Великобритании в Иране временно отозваны «в связи с ситуацией в области безопасности», сообщили в МИД Соединенного Королевства.",
+  "topic": "other"
+ },
+ {
   "id": "ac20459faba3edfcc49993c2dc0a6556",
   "source": "TASS (English)",
   "country": "Russia",
@@ -6590,244 +6830,6 @@
   "added": "2026-12-07T00:42",
   "title_en": "Bloomberg: США отказали Японии в расширении производства ракет Patriot",
   "summary_en": "Япония провела несколько раундов закрытых переговоров, чтобы убедить США расширить производство зенитных ракет Patriot на ее территории, сообщает Bloomberg со ссылкой на источники. Вашингтон отклонил эти просьбы, поскольку решил отдать приоритет попо",
-  "topic": "other"
- },
- {
-  "id": "9a4801a5011f789f8e2f8a2d817ece93",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9164810",
-  "title_orig": "Пентагон: истребитель F-16 разбился у Ирана из-за «дружественного огня»",
-  "text_orig": "Центральное командование США (CENTCOM) опубликовало предварительную версию крушения истребителя F-16 в районе Ормузского пролива. По данным военного ведомства, он попал под удар другого американского самолета из-за ошибки в наведении.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 23:49:57 +0300",
-  "added": "2026-12-07T00:42",
-  "title_en": "Пентагон: истребитель F-16 разбился у Ирана из-за «дружественного огня»",
-  "summary_en": "Центральное командование США (CENTCOM) опубликовало предварительную версию крушения истребителя F-16 в районе Ормузского пролива. По данным военного ведомства, он попал под удар другого американского самолета из-за ошибки в наведении.",
-  "topic": "other"
- },
- {
-  "id": "45a2fb3bb97a12e243e3a05ad1d395ba",
-  "source": "RBC",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.rbc.ru/politics/27/04/2026/69ea49c29a79477573aaddb0",
-  "title_orig": "SIPRI подсчитал, сколько в 2025 году заработали ведущие военные компании",
-  "text_orig": "Аналитики SIPRI подсчитали, сколько в 2025 году заработали топ-100 мировых производителей оружия. В первую десятку вошли компании из США, Китая, России и Британии. Подробнее — в материале РБК",
-  "tags": [
-   "China"
-  ],
-  "published": "Mon, 07 Dec 2026 02:56:00 +0300",
-  "added": "2026-12-07T00:42",
-  "title_en": "SIPRI подсчитал, сколько в 2025 году заработали ведущие военные компании",
-  "summary_en": "Аналитики SIPRI подсчитали, сколько в 2025 году заработали топ-100 мировых производителей оружия. В первую десятку вошли компании из США, Китая, России и Британии. Подробнее — в материале РБК",
-  "topic": "other"
- },
- {
-  "id": "872b03981ee0f26c19f3872e6f6c8a9d",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9164602",
-  "title_orig": "США прокомментировали испытание Китаем противоракетного оружия в космосе",
-  "text_orig": "Китай впервые испытал новое оружие космического базирования, предназначенное для перехвата запущенных с земли ракет. Об этом заявил глава Индо-Тихоокеанского командования ВС США адмирал Сэмюэл Папаро на оборонном форуме в Калифорнии.",
-  "tags": [
-   "China"
-  ],
-  "published": "Sun, 06 Dec 2026 12:23:35 +0300",
-  "added": "2026-12-06T12:45",
-  "title_en": "США прокомментировали испытание Китаем противоракетного оружия в космосе",
-  "summary_en": "Китай впервые испытал новое оружие космического базирования, предназначенное для перехвата запущенных с земли ракет. Об этом заявил глава Индо-Тихоокеанского командования ВС США адмирал Сэмюэл Папаро на оборонном форуме в Калифорнии.",
-  "topic": "other"
- },
- {
-  "id": "8ec5f1e2940c70d911418ec81948efd9",
-  "source": "Izvestia",
-  "country": "Russia",
-  "source_type": "state-aligned media",
-  "url": "https://iz.ru/2214338/v-niu-jorke-proshla-mnogotysiachnaia-aktciia-protesta-posle-gibeli-migranta-iz-kitaia-izi",
-  "title_orig": "В Нью-Йорке прошла многотысячная акция протеста после гибели мигранта из Китая",
-  "text_orig": "Несколько тысяч человек приняли участие в демонстрации в Нью-Йорке, потребовав от городских властей усилить меры безопасности в общественном транспорте после смерти уроженца Китая Цзе Цайляна, подвергшегося нападению в метро. Об этом 5 декабря сообщила газета The New York Post (NYP). «Нью-Йорк подвел Джеки (Цзе Цайляна. — Ред.). Он подвел его семью», — заявила в ходе акции член городского совета Сьюзан Чжуан.",
-  "tags": [
-   "China"
-  ],
-  "published": "Sun, 06 Dec 2026 15:19:00 +0300",
-  "added": "2026-12-06T12:45",
-  "title_en": "В Нью-Йорке прошла многотысячная акция протеста после гибели мигранта из Китая",
-  "summary_en": "Несколько тысяч человек приняли участие в демонстрации в Нью-Йорке, потребовав от городских властей усилить меры безопасности в общественном транспорте после смерти уроженца Китая Цзе Цайляна, подвергшегося нападению в метро. Об этом 5 декабря сообщи",
-  "topic": "other"
- },
- {
-  "id": "af3c3827e895147f8b3c256b32e41e4f",
-  "source": "Izvestia",
-  "country": "Russia",
-  "source_type": "state-aligned media",
-  "url": "https://iz.ru/2214286/2026-12-06/arakchi-obiasnil-otsutstvie-na-publike-verkhovnogo-lidera-irana",
-  "title_orig": "Аракчи объяснил отсутствие на публике верховного лидера Ирана",
-  "text_orig": "Верховный лидер Ирана аятолла Моджтаба Хаменеи не появляется на публике по соображениям безопасности. Об этом 5 декабря заявил министр иностранных дел страны Аббас Аракчи на Дохийском форуме. «Верховный лидер недоступен по соображениям безопасности, но у нас есть каналы связи с ним. Он полностью в курсе всего происходящего», — заявил министр, выступление доступно на YouTube-канале мероприятия.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 12:39:00 +0300",
-  "added": "2026-12-06T12:45",
-  "title_en": "Аракчи объяснил отсутствие на публике верховного лидера Ирана",
-  "summary_en": "Верховный лидер Ирана аятолла Моджтаба Хаменеи не появляется на публике по соображениям безопасности. Об этом 5 декабря заявил министр иностранных дел страны Аббас Аракчи на Дохийском форуме. «Верховный лидер недоступен по соображениям безопасности, ",
-  "topic": "other"
- },
- {
-  "id": "6853305423c51b9ac1f20482c6419edd",
-  "source": "RBC",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.rbc.ru/rbcfreenews/6b018d2b512ded13a84178c0",
-  "title_orig": "Ереван исключил ввод иностранных войск при реализации «Маршрута Трампа»",
-  "text_orig": "Проект «Маршрут Трампа» (TRIPP) не предполагает ввода иностранных войск в регион и не угрожает безопасности Ирана, заявил заместитель министра иностранных дел Армении Ваан Костанян в интервью иранскому агентству IRNA.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 14:25:51 +0300",
-  "added": "2026-12-06T12:45",
-  "title_en": "Ереван исключил ввод иностранных войск при реализации «Маршрута Трампа»",
-  "summary_en": "Проект «Маршрут Трампа» (TRIPP) не предполагает ввода иностранных войск в регион и не угрожает безопасности Ирана, заявил заместитель министра иностранных дел Армении Ваан Костанян в интервью иранскому агентству IRNA.",
-  "topic": "other"
- },
- {
-  "id": "ae031e41ef95094e4bd15bea49701d70",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2230249",
-  "title_orig": "Kim Jong Un’s visit to China historic — Rodong Sinmun",
-  "text_orig": "According to it, the trip contributed to further rapprochement of the peoples of the two countries, the protection of their common interests, and the maintenance of a favorable strategic environment",
-  "tags": [
-   "China"
-  ],
-  "published": "Sun, 06 Dec 2026 08:15:47 +0300",
-  "added": "2026-12-06T06:52",
-  "title_en": "Kim Jong Un’s visit to China historic — Rodong Sinmun",
-  "summary_en": "According to it, the trip contributed to further rapprochement of the peoples of the two countries, the protection of their common interests, and the maintenance of a favorable strategic environment",
-  "topic": "other"
- },
- {
-  "id": "569bc9c465ab415443d374e41130c127",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2230237",
-  "title_orig": "Friendly fire could have downed F-16 in Middle East — NYT",
-  "text_orig": "US officials told the newspaper that the military does not rule out that the aircraft was the target of an Iranian surface-to-air missile",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 05:22:45 +0300",
-  "added": "2026-12-06T06:52",
-  "title_en": "Friendly fire could have downed F-16 in Middle East — NYT",
-  "summary_en": "US officials told the newspaper that the military does not rule out that the aircraft was the target of an Iranian surface-to-air missile",
-  "topic": "other"
- },
- {
-  "id": "01553fd1a4285fa97abdc34014727b6b",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/world/2230215",
-  "title_orig": "US not to take on excessive burden to ensure security of its allies — Hegseth",
-  "text_orig": "The Defense secretary added that the US would prioritize the defense of the Western hemisphere \"while deterring China through strength, not confrontation\"",
-  "tags": [
-   "China"
-  ],
-  "published": "Sun, 06 Dec 2026 01:54:30 +0300",
-  "added": "2026-12-06T06:52",
-  "title_en": "US not to take on excessive burden to ensure security of its allies — Hegseth",
-  "summary_en": "The Defense secretary added that the US would prioritize the defense of the Western hemisphere \"while deterring China through strength, not confrontation\"",
-  "topic": "other"
- },
- {
-  "id": "eedfa59f202a0e9ea88ce8bd9b0424fd",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9164544",
-  "title_orig": "Власти Ирана объяснили, почему Хаменеи не появляется на публике",
-  "text_orig": "Верховный лидер Ирана Моджтаба Хаменеи воздерживается от публичных появлений из соображений безопасности, однако сохраняет полный контроль над ситуацией в республике, сообщил на Дохийском форуме глава иранского МИД Аббас Аракчи. По его словам, у руководства страны налажена связь с господином Хаменеи, поэтому он регулярно получает доклады, дает указания и остается в курсе всех событий.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 06:32:57 +0300",
-  "added": "2026-12-06T06:52",
-  "title_en": "Власти Ирана объяснили, почему Хаменеи не появляется на публике",
-  "summary_en": "Верховный лидер Ирана Моджтаба Хаменеи воздерживается от публичных появлений из соображений безопасности, однако сохраняет полный контроль над ситуацией в республике, сообщил на Дохийском форуме глава иранского МИД Аббас Аракчи. По его словам, у руко",
-  "topic": "other"
- },
- {
-  "id": "9ae3129d88327e42dc24451a8c6718fc",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9164542",
-  "title_orig": "Пентагон проверяет версию о крушении F-16 у Ирана из-за «дружественного огня»",
-  "text_orig": "Пентагон проверяет версию о том, что американский истребитель F-16, потерпевший крушение в районе Ормузского пролива, был по ошибке сбит силами ВВС США. Как пишут The Wall Street Journal и The New York Times со ссылкой на источники, основной версией военного командования сейчас является «дружественный огонь» — предполагается, что самолет мог поразить другой F-16.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sun, 06 Dec 2026 05:39:28 +0300",
-  "added": "2026-12-06T06:52",
-  "title_en": "Пентагон проверяет версию о крушении F-16 у Ирана из-за «дружественного огня»",
-  "summary_en": "Пентагон проверяет версию о том, что американский истребитель F-16, потерпевший крушение в районе Ормузского пролива, был по ошибке сбит силами ВВС США. Как пишут The Wall Street Journal и The New York Times со ссылкой на источники, основной версией ",
-  "topic": "other"
- },
- {
-  "id": "d52882f22b5be972cde7171719533063",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/economy/2230173",
-  "title_orig": "Shijiazhuang, Russian Railways launch new cross-border route",
-  "text_orig": "The first China-Russia express train under this project with clothing and household appliances to Russia was launched on Saturday",
-  "tags": [
-   "China"
-  ],
-  "published": "Sat, 05 Dec 2026 20:03:14 +0300",
-  "added": "2026-12-05T18:39",
-  "title_en": "Shijiazhuang, Russian Railways launch new cross-border route",
-  "summary_en": "The first China-Russia express train under this project with clothing and household appliances to Russia was launched on Saturday",
-  "topic": "other"
- },
- {
-  "id": "14b975b8f7e158ef9572e9a30aa0a721",
-  "source": "TASS (English)",
-  "country": "Russia",
-  "source_type": "state media",
-  "url": "https://tass.com/politics/2230101",
-  "title_orig": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
-  "text_orig": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any preconditions or ultimatums\"",
-  "tags": [
-   "China"
-  ],
-  "published": "Sat, 05 Dec 2026 16:17:43 +0300",
-  "added": "2026-12-05T18:39",
-  "title_en": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
-  "summary_en": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly a",
-  "topic": "other"
- },
- {
-  "id": "73f4ce189a4fbf2ef5abecc774202f4e",
-  "source": "Kommersant",
-  "country": "Russia",
-  "source_type": "commercial media",
-  "url": "https://www.kommersant.ru/doc/9164440",
-  "title_orig": "Иран предложил создать систему коллективной безопасности в Персидском заливе",
-  "text_orig": "Тегеран считает необходимым сформировать новый региональный механизм коллективной безопасности в зоне Персидского залива. По мнению министра иностранных дел Ирана Аббаса Арагчи, такой подход позволит положить конец военному противостоянию на Ближнем Востоке.",
-  "tags": [
-   "Iran"
-  ],
-  "published": "Sat, 05 Dec 2026 16:52:23 +0300",
-  "added": "2026-12-05T18:39",
-  "title_en": "Иран предложил создать систему коллективной безопасности в Персидском заливе",
-  "summary_en": "Тегеран считает необходимым сформировать новый региональный механизм коллективной безопасности в зоне Персидского залива. По мнению министра иностранных дел Ирана Аббаса Арагчи, такой подход позволит положить конец военному противостоянию на Ближнем ",
   "topic": "other"
  }
 ]
